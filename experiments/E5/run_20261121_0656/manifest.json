@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "experiment": "E5",
+  "title": "whisper-vs-normal cue detection",
+  "created_local": "2026-11-21T07:04:35+08:00",
+  "created_utc": "2026-11-20T23:04:35.710Z",
+  "python": "3.13.18",
+  "platform": "Windows-11 (win32)",
+  "status": "blocked",
+  "exploratory": true,
+  "gate_note": "E0 full 20-seed frame-level gate FAIL 0/8 (E0_GATE_VERDICT.md); E5 downgraded to exploratory, not confirmatory evidence for DT3 frame-level gain.",
+  "blocker": "blocked: all-parallel-corpora-gated",
+  "blocker_detail": {
+    "P0_wSPIRE": "pending-license",
+    "P1_CHAINS": "blocked: LDC-license",
+    "P2_AISHELL6_Whisper": "pending-license",
+    "P3_Whi-Spe": "not-present",
+    "P4_wTIMIT": "blocked: wTIMIT-license"
+  },
+  "experiment_run": {
+    "harness_executed": false,
+    "reason": "No legally obtainable parallel whisper/normal corpus in session; no >=30 speaker speaker-independent split possible; synthetic or speech-presence corpora must not be substituted for whisper-vs-normal pairs.",
+    "seeds_planned": 10,
+    "seeds_run": 0,
+    "n_speakers": 0,
+    "n_utterances": 0,
+    "metrics_produced": false
+  },
+  "local_data_inventory": {
+    "root": "E:/SCI_Datasets/SMFTEO/",
+    "total_files": 30219,
+    "total_bytes": 8869398924,
+    "whisper_parallel_files": 0,
+    "placeholder_dirs": {
+      "wSPIRE": {"files": 0, "bytes": 0},
+      "AISHELL6-Whisper": {"files": 0, "bytes": 0}
+    },
+    "non_whisper_present": {
+      "DEMAND": {"files": 292, "bytes": 4378472835},
+      "LibriSpeech": {"files": 5515, "bytes": 1412393862},
+      "MS-SNSD_full": {"files": 24400, "bytes": 3071433691},
+      "MS-SNSD_pilot": {"files": 12, "bytes": 7098536}
+    },
+    "budget_note": "E-drive dataset cap 18 GB; 8.87 GB used at snapshot; no download attempted this run."
+  },
+  "probes": [
+    {"tier": "P0", "corpus": "wSPIRE", "url": "https://spire.ee.iisc.ac.in/src/wspire.php", "http": 200, "bytes": 56028, "evidence": "P0_wspire_page.html", "conclusion": "public corpus page; no anonymous audio link; 9 legacy Drive links excluded"},
+    {"tier": "P0", "corpus": "wSPIRE", "url": "https://spiredatasets.ee.iisc.ac.in/wspirecorpus", "http": 200, "bytes": 649, "evidence": "P0_wspire_portal.html", "conclusion": "React SPA shell; data via backend API"},
+    {"tier": "P0", "corpus": "wSPIRE", "url": "https://spiredatasets.ee.iisc.ac.in/static/js/main.f9662d98.js", "http": 200, "bytes": 1094595, "evidence": "P0_wspire_main.js", "conclusion": "endpoints /api/datasets/wspire, /api/wspire/stats, /api/wspire/wspire_form, /api/email/wspire; identity form + email delivery after approval"},
+    {"tier": "P0", "corpus": "wSPIRE", "url": "https://spiredatasets.ee.iisc.ac.in/api/datasets/wspire", "http": 403, "bytes": 49, "evidence": "P0__api_datasets_wspire.json", "conclusion": "Forbidden: Missing origin information (anonymous cross-origin rejected)"},
+    {"tier": "P0", "corpus": "wSPIRE", "url": "https://spiredatasets.ee.iisc.ac.in/api/wspire/stats", "http": 403, "bytes": 49, "evidence": "P0__api_wspire_stats.json", "conclusion": "anonymous 403"},
+    {"tier": "P0", "corpus": "wSPIRE", "url": "https://spiredatasets.ee.iisc.ac.in/api/wspire/wspire_form", "http": 403, "bytes": 49, "evidence": "P0__api_wspire_wspire_form.json", "conclusion": "anonymous 403"},
+    {"tier": "P0", "corpus": "wSPIRE", "url": "https://spiredatasets.ee.iisc.ac.in/api/email/wspire", "http": 403, "bytes": 49, "evidence": "P0__api_email_wspire.json", "conclusion": "anonymous 403"},
+    {"tier": "P0", "corpus": "wSPIRE", "url": "https://spiredatasets.ee.iisc.ac.in/api/datasets/wspire (Origin+Referer)", "http": 200, "bytes": 128, "evidence": "P0_datasets_wspire_origin.json", "conclusion": "metadata only: IISc_wSPIRE.tar.gz, size 4.7 GB, duration_sec 38; no file URL / presigned field"},
+    {"tier": "P0", "corpus": "wSPIRE", "url": "https://spiredatasets.ee.iisc.ac.in/api/wspire/stats (Origin)", "http": 200, "bytes": 16430, "evidence": "P0_o_api_wspire_stats.json", "conclusion": "applicant aggregate stats; no download address"},
+    {"tier": "P0", "corpus": "wSPIRE", "url": "https://spiredatasets.ee.iisc.ac.in/api/wspire/wspire_form (Origin)", "http": 200, "bytes": 64324, "evidence": "P0_o_api_wspire_wspire_form.json", "conclusion": "applicant records contain third-party PII, not transcribed; download_link holds archive name only"},
+    {"tier": "P1", "corpus": "CHAINS", "url": "https://catalog.ldc.upenn.edu/LDC2008S09", "http": 200, "bytes": 23159, "evidence": "P1_ldc2008s09.html", "conclusion": "LDC paid/gated, 50.0 USD, Non-Member Agreement; 36 English speakers normal+whisper paired"},
+    {"tier": "P1", "corpus": "CHAINS", "url": "http://chains.ucd.ie (and https://, http://www.)", "http": "000", "bytes": 0, "evidence": null, "conclusion": "UCD original CC site unreachable (exit 6); no open direct channel"},
+    {"tier": "P2", "corpus": "AISHELL6-Whisper", "url": "https://zutm.github.io/AISHELL6-Whisper/", "http": 200, "bytes": 30796, "evidence": "P2_aishell6_official.html", "conclusion": "official card: Mandarin, 167 spk, 30h whisper + 30h normal, CC BY-NC-SA 4.0; HF SMIIP-lab/AISHELL6-Whisper"},
+    {"tier": "P2", "corpus": "AISHELL6-Whisper", "url": "https://huggingface.co/api/datasets/SMIIP-lab/AISHELL6-Whisper", "http": "000", "bytes": 0, "evidence": null, "conclusion": "HF direct unreachable (timeout)"},
+    {"tier": "P2", "corpus": "AISHELL6-Whisper", "url": "https://huggingface.co/datasets/SMIIP-lab/AISHELL6-Whisper", "http": "000", "bytes": 0, "evidence": null, "conclusion": "HF direct unreachable"},
+    {"tier": "P2", "corpus": "AISHELL6-Whisper", "url": "https://hf-mirror.com/api/datasets/SMIIP-lab/AISHELL6-Whisper", "http": 200, "bytes": 2304, "evidence": "P2_hf_mirror_api.html", "conclusion": "gated=auto; extra_gated institutional-email application; siblings train/valid/test.tar.gz + metadata.tar.gz"},
+    {"tier": "P2", "corpus": "AISHELL6-Whisper", "url": "https://hf-mirror.com/datasets/SMIIP-lab/AISHELL6-Whisper/resolve/main/README.md", "http": 206, "bytes": 2001, "evidence": "P2_mirror_README_md", "conclusion": "metadata readable; not audio"},
+    {"tier": "P2", "corpus": "AISHELL6-Whisper", "url": "https://hf-mirror.com/datasets/SMIIP-lab/AISHELL6-Whisper/resolve/main/AISHELL6-Whisper_info.csv", "http": 403, "bytes": 182, "evidence": "P2_mirror_AISHELL6-Whisper_info_csv", "conclusion": "restricted, not in authorized list"},
+    {"tier": "P2", "corpus": "AISHELL6-Whisper", "url": "https://hf-mirror.com/datasets/SMIIP-lab/AISHELL6-Whisper/resolve/main/test.tar.gz", "http": 403, "bytes": 182, "evidence": "P2_mirror_test_tar_gz", "conclusion": "restricted; test subset (~1873.1 MB per prior tree record) not anonymously obtainable"},
+    {"tier": "P2", "corpus": "AISHELL6-Whisper", "url": "https://www.modelscope.cn/api/v1/dolphin/models?Query=AISHELL6-Whisper", "http": 404, "bytes": 18, "evidence": "P2_ms_aishell6.html", "conclusion": "no ModelScope mirror"},
+    {"tier": "P3", "corpus": "Whi-Spe", "url": "https://zenodo.org/api/records?q=Whi-Spe", "http": "000", "bytes": 0, "evidence": null, "conclusion": "Zenodo unreachable"},
+    {"tier": "P3", "corpus": "Whi-Spe", "url": "https://api.github.com/search/repositories?q=whisper+speech+corpus+whispe", "http": 200, "bytes": 39867, "evidence": "P3_gh.json", "conclusion": "no Whi-Spe audio public repo in results"},
+    {"tier": "P3", "corpus": "Whi-Spe", "url": "local E:/SCI_Datasets/SMFTEO/", "http": null, "bytes": 0, "evidence": null, "conclusion": "0 local files; author-request; n_small external validation candidate only"},
+    {"tier": "P4", "corpus": "wTIMIT", "url": "https://catalog.ldc.upenn.edu/LDC2010S02", "http": 200, "bytes": 29054, "evidence": "P4_ldc2010s02.html", "conclusion": "WTIMIT 1.0, 800.0 USD, LDC Non-Member Agreement; no authorization"},
+    {"tier": "P4", "corpus": "wTIMIT", "url": "download", "http": null, "bytes": 0, "evidence": null, "conclusion": "no download attempted; no unauthorized mirror sought"}
+  ],
+  "substitution_matrix": [
+    {"corpus": "wTIMIT (LDC2010S02; NUS 48-spk parallel edition separate)", "language": "English", "speakers": "LDC phone-band TIMIT derivative; NUS 48 (US 28 + SG 20)", "hours": "NUS English whisper ~26 h, parallel normal+whisper", "access": "LDC licensed purchase; untouched without authorization", "status": "blocked: wTIMIT-license", "claim_impact": "target English parallel whisper baseline; no English wTIMIT claim before authorization"},
+    {"corpus": "wSPIRE", "language": "Indian English", "speakers": 88, "hours": "English whisper ~18 h; portal metadata duration_sec=38 h full-set", "access": "portal form, emailed link after approval; no anonymous link", "status": "pending-license", "claim_impact": "if landed alone: English claim restricted to Indian English / 5-device subset; no generalization to General English or wTIMIT population"},
+    {"corpus": "CHAINS (LDC2008S09)", "language": "English / Eastern Hiberno-English", "speakers": 36, "hours": "whisper <3 h (~6 h total per another caliber); paired normal+whisper", "access": "LDC gated/paid 50 USD; UCD site unreachable", "status": "blocked: LDC-license", "claim_impact": "Irish English accent, small scale; unusable before license"},
+    {"corpus": "AISHELL6-Whisper", "language": "Mandarin Chinese", "speakers": "167 (121 with RGBD, 46 audio-only)", "hours": "30 h whisper + 30 h parallel normal (~60 h total)", "access": "HF auto-gate institutional email; CC BY-NC-SA 4.0; no ModelScope mirror", "status": "pending-license", "claim_impact": "Chinese only; report Chinese whisper detection only; no English extrapolation, no wTIMIT substitution"},
+    {"corpus": "Whi-Spe", "language": "Serbian", "speakers": 10, "hours": "~2 h; 50 words x10 reps x2 modes = 5000 normal + 5000 whisper", "access": "author request; no public audio channel found", "status": "not-present (n_small)", "claim_impact": "small Serbian corpus; E8 external zero-shot only; not E5 main data; 10 spk below >=30 main threshold"}
+  ],
+  "planned_protocol_not_run": {
+    "split": "speaker-independent, held-out speaker split file fixed on disk; >=30 spk main experiment, 10 spk n_small external only",
+    "feature": "frame-level Z_alpha, 25 ms window / 10 ms hop / 16 kHz; utterance aggregation mean (primary), median (robustness); alpha selected on dev only; threshold dev-only noise-only calibration; no test calibration",
+    "baselines": ["classical TEO alpha=1", "TEPLPCC/TELFCC/TEMFCC+SVM (sklearn)", "HF energy", "spectral flux", "CNN unavailable (no torch)"],
+    "metrics": ["AUC", "balanced accuracy", "EER", "P_D@FAR1%", "P_D@FAR5%", "d-prime"],
+    "seeds": "10 fixed seeds x speaker folds; per_seed.csv; cluster bootstrap 1000 by utterance/speaker",
+    "success_line": "balanced accuracy and AUC above TEO with CI not crossing 0; otherwise seven-step audit -> NEGATIVE_AFTER_AUDIT.md or blocked"
+  },
+  "files": {
+    "status_md": "../STATUS.md",
+    "iteration_log": "../ITERATION_LOG.md",
+    "report": "../REPORT.md",
+    "results_json": "results.json",
+    "per_seed_csv": null,
+    "results_csv": null,
+    "probe_dir": "probe/"
+  },
+  "compliance": {
+    "shared_core_used": false,
+    "shared_core_involved": "N/A (blocked): common.smfteo_core / baselines / metrics not imported or executed; no detector, baseline, or metric run",
+    "same_split": "N/A (blocked)",
+    "same_threshold_rule": "N/A (blocked)",
+    "same_alpha_grid": "N/A (blocked)",
+    "same_metric_implementation": "N/A (blocked)",
+    "manuscript_touched": false,
+    "common_or_contract_modified": false,
+    "identity_form_submitted": false,
+    "unauthorized_source_used": false,
+    "fabricated_numbers": false,
+    "synthetic_substitution_for_real_corpus": false
+  },
+  "CONTRACT-COMPLIANCE": "N/A (blocked) - shared core not invoked: no legally obtainable parallel corpus, no detector/baseline/metric executed; same_split/threshold_rule/alpha_grid/metric_implementation N/A; common/, contract and 13_SMFTEO_Manuscript untouched; no license form identity submitted; no unauthorized wTIMIT/CHAINS channel; no fabricated numbers; no synthetic parallel whisper substituted for real corpus."
+}

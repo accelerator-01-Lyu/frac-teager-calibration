@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "white",
+    "alpha_pred": 0.35,
+    "alpha_emp_peak": 0.25,
+    "abs_diff": 0.1,
+    "AUC_at_pred": 0.5419,
+    "AUC_at_a1": 0.3347,
+    "AUC_peak": 0.5493,
+    "gain_peak_minus_a1": 0.2146,
+    "boundary_hit": false,
+    "plateau_ge5": true,
+    "plateau_max_run": 11,
+    "grid_n": 151,
+    "grid_step": 0.01,
+    "grid_range": [
+      0.0,
+      1.5
+    ]
+  },
+  {
+    "kind": "butterworth",
+    "alpha_pred": 0.26,
+    "alpha_emp_peak": 0.21,
+    "abs_diff": 0.05,
+    "AUC_at_pred": 0.5405,
+    "AUC_at_a1": 0.0669,
+    "AUC_peak": 0.5435,
+    "gain_peak_minus_a1": 0.4767,
+    "boundary_hit": false,
+    "plateau_ge5": true,
+    "plateau_max_run": 27,
+    "grid_n": 151,
+    "grid_step": 0.01,
+    "grid_range": [
+      0.0,
+      1.5
+    ]
+  }
+]

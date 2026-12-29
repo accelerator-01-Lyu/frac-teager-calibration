@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "alpha0_degenerate": {
+      "fixed": 0.0,
+      "golden": 2.6449932560951532e-17,
+      "abs_diff": 2.6449932560951532e-17,
+      "pass": true
+    },
+    "fixed_vs_float_fidelity": {
+      "0.5": {
+        "spearman": 1.0,
+        "median_rel_err": 5e-06,
+        "pass": true
+      },
+      "1.0": {
+        "spearman": 1.0,
+        "median_rel_err": 5e-06,
+        "pass": true
+      },
+      "1.5": {
+        "spearman": 1.0,
+        "median_rel_err": 6e-06,
+        "pass": true
+      },
+      "pass": true
+    },
+    "overflow_counters": {
+      "saturate": {
+        "sat_input": 0,
+        "sat_table": 0,
+        "sat_product": 0,
+        "sat_product32": 4,
+        "sat_output": 0,
+        "n_samples": 2400,
+        "n_frames": 6,
+        "n_frames_saturated": 0
+      },
+      "wrap": {
+        "sat_input": 0,
+        "sat_table": 0,
+        "sat_product": 0,
+        "sat_product32": 2,
+        "sat_output": 0,
+        "n_samples": 2400,
+        "n_frames": 6,
+        "n_frames_saturated": 0
+      },
+      "no_nan_inf": true,
+      "pass": true
+    },
+    "independent_auc": {
+      "hand": 0.5375,
+      "numpy_metrics": 0.5375,
+      "abs_diff": 0.0,
+      "pass": true
+    }
+  },
+  "resource_q15": {
+    "rom_bits": 18496,
+    "rom_bytes": 2312,
+    "rom_mult_bits": 12032,
+    "rom_window_bits": 6400,
+    "ram_bits": 82992,
+    "ram_bytes": 10374,
+    "ram_frame_bits": 6000,
+    "ram_fft_bits": 25600,
+    "ram_deriv_bits": 25600,
+    "ram_psi_acc_bits": 25600,
+    "bits": 15
+  },
+  "mult_count": {
+    "fft_complex_mults": 1728.8,
+    "fft_real_mults": 6915.1,
+    "derivative_complex_mults": 800.0,
+    "derivative_real_mults": 3200.0,
+    "psi_real_mults": 800,
+    "window_real_mults": 0,
+    "total_real_mults": 10915
+  },
+  "pass": true
+}

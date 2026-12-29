@@ -1,0 +1,329 @@
+{
+ "meta": {
+  "source_csv": "D:\\SCI_Agent_Workspace\\12_SMFTEO_Proof\\experiments\\E4\\run_v2_20261121_123205\\records_checkpoint.csv",
+  "n_frames": 493050,
+  "n_cells": 13100,
+  "n_utts": 2620,
+  "n_speakers": 40,
+  "bootstrap_unit": "utt_id (cluster: all frames of one utterance resampled together)",
+  "n_boot": 2000,
+  "seed": 20261122,
+  "tost_margin": 0.01,
+  "tost_rule": "equivalent iff 90% bootstrap CI of paired AUC difference is contained in (-0.01, 0.01)",
+  "oracle_candidates": [
+   "fixed_05",
+   "raw_psi_d",
+   "energy"
+  ],
+  "index_assertions": {
+   "frame_level_dup_rows_within_cell": 479950,
+   "utt_with_multiple_speakers": 0,
+   "per_snr": {
+    "-5.0": {
+     "n_cells": 2620,
+     "n_utt": 2620,
+     "dup_utt_snr": 0,
+     "n_speaker": 40
+    },
+    "0.0": {
+     "n_cells": 2620,
+     "n_utt": 2620,
+     "dup_utt_snr": 0,
+     "n_speaker": 40
+    },
+    "5.0": {
+     "n_cells": 2620,
+     "n_utt": 2620,
+     "dup_utt_snr": 0,
+     "n_speaker": 40
+    },
+    "10.0": {
+     "n_cells": 2620,
+     "n_utt": 2620,
+     "dup_utt_snr": 0,
+     "n_speaker": 40
+    },
+    "15.0": {
+     "n_cells": 2620,
+     "n_utt": 2620,
+     "dup_utt_snr": 0,
+     "n_speaker": 40
+    }
+   }
+  },
+  "timing_secs": {
+   "load": 20.64,
+   "cell_auc": 54.53,
+   "bootstrap": 35.5,
+   "total": 150.28
+  },
+  "brute_force_auc_max_err": 0.0
+ },
+ "snr": {
+  "-5.0": {
+   "snr_db": -5.0,
+   "n_utt": 2620,
+   "n_cells": 2620,
+   "oracle_rule": "ex-post per-bucket argmax mean cell AUC among {fixed alpha=0.5, raw Psi_d, energy}; oracle portfolio, not a deployable method",
+   "oracle_baseline": "fixed_05",
+   "oracle_baseline_auc": 0.8429009203310872,
+   "d_star_auc": 0.8225986568212411,
+   "method_mean_cell_auc": {
+    "d_star": 0.8225986568212411,
+    "teo_a1": 0.808163991535845,
+    "raw_psi_d": 0.8225986568212411,
+    "fixed_05": 0.8429009203310872,
+    "energy": 0.7968197785666845
+   },
+   "oracle": {
+    "point": -0.020302263509846052,
+    "ci95": [
+     -0.02330569045309046,
+     -0.017316434527762197
+    ],
+    "ci90": [
+     -0.022869933645232526,
+     -0.017719006673094905
+    ],
+    "tost_margin": 0.01,
+    "tost_pass_001": false,
+    "tost_note": "TOST equivalence at margin 0.01: equivalent iff the 90% CI of the paired difference lies inside (-0.01, 0.01); the 90% CI is the standard TOST confidence level (two one-sided tests at alpha=0.05)."
+   },
+   "fixed_05": {
+    "point": -0.020302263509846052,
+    "ci95": [
+     -0.02330569045309046,
+     -0.017316434527762197
+    ],
+    "ci90": [
+     -0.022869933645232526,
+     -0.017719006673094905
+    ]
+   },
+   "teo_a1": {
+    "point": 0.014434665285396038,
+    "ci95": [
+     0.009940536194245156,
+     0.01893154812736163
+    ],
+    "ci90": [
+     0.010673308653755537,
+     0.018194355373793564
+    ]
+   },
+   "point_consistency_check": "cell-level mean == utterance-level mean"
+  },
+  "0.0": {
+   "snr_db": 0.0,
+   "n_utt": 2620,
+   "n_cells": 2620,
+   "oracle_rule": "ex-post per-bucket argmax mean cell AUC among {fixed alpha=0.5, raw Psi_d, energy}; oracle portfolio, not a deployable method",
+   "oracle_baseline": "raw_psi_d",
+   "oracle_baseline_auc": 0.9216935253204542,
+   "d_star_auc": 0.9216935253204542,
+   "method_mean_cell_auc": {
+    "d_star": 0.9216935253204542,
+    "teo_a1": 0.8660413467408451,
+    "raw_psi_d": 0.9216935253204542,
+    "fixed_05": 0.9104904308407159,
+    "energy": 0.917960991456196
+   },
+   "oracle": {
+    "point": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "ci90": [
+     0.0,
+     0.0
+    ],
+    "tost_margin": 0.01,
+    "tost_pass_001": true,
+    "tost_note": "TOST equivalence at margin 0.01: equivalent iff the 90% CI of the paired difference lies inside (-0.01, 0.01); the 90% CI is the standard TOST confidence level (two one-sided tests at alpha=0.05)."
+   },
+   "fixed_05": {
+    "point": 0.011203094479738373,
+    "ci95": [
+     0.009141218067459688,
+     0.013225885631827817
+    ],
+    "ci90": [
+     0.00946766763581066,
+     0.012877549613390066
+    ]
+   },
+   "teo_a1": {
+    "point": 0.05565217857960926,
+    "ci95": [
+     0.05192349181449115,
+     0.0596205655780654
+    ],
+    "ci90": [
+     0.05250009864958348,
+     0.05893707518607986
+    ]
+   },
+   "point_consistency_check": "cell-level mean == utterance-level mean"
+  },
+  "5.0": {
+   "snr_db": 5.0,
+   "n_utt": 2620,
+   "n_cells": 2620,
+   "oracle_rule": "ex-post per-bucket argmax mean cell AUC among {fixed alpha=0.5, raw Psi_d, energy}; oracle portfolio, not a deployable method",
+   "oracle_baseline": "energy",
+   "oracle_baseline_auc": 0.9798119054755315,
+   "d_star_auc": 0.9736641095500465,
+   "method_mean_cell_auc": {
+    "d_star": 0.9736641095500465,
+    "teo_a1": 0.914903809452817,
+    "raw_psi_d": 0.9736641095500465,
+    "fixed_05": 0.9565068327583408,
+    "energy": 0.9798119054755315
+   },
+   "oracle": {
+    "point": -0.006147795925484896,
+    "ci95": [
+     -0.0073340224418142475,
+     -0.005134502365308785
+    ],
+    "ci90": [
+     -0.007136215284095891,
+     -0.005296884512371946
+    ],
+    "tost_margin": 0.01,
+    "tost_pass_001": true,
+    "tost_note": "TOST equivalence at margin 0.01: equivalent iff the 90% CI of the paired difference lies inside (-0.01, 0.01); the 90% CI is the standard TOST confidence level (two one-sided tests at alpha=0.05)."
+   },
+   "fixed_05": {
+    "point": 0.017157276791705887,
+    "ci95": [
+     0.015707272939724792,
+     0.01876701637387043
+    ],
+    "ci90": [
+     0.01591358537013984,
+     0.018538766810275636
+    ]
+   },
+   "teo_a1": {
+    "point": 0.058760300097229594,
+    "ci95": [
+     0.055506707446175085,
+     0.06236246119285827
+    ],
+    "ci90": [
+     0.05605427201320291,
+     0.06181347354260643
+    ]
+   },
+   "point_consistency_check": "cell-level mean == utterance-level mean"
+  },
+  "10.0": {
+   "snr_db": 10.0,
+   "n_utt": 2620,
+   "n_cells": 2620,
+   "oracle_rule": "ex-post per-bucket argmax mean cell AUC among {fixed alpha=0.5, raw Psi_d, energy}; oracle portfolio, not a deployable method",
+   "oracle_baseline": "energy",
+   "oracle_baseline_auc": 0.9964604095985297,
+   "d_star_auc": 0.9926148157524248,
+   "method_mean_cell_auc": {
+    "d_star": 0.9926148157524248,
+    "teo_a1": 0.9519121875454434,
+    "raw_psi_d": 0.9926148157524248,
+    "fixed_05": 0.9828097611864018,
+    "energy": 0.9964604095985297
+   },
+   "oracle": {
+    "point": -0.0038455938461050246,
+    "ci95": [
+     -0.004382543327799032,
+     -0.0033130373451861666
+    ],
+    "ci90": [
+     -0.004303667789033907,
+     -0.00339446167302799
+    ],
+    "tost_margin": 0.01,
+    "tost_pass_001": true,
+    "tost_note": "TOST equivalence at margin 0.01: equivalent iff the 90% CI of the paired difference lies inside (-0.01, 0.01); the 90% CI is the standard TOST confidence level (two one-sided tests at alpha=0.05)."
+   },
+   "fixed_05": {
+    "point": 0.009805054566023054,
+    "ci95": [
+     0.008783086076258073,
+     0.0108060726564383
+    ],
+    "ci90": [
+     0.008974683368686662,
+     0.010641753773429742
+    ]
+   },
+   "teo_a1": {
+    "point": 0.040702628206981374,
+    "ci95": [
+     0.03777610898007193,
+     0.043438547749110955
+    ],
+    "ci90": [
+     0.03824344142363909,
+     0.042955716394735735
+    ]
+   },
+   "point_consistency_check": "cell-level mean == utterance-level mean"
+  },
+  "15.0": {
+   "snr_db": 15.0,
+   "n_utt": 2620,
+   "n_cells": 2620,
+   "oracle_rule": "ex-post per-bucket argmax mean cell AUC among {fixed alpha=0.5, raw Psi_d, energy}; oracle portfolio, not a deployable method",
+   "oracle_baseline": "energy",
+   "oracle_baseline_auc": 0.9996226645697861,
+   "d_star_auc": 0.9976888980606378,
+   "method_mean_cell_auc": {
+    "d_star": 0.9976888980606378,
+    "teo_a1": 0.9760926912820543,
+    "raw_psi_d": 0.9976888980606378,
+    "fixed_05": 0.9948751379969574,
+    "energy": 0.9996226645697861
+   },
+   "oracle": {
+    "point": -0.00193376650914819,
+    "ci95": [
+     -0.002337467562300579,
+     -0.001562554430964499
+    ],
+    "ci90": [
+     -0.002262517964847801,
+     -0.0016239796429244598
+    ],
+    "tost_margin": 0.01,
+    "tost_pass_001": true,
+    "tost_note": "TOST equivalence at margin 0.01: equivalent iff the 90% CI of the paired difference lies inside (-0.01, 0.01); the 90% CI is the standard TOST confidence level (two one-sided tests at alpha=0.05)."
+   },
+   "fixed_05": {
+    "point": 0.002813760063680547,
+    "ci95": [
+     0.002266119874759347,
+     0.0033704331631931824
+    ],
+    "ci90": [
+     0.0023424152580879686,
+     0.0032635197049557738
+    ]
+   },
+   "teo_a1": {
+    "point": 0.021596206778583642,
+    "ci95": [
+     0.01974747056415512,
+     0.023639127506123316
+    ],
+    "ci90": [
+     0.02000635674028588,
+     0.02320198348989016
+    ]
+   },
+   "point_consistency_check": "cell-level mean == utterance-level mean"
+  }
+ }
+}

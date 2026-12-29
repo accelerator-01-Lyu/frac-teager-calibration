@@ -1,0 +1,1 @@
+# E5 STATUS — whisper-vs-normal cue detection: `status: blocked` (EXPLORATORY, E0 gate FAIL; not confirmatory) — no legally obtainable parallel whisper corpus in session; no formal whisper detection numbers produced.

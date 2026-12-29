@@ -1,0 +1,5 @@
+noise_kind,alpha_D*,alpha_SNR*,alpha_kurtosis,delta_alpha_D_minus_SNR
+white,0.35,0.22,1.5,0.13
+butterworth,0.28,0.21,1.41,0.07
+pink,0.32,0.27,1.42,0.05
+two_band,0.01,0.0,1.5,0.01

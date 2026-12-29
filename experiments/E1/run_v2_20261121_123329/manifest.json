@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "experiment": "E1",
+  "created_utc": "2026-11-21T04:43:51.707351Z",
+  "command": "run_e1_v2.py full",
+  "python": "3.13.18",
+  "platform": "win32",
+  "protocol_version": "v2",
+  "theory_v2_commit": "alpha_d_cv_corrected(cov_by_alpha=dev_noise_only)",
+  "theory_v2_functions": [
+    "alpha_d_cv_corrected({alpha, snr}, cov_by_alpha=CV_dev)"
+  ],
+  "supersedes": "run_full_20261121_040555",
+  "n_seeds": 20,
+  "seed_expansion": "10->20, pre-registered",
+  "params": {
+    "mode": "full-v2-full",
+    "fs": 16000,
+    "f_s_hz": 1000.0,
+    "a_s": 1.0,
+    "n_win_samples": 160,
+    "window_ms": 10.0,
+    "edge_frac": 0.2,
+    "n_periods": 10,
+    "alpha_grid": "[0,1.5] step 0.01 (core.alpha_grid)",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "n_seeds": 20,
+    "seed_expansion": "10->20, pre-registered",
+    "noises": [
+      "white",
+      "butterworth",
+      "pink",
+      "two_band"
+    ],
+    "snr_db": [
+      -5.0,
+      0.0,
+      5.0,
+      10.0,
+      15.0
+    ],
+    "r_per_class": 60,
+    "r_dev": 60,
+    "bootstrap_n": 1000,
+    "bootstrap_unit": "utterance/realization cluster",
+    "betas": [
+      0.01,
+      0.05
+    ],
+    "protocol_version": "v2",
+    "theory_v2_commit": "alpha_d_cv_corrected(cov_by_alpha=dev_noise_only)",
+    "theory_v2_functions": [
+      "alpha_d_cv_corrected({alpha, snr}, cov_by_alpha=CV_dev)"
+    ],
+    "supersedes": "run_full_20261121_040555",
+    "selection_schemes": {
+      "alpha_SNR*": "old SNR proxy: oracle moment_fn argmax SNR_α",
+      "alpha_D_foc": "old FOC/deflection: baselines.alpha_d_star (Isserlis working null variance)",
+      "alpha_D_cv": "v2: argmax SNR_α/CV(α), CV=σ̂₀/B̂ from dev noise-only (theory_v2 P2)",
+      "TEO_a1": "classical TEO α=1, frozen baseline"
+    }
+  },
+  "data_version": "synthetic-v1: 16kHz tone + 4 Gaussian colored-noise families; v2 variable-CV order selection",
+  "contract_compliance": {
+    "shared_core": true,
+    "same_split": true,
+    "same_threshold_rule": true,
+    "same_alpha_grid": true,
+    "same_metric_implementation": true,
+    "thresholds_relaxed": false,
+    "per_cell_bootstrap": "omitted in this time-boxed v2 run; per-cell bootstrap CI columns are null. All reported CIs are pooled cell-level cluster bootstrap over per-cell point estimates (realization cluster unit, 1000 resamples), matching the old REPORT §4 headline aggregation.",
+    "note": "Theory-upgrade-only change (protocol §2.3): order-selection definition for α_D*. Seeds, counts, grid, frames, FFT, metrics, TEO baseline and dev-only threshold calibration frozen from old run; test never selects α or threshold."
+  },
+  "n_rows": 1600,
+  "results_files": [
+    "results.csv",
+    "results.json",
+    "per_seed.csv",
+    "paired_diffs.csv",
+    "orders.csv",
+    "cv_curves.csv",
+    "cv_cell_selection.csv",
+    "summary.json"
+  ],
+  "elapsed_s": 620.4977096000075
+}

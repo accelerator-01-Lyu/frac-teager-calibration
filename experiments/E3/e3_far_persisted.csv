@@ -1,0 +1,7 @@
+arm,train_noise,test_noise,n_h0,far_01,far_01_lo,far_01_hi,far_05,far_05_lo,far_05_hi
+estimated_test,pooled,pooled,28800,0.010417,0.009308,0.011656,0.052917,0.05039,0.055562
+oracle_test,pooled,pooled,28800,0.015,0.013659,0.01647,0.082917,0.079787,0.086157
+transferred,pooled,pooled,28800,0.113646,0.110032,0.117363,0.170833,0.166531,0.175224
+transferred,train_eq_test,train_eq_test,7200,0.015,0.01244,0.018077,0.061667,0.056341,0.06746
+transferred,broadband_set,broadband_set,16200,0.028519,0.026065,0.031196,0.084074,0.079899,0.088446
+transferred,two_band_source,two_band_source,7200,0.222917,0.213452,0.232677,0.2425,0.232739,0.252535

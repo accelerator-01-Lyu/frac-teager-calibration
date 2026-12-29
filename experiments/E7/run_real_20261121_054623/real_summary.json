@@ -1,0 +1,66 @@
+{
+  "real": {
+    "MS-SNSD": {
+      "n_utterances": 60,
+      "n_speakers": "unknown",
+      "duration_hours": 0.2034,
+      "io_wall_s": 0.553481,
+      "split": "clean_test (official test)",
+      "batched": {
+        "rtf_mean": 0.015858,
+        "rtf_median": 0.015625,
+        "rtf_p95": 0.01833,
+        "rtf_max": 0.023575,
+        "params": 0
+      },
+      "per_frame": {
+        "rtf_mean": 0.10665,
+        "rtf_median": 0.105664,
+        "rtf_p95": 0.12837,
+        "rtf_max": 0.148228,
+        "params": 0
+      }
+    },
+    "LibriSpeech": {
+      "n_utterances": 20,
+      "n_speakers": 19,
+      "duration_hours": 0.0401,
+      "io_wall_s": 1.484273,
+      "split": "dev-clean",
+      "batched": {
+        "rtf_mean": 0.016524,
+        "rtf_median": 0.016308,
+        "rtf_p95": 0.020567,
+        "rtf_max": 0.02262,
+        "params": 0
+      },
+      "per_frame": {
+        "rtf_mean": 0.106135,
+        "rtf_median": 0.103317,
+        "rtf_p95": 0.123422,
+        "rtf_max": 0.154669,
+        "params": 0
+      }
+    }
+  },
+  "reference_backends": [
+    {
+      "method": "WebRTC VAD",
+      "available": false,
+      "params": null,
+      "params_note": "unavailable: dependency",
+      "wall_s": null,
+      "rtf": null,
+      "detail": "python package `webrtcvad` not installed; no prebuilt wheel for CPython 3.13 on this host (sdist build requires a C toolchain; install attempted and failed)."
+    },
+    {
+      "method": "Silero VAD",
+      "available": false,
+      "params": null,
+      "params_note": "unavailable: dependency",
+      "wall_s": null,
+      "rtf": null,
+      "detail": "`torch` not installed; Silero model loads only via torch.hub and no cached model bundle is present."
+    }
+  ]
+}

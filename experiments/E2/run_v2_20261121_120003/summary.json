@@ -1,0 +1,228 @@
+{
+  "protocol_version": "v2",
+  "supersedes": "run_full_20261121_065854",
+  "theory_v2_commit": "rank_invariance_check",
+  "verdict": "FULL",
+  "n_seeds_completed": 20,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "noises_completed": [
+    "butterworth",
+    "pink",
+    "two_band",
+    "white"
+  ],
+  "n_rows": 3200,
+  "n_paired": 1600,
+  "n_cells_total": 400,
+  "n_cells_completed": 400,
+  "n_sidecar_cells": 316,
+  "pooled_store_note": "Pooled record-level scores are rebuilt only from score sidecars; pre-restart cells without a sidecar contribute their checkpoint metric rows but not pooled scores.",
+  "not_run": [],
+  "pooled": {
+    "scopes": {
+      "ALL": {
+        "point": 0.15680310856710306,
+        "ci_low": 0.15045101778987838,
+        "ci_high": 0.16240974813461143,
+        "n_boot": 1000,
+        "n_seeds": 16,
+        "definition": "record-level concat across noise families x seeds at fixed (arm,snr); Z-raw paired AUC difference; point = mean over arm x snr; CI = seed-cluster bootstrap 1000 resamples (cluster=seed), percentile 2.5/97.5."
+      },
+      "butterworth": {
+        "point": -2.897135416666252e-05,
+        "ci_low": -7.94460720486162e-05,
+        "ci_high": 2.7891710069455895e-05,
+        "n_boot": 1000,
+        "n_seeds": 16,
+        "definition": "record-level concat across seeds within one noise family at fixed (arm,snr); Z-raw paired AUC difference; point = mean over arm x snr; CI = seed-cluster bootstrap 1000 (cluster=seed)."
+      },
+      "pink": {
+        "point": -0.00013270399305556068,
+        "ci_low": -0.00022201605902777562,
+        "ci_high": -2.8279622395829856e-05,
+        "n_boot": 1000,
+        "n_seeds": 16,
+        "definition": "record-level concat across seeds within one noise family at fixed (arm,snr); Z-raw paired AUC difference; point = mean over arm x snr; CI = seed-cluster bootstrap 1000 (cluster=seed)."
+      },
+      "two_band": {
+        "point": -1.8337673611112938e-05,
+        "ci_low": -9.096950954861348e-05,
+        "ci_high": 6.120605468749983e-05,
+        "n_boot": 1000,
+        "n_seeds": 16,
+        "definition": "record-level concat across seeds within one noise family at fixed (arm,snr); Z-raw paired AUC difference; point = mean over arm x snr; CI = seed-cluster bootstrap 1000 (cluster=seed)."
+      },
+      "white": {
+        "point": -4.4938271604944016e-05,
+        "ci_low": -9.867701099537273e-05,
+        "ci_high": 1.0422092013879776e-05,
+        "n_boot": 1000,
+        "n_seeds": 16,
+        "definition": "record-level concat across seeds within one noise family at fixed (arm,snr); Z-raw paired AUC difference; point = mean over arm x snr; CI = seed-cluster bootstrap 1000 (cluster=seed)."
+      }
+    }
+  },
+  "B_audit": {
+    "oracle": {
+      "mean_B_rel_residual_emp": 0.01993322018859678,
+      "max_abs_B_rel_residual_emp": 0.1357979975660818,
+      "min_B_rel_residual_emp": -0.03306553240476448
+    },
+    "estimated": {
+      "mean_B_rel_residual_emp": -0.009195408504679797,
+      "max_abs_B_rel_residual_emp": 0.0698834238238752,
+      "min_B_rel_residual_emp": -0.0698834238238752
+    }
+  },
+  "B_by_family": {
+    "butterworth": {
+      "oracle": {
+        "mean": 0.015570523757119294,
+        "max_abs": 0.06521070309014178
+      },
+      "estimated": {
+        "mean": -0.034249433119694854,
+        "max_abs": 0.059164322975287204
+      }
+    },
+    "pink": {
+      "oracle": {
+        "mean": 0.05103966353001809,
+        "max_abs": 0.1357979975660818
+      },
+      "estimated": {
+        "mean": 0.025309332154952176,
+        "max_abs": 0.05505421316566479
+      }
+    },
+    "two_band": {
+      "oracle": {
+        "mean": 0.002066373091116674,
+        "max_abs": 0.03306553240476448
+      },
+      "estimated": {
+        "mean": 0.007705813100378032,
+        "max_abs": 0.03667900644966914
+      }
+    },
+    "white": {
+      "oracle": {
+        "mean": 0.011056320376133057,
+        "max_abs": 0.07000315623478583
+      },
+      "estimated": {
+        "mean": -0.03554734615435454,
+        "max_abs": 0.0698834238238752
+      }
+    }
+  },
+  "delta": {
+    "estimated": {
+      "mean_delta_H0": 54.067039502746205,
+      "mean_delta_H1": 1.8157841257183245,
+      "H0_by_snr": {
+        "-5.0": 185.43409602754468,
+        "0.0": 58.63940993014214,
+        "5.0": 18.543409602754473,
+        "10.0": 5.863940993014229,
+        "15.0": 1.854340960275445
+      }
+    },
+    "oracle": {
+      "mean_delta_H0": 44.49386757186894,
+      "mean_delta_H1": 1.2868251595785956,
+      "H0_by_snr": {
+        "-5.0": 152.60092262939094,
+        "0.0": 48.25664885520066,
+        "5.0": 15.260092262939105,
+        "10.0": 4.825664885520068,
+        "15.0": 1.5260092262939093
+      }
+    }
+  },
+  "negative_controls_auc": {
+    "control_shuffle_labels": 0.4713888888888889,
+    "control_random_alpha": 0.7472222222222222
+  },
+  "elapsed_wall_sec": 1081.5,
+  "process_time_sec": 84.64,
+  "n_cells_not_run": 0,
+  "seed_coverage": {
+    "checkpoint": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "n_seeds": 20,
+      "seeds_per_family": {
+        "butterworth": 20,
+        "pink": 20,
+        "two_band": 20,
+        "white": 20
+      },
+      "note": "All 400 grid cells (4 families x 20 seeds x 5 SNRs) have checkpoint metric rows."
+    },
+    "pooled_sidecar": {
+      "seeds": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "n_seeds": 16,
+      "n_sidecar_cells": 316,
+      "note": "Record-level pooled scores are rebuilt from score sidecars only; seeds 0-3 are pre-restart cells without a sidecar and contribute checkpoint metric rows but no pooled scores. Pooled bootstrap therefore clusters over the 16 sidecar-backed seeds."
+    }
+  }
+}

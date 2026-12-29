@@ -1,0 +1,48 @@
+{
+  "mode": "pilot",
+  "fallback": null,
+  "task": "noise-domain shift (NOT whisper cross-corpus)",
+  "source_domain": "MS-SNSD noise_train + LibriSpeech dev-clean",
+  "target_domain": "DEMAND 17 environments + LibriSpeech test-clean",
+  "n_seeds": 3,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "snr_db": [
+    0.0,
+    10.0
+  ],
+  "n_target_envs": 1,
+  "target_envs": [
+    "OHALLWAY"
+  ],
+  "source": {
+    "auc_mean": 0.804398148148148,
+    "auc_sd": 0.1156550608793056,
+    "n_cells": 6
+  },
+  "target": {
+    "auc_mean": 0.9421296296296297,
+    "auc_sd": 0.026595197437676042,
+    "n_cells": 6
+  },
+  "delta_auc_pooled": 0.13773148148148148,
+  "delta_ci_low": 0.05555555555555558,
+  "delta_ci_high": 0.2048611111111111,
+  "alphaD": 0.19,
+  "batch_core_validation": {
+    "max_abs": 0.0078125,
+    "max_rel": 2.1879215945355409e-16,
+    "worst_rel": 0.0
+  },
+  "speaker_overlap": [],
+  "n_dev_speakers": 40,
+  "n_test_speakers": 40,
+  "n_calib_speech": 168,
+  "n_source_eval_speech": 72,
+  "n_calib_noise": 90,
+  "n_source_eval_noise": 38,
+  "elapsed_sec": 157.37
+}

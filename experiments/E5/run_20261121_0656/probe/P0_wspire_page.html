@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<!-- ye latest code hai -->
+<html>
+    <head>
+		<link href="../assets/images/Public/favicon-16x16.png" rel="shortcut icon" type="image/png">
+        <meta charset="utf-8">
+
+        <title>SPIRE: Signal Processing Interpretation and Representation Lab</title>
+        <meta content="width=device-width, initial-scale=1" name="viewport">
+        <link href="../stylesheets/style.css" rel="stylesheet" type="text/css">
+        <link href="../stylesheets/headerfooter.css" rel="stylesheet" type="text/css">
+        <link href="../stylesheets/wSpire.css" rel="stylesheet" type="text/css">  
+        <link href="../stylesheets/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
+        <script src="../stylesheets/bootstrap/js/bootstrap.min.js"></script>
+		<script src="../customcomponents/publicCompo/href.js"></script>
+    </head>
+	
+    <body>
+        <div id="wrapper">
+        <!-- start of header -->
+        <head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<div class="header-container">
+      <a href="../index.php"><img src="../assets/images/Public/spire_logo.png" alt="Logo" class="logo"></a>
+        <a href="../index.php"><h1 class="title-name">S P I R E &nbsp;&nbsp; L A B</h1></a>
+        
+        <img src="../assets/images/Public/menu1.png" alt="Menu Icon" class="menu-icon" id="menuToggle">
+    </div>
+
+
+    <div class="topStrip">
+    <a href="../index.php" class="spire-text"><p class="planeTextWhite headertext"> S i g n a l &nbsp;&nbsp; P r o c e s s i n g
+                    &nbsp;&nbsp; I n t e r p r e t a t i o n
+                    &nbsp;&nbsp; a n d &nbsp;&nbsp; R E p r e s e n t a
+                    t i o n &nbsp;&nbsp; L A B o r a t o r y</p> </a>
+        
+    </div>
+  <div class="shadow-header">
+    
+
+    <nav id="navbarContainer" class="hidden">
+        <nav id="nav_bar">
+    <div class="personalnav">
+        <ul class="nav-menu">
+            <li><a href='about.php' class=''>About</a></li><li class='has-submenu'><a href='projects.php' class=''>Projects</a><ul class='submenu'><li><a href='sponsoredprojcts.php'>Sponsored</a></li><li><a href='amateurprojcts.php'>Amateur</a></li></ul></li><li><a href='research.php' class=''>Research</a></li><li class='has-submenu'><a href='people.php' class=''>People</a><ul class='submenu'><li><a href='currentPeople.php'>Current</a></li><li><a href='alumni.php'>Alumni</a></li></ul></li><li class='has-submenu'><a href='publications.php' class=''>Publications</a><ul class='submenu'><li><a href='allPublications.php'>All</a></li><li><a href='journals.php'>Journals</a></li><li><a href='conferences.php'>Conferences</a></li><li><a href='patents.php'>Patents</a></li></ul></li><li class='has-submenu'><a href='resources.php' class=''>Resources</a><ul class='submenu'><li><a href='software.php'>Software</a></li><li><a href='database.php'>Database</a></li><li><a href='facilities.php'>Facilities</a></li></ul></li><li><a href='gallery.php' class=''>Gallery</a></li><li><a href='openings.php' class=''>Openings</a></li><li class='has-submenu'><a href='labEvents.php' class=''>Lab Events</a><ul class='submenu'><li><a href='spire10.php'>Spire 10</a></li><li><a href='events.php'>Events</a></li><li><a href='talks.php'>Talks</a></li><li><a href='news.php'>News</a></li></ul></li><li><a href='links.php' class=''>Links</a></li>        </ul>
+    </div>
+</nav>
+<style>
+.arrow-down {
+    font-size: 0.7em;
+    margin-left: 4px;
+    vertical-align: middle;
+}
+
+/* Desktop submenu display */
+@media (min-width: 1025px) {
+    .submenu {
+        display: none;
+        position: absolute;
+        background-color: #e35328;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        z-index: 100;
+    }
+    
+    .has-submenu:hover .submenu {
+        display: block;
+    }
+}
+
+/* Mobile submenu display */
+@media (max-width: 1024px) {
+    .submenu {
+        display: none;
+        padding-left: 15px;
+    }
+    
+    .has-submenu.open .arrow-down {
+        transform: rotate(180deg);
+        display: inline-block;
+        transition: transform 0.3s;
+    }
+}
+
+</style>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> 
+<script>
+// $(document).ready(function() {
+//     // Make sure submenus are hidden on mobile initially
+//     if (window.innerWidth < 1025) {
+//         $('.submenu').hide();
+//     }
+    
+//     // For mobile view: Handle submenu toggling
+//     $('.has-submenu > a').click(function(e) {
+//         if (window.innerWidth < 1025) {
+//             e.preventDefault(); // Prevent navigation on parent items with submenus
+            
+//             const $parent = $(this).parent('.has-submenu');
+//             const $submenu = $(this).siblings('.submenu');
+            
+//             // Toggle parent class for arrow rotation and visual indicator
+//             $parent.toggleClass('open');
+            
+//             // If this submenu is already open, just close it
+//             if ($submenu.is(':visible')) {
+//                 $submenu.slideUp('fast');
+//                 $parent.removeClass('open');
+//             } else {
+//                 // Close all other submenus
+//                 $('.submenu').not($submenu).slideUp();
+//                 $('.has-submenu').not($parent).removeClass('open');
+                
+//                 // Open this submenu
+//                 $submenu.slideDown();
+//             }
+//         }
+//     });
+    
+//     // Adjust submenu behavior when window is resized
+//     $(window).resize(function() {
+//         if (window.innerWidth >= 1025) {
+//             // Reset submenu display for desktop view
+//             $('.submenu').css('display', '');
+//             $('.has-submenu').removeClass('open');
+//         } else {
+//             // Hide all submenus by default in mobile view
+//             $('.submenu').hide();
+//             $('.has-submenu').removeClass('open');
+//         }
+//     });
+// });
+
+$(document).ready(function() {
+    // Toggle main menu when menu icon is clicked
+    $("#menuToggle").click(function() {
+        $(".nav-menu").toggleClass("show");
+    });
+    
+    // Make sure submenus are hidden on mobile initially
+    if (window.innerWidth < 1025) {
+        $('.submenu').hide();
+    }
+    
+    // For mobile view: Handle submenu toggling with separate toggle button
+    $('.has-submenu').each(function() {
+        // Add a separate toggle button inside the parent menu item's anchor tag
+        const $parentLink = $(this).find('> a');
+        const $toggleBtn = $('<span class="submenu-toggle">&#9660;</span>');
+        $parentLink.append($toggleBtn);
+        
+        // Handle toggle button click to show/hide submenu
+        $toggleBtn.click(function(e) {
+            e.preventDefault(); // Prevent navigation from occurring
+            e.stopPropagation(); // Prevent click from bubbling to parent
+            
+            const $parent = $(this).closest('.has-submenu');
+            const $submenu = $parent.find('.submenu');
+            
+            // Toggle parent class for arrow rotation and visual indicator
+            $parent.toggleClass('open');
+            
+            // If this submenu is already open, just close it
+            if ($submenu.is(':visible')) {
+                $submenu.slideUp();
+                $parent.removeClass('open');
+            } else {
+                // Close all other submenus
+                $('.submenu').not($submenu).slideUp();
+                $('.has-submenu').not($parent).removeClass('open');
+                
+                // Open this submenu
+                $submenu.slideDown();
+            }
+        });
+    });
+    
+    // Adjust submenu behavior when window is resized
+    $(window).resize(function() {
+        if (window.innerWidth >= 1025) {
+            // Reset submenu display for desktop view
+            $('.submenu').css('display', '');
+            $('.has-submenu').removeClass('open');
+            // Hide toggle buttons in desktop view
+            $('.submenu-toggle').hide();
+        } else {
+            // Hide all submenus by default in mobile view
+            $('.submenu').hide();
+            $('.has-submenu').removeClass('open');
+            // Show toggle buttons in mobile view
+            $('.submenu-toggle').show();
+        }
+    });
+    
+    // Initially hide toggle buttons if in desktop view
+    if (window.innerWidth >= 1025) {
+        $('.submenu-toggle').hide();
+    }
+});
+</script>    </nav>
+  </div>
+
+    <!-- <script>
+        document.addEventListener('DOMContentLoaded', function() {
+          const menuToggle = document.getElementById('menuToggle');
+          const navbarContainer = document.getElementById('navbarContainer');
+
+          menuToggle.addEventListener('click', function() {
+            navbarContainer.classList.toggle('hidden');
+          });
+        });
+    </script> -->
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+    const menuToggle = document.getElementById('menuToggle');
+    const navbarContainer = document.getElementById('navbarContainer');
+
+    // Function to set default navbar visibility based on screen size
+    function setNavbarVisibility() {
+      // console.log("Window Width:", window.innerWidth);
+      if (window.innerWidth >= 1025) {
+          navbarContainer.style.display = "block";
+          // console.log("Navbar Display:", navbarContainer.style.display);
+      } else {
+          navbarContainer.style.display = "none";
+          // console.log("Navbar Display:", navbarContainer.style.display);
+      }
+    }
+    menuToggle.addEventListener('click', function() {
+      // console.log("Click Event");
+      if (navbarContainer.style.display === "block") {
+          navbarContainer.style.display = "none";
+      } else {
+          navbarContainer.style.display = "block";
+      }
+      // console.log("Navbar Display:", navbarContainer.style.display);
+    });
+
+    // Toggle navbar on menu icon click
+    menuToggle.addEventListener('click', function() {
+        navbarContainer.classList.toggle('hidden'); // Toggle navbar visibility
+    });
+
+    // Set initial visibility on load
+    setNavbarVisibility();
+
+    // Ensure resize event doesn't override manual toggling
+    window.addEventListener('resize', function() {
+        if (window.innerWidth >= 1025 && navbarContainer.classList.contains('hidden')) {
+            navbarContainer.classList.remove('hidden'); // Restore visibility after resize
+        } else if (window.innerWidth < 1025) {
+            navbarContainer.classList.add('hidden'); // Hide on smaller screens
+        }
+    });
+});
+
+
+      </script>
+
+</body>
+
+        <!-- end of header -->
+        <div id="body">
+            <!-- start of navbar -->
+                        <!-- end of navbar -->
+
+            <div class="container">
+                <br>
+                <div class="font20">
+                    <a href="resources.php"> RESOURCES </a> &gt; 
+                    <a href="database.php"> DATABASE</a> &gt;
+                    WSPIRE
+                </div>
+            </div>
+
+            <div class="container margn-bot70">
+                <div class="softwarePannel minht100">
+                    <h2 class="textcenter title">Wspire Corpus</h2>
+                    <div class="row padding20">
+
+                    <div class="row"><div class="col-md-2 textcenter"><button type="button" class="my-btn tabs" onclick="location.href = '#about'">About</button></div><div class="col-md-2 textcenter"><button type="button" class="my-btn tabs" onclick="location.href = '#recording'">Recording and Setup</button></div><div class="col-md-2 textcenter"><button type="button" class="my-btn tabs" onclick="location.href = '#firsttable'">Speaker Information</button></div><div class="col-md-2 textcenter"><button type="button" class="my-btn tabs" onclick="location.href = '#data'">Data</button></div><div class="col-md-2 textcenter"><button type="button" class="my-btn tabs" onclick="location.href = '#people'">People</button></div><div class="col-md-2 textcenter"><button type="button" class="my-btn tabs" onclick="location.href = '#download'">Download</button></div></div><br><br><div class="col-md-12 textcenter"><div class="textleft"><a class="anchor" name="about"></a><h2>About</h2>The Wspire corpus is an extensive multi-device speech database specifically designed to capture recordings in both neutral and whispered modes. It encompasses recordings from 88 speakers, utilizing 5 different devices to ensure diverse audio capture scenarios. The corpus features parallel recordings in both neutral and whispered speech, allowing for detailed comparative analysis. All recordings were meticulously conducted in a soundproof recording room at the Electrical Engineering Department of the Indian Institute of Science (IISc), Bangalore. The participants, who contributed to this dataset, are primarily graduate students, interns, or employees affiliated with IISc. This dataset is invaluable for research in speech processing and acoustic analysis, providing robust data across varying speech modes and recording conditions.<br><br><a href="#top"> >>top<< </a></div></div><div class="recording-section"><a class="anchor" name="recording"></a><div class="recording-content"><h2 class="recording-title">Recording and Setup</h2><p class="recording-paragraph"><strong>Audio:</strong> originally recorded at 44.1 kHz then downsampled to 16 kHz.</p><h3 class="recording-list-title"><strong>5 devices were used:</strong></h3><ul class="recording-list"><li><a href="https://zoomcorp.com/en/jp/accessories/" target="_blank">Zoom H6 Handy Recorder with XYH-6 adjustable</a></li><li><a href="https://www.philips.co.in/c-p/SHP1900_97/stereo-headphones" target="_blank">Philips Stereo Headphones SHP-1900/97</a></li><li><a href="https://www.gsmarena.com/apple_iphone_7-8064.php" target="_blank">Apple iPhone 7</a></li><li><a href="https://www.hmd.com/en_int/nokia-5-1?sku=11CO2B01A16" target="_blank">Nokia 5.1</a></li><li><a href="https://www.motorola.in/smartphones-moto-e5-plus/p" target="_blank">Motorola moto e5 plus</a></li></ul><h3 class="recording-list-title"><strong>Recording Procedure:</strong></h3><ul class="recording-list"><li>At first, every speaker was asked to speak all the sentences in the assigned set in neutral mode and then in the whispered mode.</li><li>Three different tones, each having a duration of 1 second, were used while recording.</li><li>Further, to indicate the beginning of each sentence, a tone of constant frequency of 1kHz was played.</li><li>An up-tone of 1-second duration, with frequency increasing from 1kHz to 2kHz, was played when the speaker pronounced the sentence correctly. Similarly, a down-tone of 1-second duration with frequency decreasing from 2kHz to 1kHz was played if the sentence was mispronounced.</li><li>In case of wrong pronunciation, speakers were asked to repeat the sentence</li></ul></div><div class="recording-image-container"><img src="../assets/images/Database/wspire-pic.png" alt="Recording Setup" class="recording-image"></div></div><a href="#top"> >>top<< </a><h2 style='text-align: left; margin-bottom: 20px;'>Speaker Information</h2><table class="" style="border-collapse: collapse; width: 70%; margin-left: 40px;"><a class="anchor" name="firsttable"></a><thead><tr style="background-color:rgb(255, 119, 0); color: #FFFFFF;"><th style="padding: 10px; text-align: center; border: 1px solid #ddd; font-weight: bold;">ID</th><th style="padding: 10px; text-align: center; border: 1px solid #ddd; font-weight: bold;">AGE</th><th style="padding: 10px; text-align: center; border: 1px solid #ddd; font-weight: bold;">GENDER</th><th style="padding: 10px; text-align: center; border: 1px solid #ddd; font-weight: bold;">SET</th></tr></thead><tbody><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">4</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">4</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">5</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">5</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">21</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">7</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">7</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">8</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">8</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">12</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">30</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">2</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">13</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">3</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">14</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">26</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">4</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">16</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">17</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">7</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">18</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">28</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">8</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">19</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">9</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">21</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">20</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">3</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">25</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">4</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">27</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">5</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">25</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">7</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">26</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">8</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">27</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">9</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">28</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">31</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">1</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">29</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">2</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">30</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">3</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">31</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">4</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">32</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">5</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">33</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">34</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">28</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">7</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">35</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">8</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">36</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">26</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">9</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">37</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">21</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">1</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">38</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">2</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">39</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">3</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">40</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">25</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">4</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">41</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">28</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">5</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">42</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">21</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">43</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">30</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">7</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">44</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">9</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">45</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">1</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">46</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">37</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">2</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">47</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">3</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">48</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">30</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">4</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">49</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">5</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">50</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">31</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">51</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">7</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">52</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">8</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">53</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">21</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">9</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">54</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">25</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">1</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">55</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">2</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">56</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">28</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">3</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">57</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">25</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">4</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">58</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">32</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">5</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">59</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">25</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">60</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">7</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">62</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">9</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">63</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">1</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">64</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">2</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">65</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">20</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">3</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">66</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">4</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">67</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">5</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">68</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">69</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">21</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">7</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">70</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">8</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">71</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">27</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">9</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">72</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">1</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">73</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">2</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">74</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">3</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">75</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">29</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">4</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">76</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">26</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">5</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">77</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">29</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">79</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">8</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">80</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">27</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">9</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">83</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">3</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">84</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">30</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">4</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">85</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">5</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">86</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">26</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">87</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">7</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">88</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">25</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">8</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">89</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">9</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">90</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">1</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">92</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">27</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">2</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">93</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">28</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">3</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">95</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">5</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">96</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">97</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">7</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">98</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">8</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">99</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">23</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">9</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">100</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">22</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Female</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">1</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">101</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">25</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">2</td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">102</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">24</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">Male</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">3</td></tr></tbody></table><div class="recording-section"><a class="anchor" name="data"></a><div class="recording-content"><h2 class="recording-title">Data</h2><p class="recording-paragraph">We have chosen the first 450 out of the 460 sentences which were used in the MOCHA-TIMIT corpus <a href='https://data.cstr.ed.ac.uk/mocha/mocha-timit.txt' target='_blank'>[link]</a>, as it contains phonetically balanced utterances for the speech recording.</p><p class="recording-paragraph">Further, the 450 sentences were divided into nine sets of each having 50 sentences.</p></div></div><a href="#top"> >>top<< </a><table class="" style="border-collapse: collapse; width: 50%; margin-left: 40px;"><a class="anchor" name="database"></a><thead><tr style="background-color:rgb(255, 119, 0); color: #FFFFFF;"><th style="padding: 10px; text-align: center; border: 1px solid #ddd; font-weight: bold;">SET</th><th style="padding: 10px; text-align: center; border: 1px solid #ddd; font-weight: bold;">LINK</th></tr></thead><tbody><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">1</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;"><a href="https://drive.google.com/file/d/1ebcBHhwu4zSLuQ8IxWOqgaEiJnZOkoCf/view" target="_blank">link</a></td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">2</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;"><a href="https://drive.google.com/file/d/1XAyXWR4I2E3Vr0SzeGX8w8chko9WDi9B/view" target="_blank">link</a></td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">3</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;"><a href="https://drive.google.com/file/d/1p4PdfTqtejVrBjoi8xsM-zQe3JIFG6bU/view" target="_blank">link</a></td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">4</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;"><a href="https://drive.google.com/file/d/1x-XW1PmciQSGq578mtExtSLMR7MS_HQ0/view" target="_blank">link</a></td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">5</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;"><a href="https://drive.google.com/file/d/1JwAAAuxkNVW-Owwq9CgF-QT32i7ZZx7O/view" target="_blank">link</a></td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">6</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;"><a href="https://drive.google.com/file/d/1hX44jtyTo_bzrHGIilZhGQyE0_w_Uc20/view" target="_blank">link</a></td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">7</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;"><a href="https://drive.google.com/file/d/1qYkVykOsCnbp4hZXUlaDDJWzdhz53K1y/view" target="_blank">link</a></td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">8</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;"><a href="https://drive.google.com/file/d/1SoCfncHG3yhtNsE0TJPR0YuxmOJrC9DF/view" target="_blank">link</a></td></tr><tr style="background-color: #fdf0d5;"><td style="padding: 5px; text-align: center; border: 1px solid #ddd;">9</td><td style="padding: 5px; text-align: center; border: 1px solid #ddd;"><a href="https://drive.google.com/file/d/1ntAGu2BCwSm2aCnGKMVbOjuVNn_l0Izo/view" target="_blank">link</a></td></tr></tbody></table><div class="recording-section"><a class="anchor" name="funding"></a><div class="recording-content"><h2 class="recording-title">Each audio file and its corresponding timestamp file has a unique name:</h2><h3 class="recording-list-title"></h3><ul class="recording-list"><li><strong>ID</strong> - Each speaker was given a unique id.</li><li><strong>SET</strong> - We have nine different types of sets, numbered from 1 to 9.</li><li><strong>GENDER</strong> - Male and Female ("M" and "F").</li><li><strong>MODE</strong> - Whisper, Neutral.</li><li><strong>DEVICE</strong> - Headset, Zoom, iPhone, Moto, Nokia.</li><li><strong>SENTNUM</strong> - It denotes the sentence number in the respective set.</li></ul></div></div><a href="#top"> >>top<< </a><p style="margin-bottom: 3px; margin-left: 20px"><strong>Timestamp file name:</strong>
+                                  "ID0[ID]_00[SET]_[GENDER]_[MODE]_[DEVICE]_[SENTNUM].lab"</p><p style=" margin-bottom: 30px;margin-left: 20px"><strong>Example:</strong>
+                                  “ID06_006_F_Neutral_Headset_11.lab”</p><p style="margin-bottom: 3px;margin-left: 20px"><strong>Audio file name:</strong>
+                                  “ID0[ID]_00[SET]_[GENDER]_[MODE]_[DEVICE]_[SENTNUM].wav”</p><p style="margin-left: 20px"><strong>Example:</strong>
+                                  “ID06_006_F_Neutral_Headset_11.wav”</p><div class="col-md-12"><h2>People</h2><a class="anchor" name="people"></a></div><div class="col-md-3 textcenter"><img class="circular" src="../assets/images/People/bhavesh.jpg" alt="Profile Image"><br><b class="font20">Bhavuk Singhal</b><br></div><div class="col-md-3 textcenter"><img class="circular" src="../assets/images/People/abinay_r.jpg" alt="Profile Image"><br><b class="font20">Abinay Reddy</b><br></div><div class="col-md-3 textcenter"><img class="circular" src="../assets/images/People/prasanta_g.jpg" alt="Profile Image"><br><a class="data_url" data-url="https://ee.iisc.ac.in/~prasantg/"><b class="font20">Prasanta Kumar Ghosh</b></a><br></div><div class="col-md-12"><br><a href="#top"> >>top<< </a></div><div class="col-md-12 textcenter"><div class="textleft"><a class="anchor" name="download"></a><h2>Download</h2><a href='https://spiredatasets.ee.iisc.ac.in/wspirecorpus' target='_blank'>Click here to download this dataset</a><br><br><a href="#top"> >>top<< </a></div></div>
+                </div>
+            </div>
+
+            <!-- Content will be here  -->
+        </div>
+		 <!-- start of footer -->
+         <div class="br-mobile">
+  <br class="br-mobile">
+</div>
+<div id="footer" class="container-fluid footbckgrnd">
+  <div class="row py-2 text-center text-md-start">
+    <!-- Left Logos -->
+    <div class="col-12 col-md-4 footerleft1 d-flex justify-content-center justify-content-md-start align-items-center mb-3 mb-md-0">
+      <a id="iisclink" class="planeText" onclick="srciisc_click()">
+        <img class="footer-logo" src="../assets/images/Public/iisc-logo.png" alt="IISC Logo">
+      </a>
+      <a id="eelink" class="planeText" onclick="srceelink_click()">
+        <img class="ee-logo" src="../assets/images/Public/ee_logo.png" alt="EE Logo">
+      </a>
+    </div>
+    
+    <!-- Center Content - Reduced spacing between elements -->
+    <div class="col-12 col-md-4 footercenter1 d-flex justify-content-center align-items-center mb-3 mb-md-0">
+      <div class="text-center">
+        <a class=" footertext" href="contact.php">CONTACT US</a>
+        <div class="copyright-text">
+          &copy; Copyright - 2026        </div>
+      </div>
+    </div>
+    
+    <!-- Right Social Links -->
+    <div class="col-12 col-md-4 footerright1 d-flex align-items-center justify-content-center justify-content-md-end">
+      <div class="d-flex gap-3 flex-wrap">
+        <a id="srcfblink" class="footersocial" onclick="srcfblink_click()" aria-label="Facebook">
+          <img src="../assets/images/Public/facebook.png" alt="Facebook">
+        </a>
+        <a id="srcutblink" class="footersocial" onclick="srcutblink_click()" aria-label="YouTube">
+          <img src="../assets/images/Public/youtube.png" alt="YouTube">
+        </a>
+        <a id="srcinlink" class="footersocial" onclick="srcinlink_click()" aria-label="LinkedIn">
+          <img src="../assets/images/Public/linkedin.png" alt="LinkedIn">
+        </a>
+        <a id="srcinstalink" class="footersocial" onclick="srcinstalink_click()" aria-label="Instagram">
+          <img src="../assets/images/Public/instagram.png" alt="Instagram">
+        </a>
+        <a id="srcxlink" class="footersocial" onclick="srcXlink_click()" aria-label="X">
+          <img src="../assets/images/Public/xtwitter.png" alt="X">
+        </a>
+      </div>
+    </div>
+  </div>
+</div>        <!-- end of footer -->
+
+  	    </div>
+
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../stylesheets/bootstrap/js/bootstrap.min.js"></script>
+
+    </body>
+</html>

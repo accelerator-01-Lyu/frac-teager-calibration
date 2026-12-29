@@ -1,0 +1,48 @@
+{
+  "mode": "full-partial",
+  "wall_deadline": "2026-11-21T07:30:00",
+  "started": "2026-11-21T06:59:59.683333",
+  "finished": "2026-11-21T07:30:13.216915",
+  "n_cells_done": 124,
+  "n_cells_skipped": 276,
+  "seeds_done": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "n_seeds_actual": 20,
+  "noises": [
+    "white",
+    "butterworth",
+    "pink",
+    "two_band"
+  ],
+  "snrs": [
+    -5.0,
+    0.0,
+    5.0,
+    10.0,
+    15.0
+  ],
+  "r_per_class": 60,
+  "r_dev": 60,
+  "frft_available": false,
+  "frft_reason": "DFRFT backend not bundled in Phase 0; interface reserved."
+}

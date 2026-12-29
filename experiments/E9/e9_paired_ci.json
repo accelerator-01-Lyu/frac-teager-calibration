@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "source_file": "D:\\SCI_Agent_Workspace\\12_SMFTEO_Proof\\experiments\\E9\\run_20261121_130744\\real_utterances.csv",
+    "n_utterances": 204,
+    "n_speakers": 39,
+    "n_environments": 17,
+    "cluster_unit": "speaker",
+    "cluster_members": "all utterances of a resampled speaker move together; each utterance contributes one H1 and one H0 mean Z score",
+    "n_boot": 2000,
+    "seed": 20261122,
+    "ci_method": "percentile bootstrap on paired fixed-minus-float AUC difference",
+    "auc_metric": "common.metrics.auc_rank (average-rank AUC, ties averaged)",
+    "arm_compared": "fixed Q-width vs float64 gold, same utterance set, paired resample",
+    "note": "Recomputed 2026-11-22 from persisted per-utterance Z scores; point estimates reproduce REPORT.md section 3.2 to 4 decimals."
+  },
+  "float": {
+    "auc": 0.699779
+  },
+  "widths": {
+    "Q15": {
+      "auc_fixed": 0.700836,
+      "auc_float": 0.699779,
+      "delta_point": 0.001057,
+      "ci95": [
+        -0.00024,
+        0.002946
+      ],
+      "ci90": [
+        -5.2e-05,
+        0.002521
+      ],
+      "archived_report_ci95": [
+        -0.0001,
+        0.0029
+      ],
+      "archived_report_delta": 0.0011
+    },
+    "Q13": {
+      "auc_fixed": 0.701101,
+      "auc_float": 0.699779,
+      "delta_point": 0.001322,
+      "ci95": [
+        0.000145,
+        0.00335
+      ],
+      "ci90": [
+        0.000269,
+        0.002935
+      ],
+      "archived_report_ci95": [
+        0.0001,
+        0.0033
+      ],
+      "archived_report_delta": 0.0013
+    },
+    "Q11": {
+      "auc_fixed": 0.700824,
+      "auc_float": 0.699779,
+      "delta_point": 0.001045,
+      "ci95": [
+        -0.000222,
+        0.002984
+      ],
+      "ci90": [
+        -1.1e-05,
+        0.002577
+      ],
+      "archived_report_ci95": [
+        -0.0003,
+        0.003
+      ],
+      "archived_report_delta": 0.001
+    },
+    "Q9": {
+      "auc_fixed": 0.706363,
+      "auc_float": 0.699779,
+      "delta_point": 0.006584,
+      "ci95": [
+        0.002217,
+        0.012339
+      ],
+      "ci90": [
+        0.002753,
+        0.011435
+      ],
+      "archived_report_ci95": [
+        0.002,
+        0.0119
+      ],
+      "archived_report_delta": 0.0066
+    }
+  }
+}

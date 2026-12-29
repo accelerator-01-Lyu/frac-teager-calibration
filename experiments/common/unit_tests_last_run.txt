@@ -1,0 +1,51 @@
+﻿==============================================================================
+SM-FTEO Phase 0 unit tests
+==============================================================================
+
+[PASS] 1. tone response Psi_a = a^2 w^{2a} sin^2(pi a/2)
+    f=1.0Hz a=0.25 rel.err=6.049e-16
+    f=1.0Hz a=0.50 rel.err=4.241e-16
+    f=1.0Hz a=0.75 rel.err=2.643e-16
+    f=1.0Hz a=1.00 rel.err=1.440e-15
+    f=2.0Hz a=0.25 rel.err=6.416e-16
+    f=2.0Hz a=0.50 rel.err=4.241e-16
+    f=2.0Hz a=0.75 rel.err=0.000e+00
+    f=2.0Hz a=1.00 rel.err=1.440e-15
+    f=4.0Hz a=0.25 rel.err=1.361e-15
+    f=4.0Hz a=0.50 rel.err=4.241e-16
+    f=4.0Hz a=0.75 rel.err=2.643e-16
+    f=4.0Hz a=1.00 rel.err=1.260e-15
+    worst_rel_err = 1.43986e-15
+
+[PASS] 2. alpha=1 degeneration Psi_1 = a^2 w^2
+    f=1.0Hz Psi1=3.947842e+01 a2w2=3.947842e+01 rel.err=8.999e-16
+    f=2.0Hz Psi1=1.579137e+02 a2w2=1.579137e+02 rel.err=1.080e-15
+    f=4.0Hz Psi1=6.316547e+02 a2w2=6.316547e+02 rel.err=3.600e-16
+    worst_rel_err = 1.0799e-15
+
+[PASS] 3. white-noise bias MC ~ B(a)=2 sin^2(pi a/2) M(a) (R=512, <2%)
+    a=0.25 B_ana=7.8312 B_mc=7.8033 rel.err=3.558e-03
+    a=0.50 B_ana=100.5310 B_mc=100.3584 rel.err=1.717e-03
+    a=0.75 B_ana=688.2884 B_mc=688.1510 rel.err=1.997e-04
+    worst_rel_err = 0.00355825
+
+[PASS] 4. detector sign / threshold direction
+    mean(Z|H1)=40.4800 (>0: True)
+    tau=0.0146 empirical FAR=0.0633 target beta=0.05
+    h1_mean = 40.48
+    empirical_far = 0.0633333
+
+[PASS] 5. one-sided / two-sided M(a) consistency (<1e-6)
+    a=0.20 M2=1.507691e+01 Mc=1.507691e+01 diff=0.000e+00
+    a=0.50 M2=6.369381e+01 Mc=6.369381e+01 diff=0.000e+00
+    a=0.90 M2=4.998964e+02 Mc=4.998964e+02 diff=0.000e+00
+    a=1.30 M2=4.272149e+03 Mc=4.272149e+03 diff=0.000e+00
+    worst_abs_diff = 0
+
+[PASS] 6. alpha=0: Psi_0 == 0, ratio by continuity limit
+    max |Psi_0|=8.882e-16
+    R at B=0 is NaN (no division): True
+
+==============================================================================
+RESULT: 6/6 PASS, 0 FAIL
+==============================================================================

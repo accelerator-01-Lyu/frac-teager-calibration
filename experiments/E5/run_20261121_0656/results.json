@@ -1,0 +1,38 @@
+{
+  "experiment": "E5",
+  "status": "blocked",
+  "exploratory": true,
+  "gate": "E0 frame-level gate FAIL; E5 exploratory, not confirmatory",
+  "created_local": "2026-11-21T07:04:35+08:00",
+  "created_utc": "2026-11-20T23:04:35.710Z",
+  "blocker": "blocked: all-parallel-corpora-gated",
+  "blockers": {
+    "P0_wSPIRE": "pending-license",
+    "P1_CHAINS": "blocked: LDC-license",
+    "P2_AISHELL6_Whisper": "pending-license",
+    "P3_Whi-Spe": "not-present",
+    "P4_wTIMIT": "blocked: wTIMIT-license"
+  },
+  "data": {
+    "corpus": null,
+    "language": null,
+    "n_speakers": 0,
+    "n_utterances": 0,
+    "n_seeds": 0,
+    "seeds": []
+  },
+  "metrics": {
+    "auc": null,
+    "balanced_accuracy": null,
+    "eer": null,
+    "pd_far_1pct": null,
+    "pd_far_5pct": null,
+    "d_prime": null,
+    "note": "No formal whisper detection numbers produced; do not claim whisper detection capability in the manuscript."
+  },
+  "baselines_run": [],
+  "per_seed_csv": null,
+  "results_csv": null,
+  "conclusion": "E5 did not run: no legally obtainable parallel whisper/normal corpus. All metric fields null by design; no numbers were imputed or synthesized.",
+  "CONTRACT-COMPLIANCE": "N/A (blocked) - shared core not invoked; no split/threshold/alpha-grid/metric execution; no fabricated results."
+}

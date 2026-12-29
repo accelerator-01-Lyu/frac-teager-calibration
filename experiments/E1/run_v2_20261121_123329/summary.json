@@ -1,0 +1,313 @@
+{
+  "run_id": "run_v2_20261121_123329",
+  "supersedes": "run_full_20261121_040555",
+  "mode": "full-v2-full",
+  "elapsed_s": 620.4977096000075,
+  "pooled_auc": {
+    "all_cells": {
+      "alpha_SNR*": 0.8488513888888889,
+      "alpha_D_foc": 0.9605909722222222,
+      "alpha_D_cv": 0.9632986111111111,
+      "TEO_a1": 0.9196819444444445
+    },
+    "excl_two_band": {
+      "alpha_SNR*": 0.9651351851851852,
+      "alpha_D_foc": 0.9633592592592592,
+      "alpha_D_cv": 0.9669712962962963,
+      "TEO_a1": 0.9154444444444444
+    }
+  },
+  "per_noise_auc": {
+    "butterworth": {
+      "alpha_SNR*": 0.9645138888888889,
+      "alpha_D_foc": 0.9650916666666667,
+      "alpha_D_cv": 0.9650111111111112,
+      "TEO_a1": 0.9227249999999999
+    },
+    "pink": {
+      "alpha_SNR*": 0.971075,
+      "alpha_D_foc": 0.9679805555555555,
+      "alpha_D_cv": 0.9764499999999999,
+      "TEO_a1": 0.8966305555555556
+    },
+    "two_band": {
+      "alpha_SNR*": 0.5,
+      "alpha_D_foc": 0.952286111111111,
+      "alpha_D_cv": 0.9522805555555556,
+      "TEO_a1": 0.9323944444444444
+    },
+    "white": {
+      "alpha_SNR*": 0.9598166666666667,
+      "alpha_D_foc": 0.9570055555555556,
+      "alpha_D_cv": 0.9594527777777777,
+      "TEO_a1": 0.9269777777777777
+    }
+  },
+  "contrast_summary": {
+    "cv_minus_TEO": {
+      "all_cells": {
+        "mean_diff": 0.043616666666666665,
+        "ci_low": 0.03726248263888889,
+        "ci_high": 0.05059175347222223,
+        "p_bootstrap": 0.0,
+        "n_cells": 400
+      },
+      "excl_two_band": {
+        "mean_diff": 0.05152685185185186,
+        "ci_low": 0.04258418981481482,
+        "ci_high": 0.059854537037037026,
+        "p_bootstrap": 0.0,
+        "n_cells": 300,
+        "p_holm": 0.0
+      }
+    },
+    "cv_minus_SNR": {
+      "all_cells": {
+        "mean_diff": 0.11444722222222223,
+        "ci_low": 0.09499852430555557,
+        "ci_high": 0.1346900347222222,
+        "p_bootstrap": 0.0,
+        "n_cells": 400
+      },
+      "excl_two_band": {
+        "mean_diff": 0.0018361111111111087,
+        "ci_low": 0.0009833333333333309,
+        "ci_high": 0.0028130324074074026,
+        "p_bootstrap": 0.0,
+        "n_cells": 300,
+        "p_holm": 0.0
+      }
+    },
+    "foc_minus_TEO": {
+      "all_cells": {
+        "mean_diff": 0.04090902777777778,
+        "ci_low": 0.035212118055555554,
+        "ci_high": 0.04711100694444444,
+        "p_bootstrap": 0.0,
+        "n_cells": 400
+      },
+      "excl_two_band": {
+        "mean_diff": 0.04791481481481482,
+        "ci_low": 0.03995541666666667,
+        "ci_high": 0.05541365740740741,
+        "p_bootstrap": 0.0,
+        "n_cells": 300,
+        "p_holm": 0.0
+      }
+    },
+    "foc_minus_SNR": {
+      "all_cells": {
+        "mean_diff": 0.11173958333333334,
+        "ci_low": 0.09223184027777777,
+        "ci_high": 0.1323330034722222,
+        "p_bootstrap": 0.0,
+        "n_cells": 400
+      },
+      "excl_two_band": {
+        "mean_diff": -0.0017759259259259282,
+        "ci_low": -0.002337083333333336,
+        "ci_high": -0.0011887268518518525,
+        "p_bootstrap": 0.0,
+        "n_cells": 300,
+        "p_holm": 0.0
+      }
+    },
+    "snr_minus_TEO": {
+      "all_cells": {
+        "mean_diff": -0.07083055555555558,
+        "ci_low": -0.0928739236111111,
+        "ci_high": -0.04817815972222223,
+        "p_bootstrap": 0.0,
+        "n_cells": 400
+      },
+      "excl_two_band": {
+        "mean_diff": 0.04969074074074074,
+        "ci_low": 0.04131296296296296,
+        "ci_high": 0.057596342592592595,
+        "p_bootstrap": 0.0,
+        "n_cells": 300,
+        "p_holm": 0.0
+      }
+    }
+  },
+  "alpha_orders": [
+    {
+      "noise_kind": "white",
+      "alpha_SNR*": 0.22,
+      "alpha_D_foc": 0.35,
+      "alpha_D_cv_pooled": 0.22,
+      "alpha_D_cv_cell_median": 0.22,
+      "alpha_D_cv_cell_mean": 0.2235,
+      "alpha_TEO": 1.0,
+      "log_cv_slope_pooled": -0.08215518578468244,
+      "cv_used_pooled": 0.1945410195636323,
+      "snr_at_SNRstar": 0.5307754336136411,
+      "D_at_foc": 0.4674217582995825,
+      "n_dev_pooled": 1200
+    },
+    {
+      "noise_kind": "butterworth",
+      "alpha_SNR*": 0.21,
+      "alpha_D_foc": 0.28,
+      "alpha_D_cv_pooled": 0.26,
+      "alpha_D_cv_cell_median": 0.245,
+      "alpha_D_cv_cell_mean": 0.25550000000000006,
+      "alpha_TEO": 1.0,
+      "log_cv_slope_pooled": -0.1078609689879272,
+      "cv_used_pooled": 0.17069297675258696,
+      "snr_at_SNRstar": 0.5377152434838559,
+      "D_at_foc": 0.43649850851526817,
+      "n_dev_pooled": 1200
+    },
+    {
+      "noise_kind": "pink",
+      "alpha_SNR*": 0.27,
+      "alpha_D_foc": 0.32,
+      "alpha_D_cv_pooled": 0.13,
+      "alpha_D_cv_cell_median": 0.14,
+      "alpha_D_cv_cell_mean": 0.135,
+      "alpha_TEO": 1.0,
+      "log_cv_slope_pooled": 0.7621086909149748,
+      "cv_used_pooled": 0.17111845060149117,
+      "snr_at_SNRstar": 0.6178305096617307,
+      "D_at_foc": 0.43843582559942496,
+      "n_dev_pooled": 1200
+    },
+    {
+      "noise_kind": "two_band",
+      "alpha_SNR*": 0.0,
+      "alpha_D_foc": 0.01,
+      "alpha_D_cv_pooled": 0.01,
+      "alpha_D_cv_cell_median": 0.01,
+      "alpha_D_cv_cell_mean": 0.0425,
+      "alpha_TEO": 1.0,
+      "log_cv_slope_pooled": null,
+      "cv_used_pooled": 0.2400937209885026,
+      "snr_at_SNRstar": 0.5000000000000002,
+      "D_at_foc": 0.49301572242944935,
+      "n_dev_pooled": 1200
+    }
+  ],
+  "delta_alpha": {
+    "white": {
+      "mean_diff": 0.003500000000000002,
+      "ci_low": -0.0026999999999999993,
+      "ci_high": 0.010002500000000001,
+      "p_bootstrap": 0.262,
+      "n_cells": 100
+    },
+    "butterworth": {
+      "mean_diff": 0.045500000000000006,
+      "ci_low": 0.037300000000000014,
+      "ci_high": 0.0549025,
+      "p_bootstrap": 0.0,
+      "n_cells": 100
+    },
+    "pink": {
+      "mean_diff": -0.135,
+      "ci_low": -0.14160250000000002,
+      "ci_high": -0.1286975,
+      "p_bootstrap": 0.0,
+      "n_cells": 100
+    },
+    "two_band": {
+      "mean_diff": 0.0425,
+      "ci_low": 0.032499999999999994,
+      "ci_high": 0.0527025,
+      "p_bootstrap": 0.0,
+      "n_cells": 100
+    },
+    "all_cells": {
+      "mean_diff": -0.010875000000000008,
+      "ci_low": -0.018626874999999998,
+      "ci_high": -0.0028000000000000004,
+      "p_bootstrap": 0.004,
+      "n_cells": 400
+    },
+    "excl_two_band": {
+      "mean_diff": -0.02866666666666666,
+      "ci_low": -0.038236666666666676,
+      "ci_high": -0.019199166666666666,
+      "p_bootstrap": 0.0,
+      "n_cells": 300
+    }
+  },
+  "regression_check": {
+    "old_run": "run_full_20261121_040555",
+    "checked": true,
+    "in_process_max_score_abs_diff": 2.9802322387695312e-08,
+    "in_process_max_auc_abs_diff": 0.0,
+    "rows": [
+      {
+        "old_method": "alpha_D*",
+        "v2_method": "alpha_D_foc",
+        "auc_old_path": 0.8588888888888889,
+        "auc_v2_path": 0.8588888888888889,
+        "max_score_abs_diff": 1.1368683772161603e-13
+      },
+      {
+        "old_method": "alpha_SNR*",
+        "v2_method": "alpha_SNR*",
+        "auc_old_path": 0.8686111111111111,
+        "auc_v2_path": 0.8686111111111111,
+        "max_score_abs_diff": 0.0
+      },
+      {
+        "old_method": "TEO_a1",
+        "v2_method": "TEO_a1",
+        "auc_old_path": 0.7516666666666667,
+        "auc_v2_path": 0.7516666666666667,
+        "max_score_abs_diff": 2.9802322387695312e-08
+      }
+    ],
+    "note": "In-process old-path vs v2-path equivalence on white seed0 snr=-5.0. Cross-process archived old AUCs are not replayable because the old seed derivation uses hash(), randomized per process; archived v1 numbers are kept unchanged for side-by-side reporting only.",
+    "cross_process_max_abs_diff_informational": 0.09666666666666668
+  },
+  "independent_audit": {
+    "checked": true,
+    "max_abs_diff": 0.0,
+    "max_abs_diff_fast_vs_rank": 0.0,
+    "rows": [
+      {
+        "method": "alpha_SNR*",
+        "alpha": 0.22,
+        "auc_rank": 0.8686111111111111,
+        "auc_hand": 0.8686111111111111,
+        "auc_fast_rankdata": 0.8686111111111111,
+        "abs_diff_hand": 0.0,
+        "abs_diff_fast": 0.0
+      },
+      {
+        "method": "alpha_D_foc",
+        "alpha": 0.35,
+        "auc_rank": 0.8588888888888889,
+        "auc_hand": 0.8588888888888889,
+        "auc_fast_rankdata": 0.8588888888888889,
+        "abs_diff_hand": 0.0,
+        "abs_diff_fast": 0.0
+      },
+      {
+        "method": "alpha_D_cv",
+        "alpha": 0.27,
+        "auc_rank": 0.8641666666666666,
+        "auc_hand": 0.8641666666666666,
+        "auc_fast_rankdata": 0.8641666666666666,
+        "abs_diff_hand": 0.0,
+        "abs_diff_fast": 0.0
+      },
+      {
+        "method": "TEO_a1",
+        "alpha": 1.0,
+        "auc_rank": 0.7516666666666667,
+        "auc_hand": 0.7516666666666667,
+        "auc_fast_rankdata": 0.7516666666666667,
+        "abs_diff_hand": 0.0,
+        "abs_diff_fast": 0.0
+      }
+    ],
+    "cell": "white seed0 snr=-5.0"
+  },
+  "n_seeds": 20,
+  "n_cells": 400,
+  "controls_note": "Shuffle-label and random-alpha controls not rerun in this selection-focused v2; old run shuffle AUC=0.526 retained (see old REPORT §6)."
+}

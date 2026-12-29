@@ -1,0 +1,233 @@
+{
+  "schema_version": "1.0",
+  "experiment": "E8",
+  "created_utc": "2026-11-20T22:35:55.461695Z",
+  "command": "run_e8.py --mode pilot",
+  "python": "3.13.18",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "params": {
+    "fs": 16000,
+    "segment_sec": 0.5,
+    "frame_win_ms": 25.0,
+    "frame_hop_ms": 10.0,
+    "edge_frac": 0.2,
+    "alpha_grid": "[0,1.5] step 0.01 (core.alpha_grid)",
+    "alpha_selection": "deflection argmax on source dev calib pooled across SNRs; target labels never used",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "n_seeds": 3,
+    "snr_db": [
+      0.0,
+      10.0
+    ],
+    "n_per_class": 12,
+    "calib_per_snr": 24,
+    "bootstrap_n": 1000,
+    "bootstrap_unit": "utterance/noise cluster; 1000 resamples; seed 20261121",
+    "detectors": [
+      "z_alphaD",
+      "z_a1.0",
+      "z_a0.5",
+      "z_a1.5",
+      "teo_classical",
+      "raw_alphaD",
+      "energy"
+    ],
+    "primary": "z_alphaD",
+    "fallback": null
+  },
+  "data_version": "{\"MS-SNSD_noise_train\": {\"n_files\": 128, \"total_bytes\": 379073238, \"sha256_16\": \"1b7904201bafea25\"}, \"MS-SNSD_noise_test\": {\"n_files\": 51, \"total_bytes\": 75901566, \"sha256_16\": \"f039f0eb02b90ea0\"}, \"LibriSpeech_dev-clean\": {\"n_files\": 240, \"total_bytes\": 39860360, \"sha256_16\": \"78ec8a0e5041a776\"}, \"LibriSpeech_test-clean\": {\"n_files\": 240, \"total_bytes\": 39916193, \"sha256_16\": \"0731dfb66993d1f9\"}, \"DEMAND\": {\"DKITCHEN\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"DLIVING\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"DWASHING\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"NFIELD\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"NPARK\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"NRIVER\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"OHALLWAY\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"OMEETING\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"OOFFICE\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"PCAFETER\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"PRESTO\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"PSTATION\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"SPSQUARE\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"STRAFFIC\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"TBUS\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"TCAR\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}, \"TMETRO\": {\"n_files\": 16, \"total_bytes\": 153602752, \"sha256_16\": \"cf64be5736d9d549\"}}}",
+  "contract_compliance": {
+    "shared_core": true,
+    "same_split": true,
+    "same_threshold_rule": true,
+    "same_alpha_grid": true,
+    "same_metric_implementation": true,
+    "note": "Core operator/bias/alpha-grid/metrics imported from common; B-hat, sigma0 and threshold estimated on source calib noise-only only; target domain never calibrated; alpha chosen on source dev; speaker-independent dev/test split verified empty overlap; cluster bootstrap resamples utterance/noise clusters, 1000 resamples, seed 20261121."
+  },
+  "n_rows": 86,
+  "results_files": [
+    "results.csv",
+    "results.json"
+  ],
+  "extra": {
+    "summary": {
+      "mode": "pilot",
+      "fallback": null,
+      "task": "noise-domain shift (NOT whisper cross-corpus)",
+      "source_domain": "MS-SNSD noise_train + LibriSpeech dev-clean",
+      "target_domain": "DEMAND 17 environments + LibriSpeech test-clean",
+      "n_seeds": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "snr_db": [
+        0.0,
+        10.0
+      ],
+      "n_target_envs": 1,
+      "target_envs": [
+        "OHALLWAY"
+      ],
+      "source": {
+        "auc_mean": 0.804398148148148,
+        "auc_sd": 0.1156550608793056,
+        "n_cells": 6
+      },
+      "target": {
+        "auc_mean": 0.9421296296296297,
+        "auc_sd": 0.026595197437676042,
+        "n_cells": 6
+      },
+      "delta_auc_pooled": 0.13773148148148148,
+      "delta_ci_low": 0.05555555555555558,
+      "delta_ci_high": 0.2048611111111111,
+      "alphaD": 0.19,
+      "batch_core_validation": {
+        "max_abs": 0.0078125,
+        "max_rel": 2.1879215945355409e-16,
+        "worst_rel": 0.0
+      },
+      "speaker_overlap": [],
+      "n_dev_speakers": 40,
+      "n_test_speakers": 40,
+      "n_calib_speech": 168,
+      "n_source_eval_speech": 72,
+      "n_calib_noise": 90,
+      "n_source_eval_noise": 38,
+      "elapsed_sec": 157.37
+    },
+    "delta_auc": [
+      {
+        "noise_env": "OHALLWAY",
+        "snr_db": 0.0,
+        "delta_mean": 0.2152777777777778,
+        "ci_low": 0.13888888888888895,
+        "ci_high": 0.29166666666666663,
+        "n_seeds": 3
+      },
+      {
+        "noise_env": "OHALLWAY",
+        "snr_db": 10.0,
+        "delta_mean": 0.060185185185185196,
+        "ci_low": -0.02777777777777779,
+        "ci_high": 0.11805555555555558,
+        "n_seeds": 3
+      }
+    ],
+    "digest": {
+      "MS-SNSD_noise_train": {
+        "n_files": 128,
+        "total_bytes": 379073238,
+        "sha256_16": "1b7904201bafea25"
+      },
+      "MS-SNSD_noise_test": {
+        "n_files": 51,
+        "total_bytes": 75901566,
+        "sha256_16": "f039f0eb02b90ea0"
+      },
+      "LibriSpeech_dev-clean": {
+        "n_files": 240,
+        "total_bytes": 39860360,
+        "sha256_16": "78ec8a0e5041a776"
+      },
+      "LibriSpeech_test-clean": {
+        "n_files": 240,
+        "total_bytes": 39916193,
+        "sha256_16": "0731dfb66993d1f9"
+      },
+      "DEMAND": {
+        "DKITCHEN": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "DLIVING": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "DWASHING": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "NFIELD": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "NPARK": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "NRIVER": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "OHALLWAY": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "OMEETING": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "OOFFICE": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "PCAFETER": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "PRESTO": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "PSTATION": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "SPSQUARE": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "STRAFFIC": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "TBUS": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "TCAR": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        },
+        "TMETRO": {
+          "n_files": 16,
+          "total_bytes": 153602752,
+          "sha256_16": "cf64be5736d9d549"
+        }
+      }
+    }
+  }
+}

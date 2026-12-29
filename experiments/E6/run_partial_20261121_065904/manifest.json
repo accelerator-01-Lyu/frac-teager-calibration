@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "experiment": "E6",
+  "created_utc": "2026-11-20T23:38:58.000939+00:00",
+  "command": "run_e6_partial.py (time-boxed full-partial)",
+  "mode": "full-partial",
+  "params": {
+    "mode": "full-partial",
+    "fs": 16000,
+    "f_s_hz": 1000.0,
+    "a_s": 1.0,
+    "n_win_samples": 160,
+    "window_ms": 10.0,
+    "edge_frac": 0.2,
+    "n_periods": 10,
+    "alpha_grid": "[0,1.5] step 0.01 (core.alpha_grid)",
+    "seeds_pre_registered": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "n_seeds_pre_registered": 20,
+    "n_seeds_pooled": 20,
+    "seeds_done": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "coverage": {
+      "white": {
+        "n_seeds": 20,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "n_cells": 100
+      },
+      "butterworth": {
+        "n_seeds": 5,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "n_cells": 24
+      },
+      "pink": {
+        "n_seeds": 0,
+        "seeds": [],
+        "n_cells": 0
+      },
+      "two_band": {
+        "n_seeds": 0,
+        "seeds": [],
+        "n_cells": 0
+      }
+    },
+    "seed_expansion": "10->20, pre-registered; actual run under time box: 20/20 seeds",
+    "noises": [
+      "white",
+      "butterworth",
+      "pink",
+      "two_band"
+    ],
+    "snr_db": [
+      -5.0,
+      0.0,
+      5.0,
+      10.0,
+      15.0
+    ],
+    "r_per_class": 60,
+    "r_dev": 60,
+    "r_select": 24,
+    "bootstrap_n": 1000,
+    "bootstrap_unit": "utterance/realization cluster",
+    "betas": [
+      0.01,
+      0.05
+    ],
+    "signal": "pure tone a cos(2 pi f_s t)",
+    "noise_families": [
+      "white",
+      "butterworth",
+      "pink",
+      "two_band"
+    ],
+    "methods": [
+      "Dstar",
+      "SNRstar",
+      "fixed_0.5",
+      "fixed_1.0",
+      "fixed_1.5",
+      "kurtosis",
+      "frft_kurtosis"
+    ],
+    "frft_available": false
+  },
+  "data_version": "synthetic-v1: 16kHz tone + 4 Gaussian colored-noise families",
+  "n_cells_done": 124,
+  "n_cells_not_run": 276,
+  "wall_deadline": "2026-11-21T07:30:00",
+  "started": "2026-11-21T06:59:59.683333",
+  "finished": "2026-11-21T07:30:13.216915",
+  "real_data_phase": "partial",
+  "contract_compliance": {
+    "shared_core": true,
+    "same_split": true,
+    "same_threshold_rule": true,
+    "same_alpha_grid": true,
+    "same_metric_implementation": true,
+    "note": "All five order-selection arms called from common.baselines; B_hat/sigma0 estimated on dev noise-only; test never calibrated; FRFT backend absence recorded as unavailable, not faked. Partial: only cells actually run under the time box are reported; missing cells are marked not-run (time-boxed), not imputed."
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "calib": {
+    "alpha_d": 0.07,
+    "B_hat": 5.301004746189801e-06,
+    "sigma0": 1.4086102910695922e-07,
+    "tau": 2.3169577462269877e-07,
+    "out_scale": 0.08687429932094874,
+    "prod_bound": 2.46869711204741,
+    "n_null": 8
+  },
+  "core_validation": {
+    "max_abs_diff": 0.001953125,
+    "max_rel_diff": 2.1879215945355409e-16,
+    "pass": true
+  },
+  "audit": {
+    "scores_float": [
+      0.08326211956033126,
+      -7.992664229240906e-08,
+      0.08570518858970637,
+      3.843384338995793e-07,
+      0.08585289842600305,
+      2.0170524773079736e-07,
+      0.08718799887248571,
+      1.6887741046588442e-07,
+      0.08673341402880654,
+      2.066104807226027e-07,
+      0.08492017922646042,
+      3.1301971460265754e-07,
+      0.08739368142918512,
+      4.4138858433089745e-07,
+      0.08572418169527626,
+      4.3485353762442356e-07,
+      0.08625979323545911,
+      1.9688779547302434e-07,
+      0.08493909444074141,
+      2.4842298172469456e-07,
+      0.08672526285688135,
+      3.8778872495730656e-07,
+      0.08340044985271831,
+      3.9865019236321603e-07
+    ],
+    "scores_fixed_q15": [
+      0.045408311817002854,
+      5.412852817187612e-06,
+      0.04654269111454775,
+      5.412852817187612e-06,
+      0.04730899642052388,
+      5.412852817187612e-06,
+      0.04634252602669583,
+      5.412852817187612e-06,
+      0.04690192779539456,
+      5.302386433163375e-06,
+      0.046334682913430104,
+      5.412852817187612e-06,
+      0.04640703839496598,
+      5.412852817187612e-06,
+      0.04711711631147378,
+      5.412852817187612e-06,
+      0.04754174909166295,
+      5.191920049139138e-06,
+      0.04623769342825682,
+      5.412852817187612e-06,
+      0.046425817680250094,
+      5.412852817187612e-06,
+      0.04576898456084199,
+      5.302386433163375e-06
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "independent_auc": {
+      "hand": 1.0,
+      "metrics": 1.0,
+      "abs_diff": 0.0,
+      "pass": true
+    },
+    "shuffle": {
+      "auc_shuffle": 0.53125,
+      "n": 24,
+      "pass": true
+    }
+  },
+  "policy_compare": {
+    "saturate": {
+      "auc_float": 1.0,
+      "auc_fixed": 1.0,
+      "eer_fixed": 0.0,
+      "overflow": {
+        "sat_product": 0,
+        "sat_product32": 0,
+        "n_frames": 768,
+        "n_frames_saturated": 0,
+        "n_samples": 307200
+      },
+      "overflow_frame_rate": 0.0,
+      "product32_sample_rate": 0.0
+    },
+    "wrap": {
+      "auc_float": 1.0,
+      "auc_fixed": 1.0,
+      "eer_fixed": 0.0,
+      "overflow": {
+        "sat_product": 0,
+        "sat_product32": 0,
+        "n_frames": 768,
+        "n_frames_saturated": 0,
+        "n_samples": 307200
+      },
+      "overflow_frame_rate": 0.0,
+      "product32_sample_rate": 0.0
+    }
+  },
+  "real_meta": {
+    "n_envs": 17,
+    "n_utterances": 204,
+    "n_speakers": 39,
+    "speaker_overlap_dev": []
+  },
+  "resources": {
+    "rtf": {
+      "float": {
+        "wall_s_mean": 0.8279638,
+        "rtf_mean": 0.013803997999333113,
+        "rtf_p95": 0.014357299266422142,
+        "rtf_max": 0.014367759253084363
+      },
+      "fixed_q15": {
+        "wall_s_mean": 1.2479293333333332,
+        "rtf_mean": 0.020805757474713794,
+        "rtf_p95": 0.021517139379793267,
+        "rtf_max": 0.021604574858286096
+      }
+    },
+    "memory": {
+      "float_peak_bytes": 28759568,
+      "fixed_peak_bytes": 49915712,
+      "float_peak_mb": 28.76,
+      "fixed_peak_mb": 49.916
+    },
+    "resource_table": [
+      {
+        "width": "Q15",
+        "mult": {
+          "fft_complex_mults": 1728.8,
+          "fft_real_mults": 6915.1,
+          "derivative_complex_mults": 800.0,
+          "derivative_real_mults": 3200.0,
+          "psi_real_mults": 800,
+          "window_real_mults": 0,
+          "total_real_mults": 10915
+        },
+        "rom": {
+          "rom_bits": 18496,
+          "rom_bytes": 2312,
+          "rom_mult_bits": 12032,
+          "rom_window_bits": 6400,
+          "ram_bits": 82992,
+          "ram_bytes": 10374,
+          "ram_frame_bits": 6000,
+          "ram_fft_bits": 25600,
+          "ram_deriv_bits": 25600,
+          "ram_psi_acc_bits": 25600,
+          "bits": 15
+        }
+      },
+      {
+        "width": "Q13",
+        "mult": {
+          "fft_complex_mults": 1728.8,
+          "fft_real_mults": 6915.1,
+          "derivative_complex_mults": 800.0,
+          "derivative_real_mults": 3200.0,
+          "psi_real_mults": 800,
+          "window_real_mults": 0,
+          "total_real_mults": 10915
+        },
+        "rom": {
+          "rom_bits": 16896,
+          "rom_bytes": 2112,
+          "rom_mult_bits": 10432,
+          "rom_window_bits": 6400,
+          "ram_bits": 82192,
+          "ram_bytes": 10274,
+          "ram_frame_bits": 5200,
+          "ram_fft_bits": 25600,
+          "ram_deriv_bits": 25600,
+          "ram_psi_acc_bits": 25600,
+          "bits": 13
+        }
+      },
+      {
+        "width": "Q11",
+        "mult": {
+          "fft_complex_mults": 1728.8,
+          "fft_real_mults": 6915.1,
+          "derivative_complex_mults": 800.0,
+          "derivative_real_mults": 3200.0,
+          "psi_real_mults": 800,
+          "window_real_mults": 0,
+          "total_real_mults": 10915
+        },
+        "rom": {
+          "rom_bits": 15296,
+          "rom_bytes": 1912,
+          "rom_mult_bits": 8832,
+          "rom_window_bits": 6400,
+          "ram_bits": 81392,
+          "ram_bytes": 10174,
+          "ram_frame_bits": 4400,
+          "ram_fft_bits": 25600,
+          "ram_deriv_bits": 25600,
+          "ram_psi_acc_bits": 25600,
+          "bits": 11
+        }
+      },
+      {
+        "width": "Q9",
+        "mult": {
+          "fft_complex_mults": 1728.8,
+          "fft_real_mults": 6915.1,
+          "derivative_complex_mults": 800.0,
+          "derivative_real_mults": 3200.0,
+          "psi_real_mults": 800,
+          "window_real_mults": 0,
+          "total_real_mults": 10915
+        },
+        "rom": {
+          "rom_bits": 13696,
+          "rom_bytes": 1712,
+          "rom_mult_bits": 7232,
+          "rom_window_bits": 6400,
+          "ram_bits": 80592,
+          "ram_bytes": 10074,
+          "ram_frame_bits": 3600,
+          "ram_fft_bits": 25600,
+          "ram_deriv_bits": 25600,
+          "ram_psi_acc_bits": 25600,
+          "bits": 9
+        }
+      }
+    ],
+    "arm_estimate": {
+      "note": "estimate only; not measured on ARM hardware",
+      "cortex_m7_cycles_per_frame_range": [
+        10915,
+        16372
+      ],
+      "cortex_a53_cycles_per_frame_range": [
+        5457,
+        10915
+      ],
+      "assumptions": "1 DSP multiply/cycle (M7); 2-wide SIMD ~0.5 cycle/mult (A53); FFT twiddle and load/store overhead excluded"
+    }
+  },
+  "verdict": {
+    "status": "PASS",
+    "checks": {
+      "auc_drop_le_0.01": true,
+      "rtf_lt_0.1": true,
+      "memory_le_256mb": true,
+      "params_zero": true,
+      "overflow_lt_0.1pct": true
+    },
+    "synth_drop_max": 0.0,
+    "synth_drop_mean": 0.0,
+    "real_drop": -0.0010572856593616953,
+    "rtf_fixed_q15": 0.020805757474713794,
+    "mem_fixed_mb": 49.916,
+    "overflow_frame_rate_max": 0.0,
+    "trainable_params": 0
+  },
+  "figures": [
+    "D:\\SCI_Agent_Workspace\\12_SMFTEO_Proof\\experiments\\E9\\run_20261121_130744\\fig_qwidth_sensitivity.png",
+    "D:\\SCI_Agent_Workspace\\12_SMFTEO_Proof\\experiments\\E9\\run_20261121_130744\\fig_real_float_vs_fixed.png",
+    "D:\\SCI_Agent_Workspace\\12_SMFTEO_Proof\\experiments\\E9\\run_20261121_130744\\fig_synth_scatter.png"
+  ]
+}

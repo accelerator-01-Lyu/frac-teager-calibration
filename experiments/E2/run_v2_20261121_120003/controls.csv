@@ -1,0 +1,17 @@
+noise_kind,seed,snr_db,psb_arm,score,alpha,n_h1,n_h0,n_utterances,n_speakers,n_noise_types,duration_hours,split,realization_seed_base,n_dev_null,auc,auc_ci_low,auc_ci_high,eer,pd_far01,pd_far05,dprime,auc_indep_pairwise,auc_indep_maxdiff,B,M_alpha,B_emp_dev,B_rel_residual_emp,sigma0_dev,tau_gauss_01,tau_gauss_05,emp_far_test_01,emp_far_test_05,control_tag
+butterworth,0,-5.0,oracle,control_shuffle_labels,0.26,60,60,120,0,1,0.00213333,test,0,60,0.5052777777777778,,,,,,,0.5052777777777778,0.0,,,,,,,,,,negative_control
+butterworth,0,-5.0,oracle,control_random_alpha,,60,60,120,0,1,0.00213333,test,0,60,0.6394444444444445,,,,,,,0.6394444444444445,0.0,,,,,,,,,,negative_control
+pink,0,-5.0,oracle,control_shuffle_labels,0.59,60,60,120,0,1,0.00213333,test,0,60,0.5258333333333334,,,,,,,0.5258333333333334,0.0,,,,,,,,,,negative_control
+pink,0,-5.0,oracle,control_random_alpha,,60,60,120,0,1,0.00213333,test,0,60,0.7283333333333334,,,,,,,0.7283333333333334,0.0,,,,,,,,,,negative_control
+two_band,0,-5.0,oracle,control_shuffle_labels,0.25,60,60,120,0,1,0.00213333,test,0,60,0.4713888888888889,,,,,,,0.4713888888888889,0.0,,,,,,,,,,negative_control
+two_band,0,-5.0,oracle,control_random_alpha,,60,60,120,0,1,0.00213333,test,0,60,0.7472222222222222,,,,,,,0.7472222222222222,0.0,,,,,,,,,,negative_control
+white,0,-5.0,oracle,control_shuffle_labels,0.35,60,60,120,0,1,0.00213333,test,0,60,0.49472222222222223,,,,,,,0.49472222222222223,0.0,,,,,,,,,,negative_control
+white,0,-5.0,oracle,control_random_alpha,,60,60,120,0,1,0.00213333,test,0,60,0.6966666666666667,,,,,,,0.6966666666666667,0.0,,,,,,,,,,negative_control
+white,0,-5.0,oracle,control_shuffle_labels,0.35,60,60,120,0,1,0.00213333,test,0,60,0.49472222222222223,,,,,,,0.49472222222222223,0.0,,,,,,,,,,negative_control
+white,0,-5.0,oracle,control_random_alpha,,60,60,120,0,1,0.00213333,test,0,60,0.6966666666666667,,,,,,,0.6966666666666667,0.0,,,,,,,,,,negative_control
+butterworth,0,-5.0,oracle,control_shuffle_labels,0.26,60,60,120,0,1,0.00213333,test,0,60,0.5052777777777778,,,,,,,0.5052777777777778,0.0,,,,,,,,,,negative_control
+butterworth,0,-5.0,oracle,control_random_alpha,,60,60,120,0,1,0.00213333,test,0,60,0.6394444444444445,,,,,,,0.6394444444444445,0.0,,,,,,,,,,negative_control
+pink,0,-5.0,oracle,control_shuffle_labels,0.59,60,60,120,0,1,0.00213333,test,0,60,0.5258333333333334,,,,,,,0.5258333333333334,0.0,,,,,,,,,,negative_control
+pink,0,-5.0,oracle,control_random_alpha,,60,60,120,0,1,0.00213333,test,0,60,0.7283333333333334,,,,,,,0.7283333333333334,0.0,,,,,,,,,,negative_control
+two_band,0,-5.0,oracle,control_shuffle_labels,0.25,60,60,120,0,1,0.00213333,test,0,60,0.4713888888888889,,,,,,,0.4713888888888889,0.0,,,,,,,,,,negative_control
+two_band,0,-5.0,oracle,control_random_alpha,,60,60,120,0,1,0.00213333,test,0,60,0.7472222222222222,,,,,,,0.7472222222222222,0.0,,,,,,,,,,negative_control

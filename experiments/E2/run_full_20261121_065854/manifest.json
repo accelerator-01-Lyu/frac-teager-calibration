@@ -1,0 +1,69 @@
+{
+  "schema_version": "E2-checkpoint-1",
+  "experiment": "E2",
+  "created_utc": "2026-11-20T23:29:18.769177Z",
+  "params": {
+    "mode": "full-partial",
+    "fs": 16000,
+    "f_s_hz": 300.0,
+    "a_s": 1.0,
+    "n_win_samples": 1024,
+    "edge_frac": 0.2,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "n_seeds": 20,
+    "seed_expansion": "10->20, pre-registered",
+    "noises": [
+      "butterworth",
+      "white"
+    ],
+    "snr_db": [
+      -5.0,
+      0.0,
+      5.0,
+      10.0,
+      15.0
+    ],
+    "scores": [
+      "raw_psi",
+      "Z_corrected",
+      "R_relative",
+      "trunc_pos"
+    ],
+    "psd_arms": [
+      "oracle",
+      "estimated"
+    ],
+    "bootstrap_n": 1000,
+    "note": "time-boxed partial run; missing cells marked not-run"
+  },
+  "data_version": "synthetic-v1: 16kHz tone + 4 Gaussian colored-noise families",
+  "contract_compliance": {
+    "shared_core": true,
+    "same_split": true,
+    "same_threshold_rule": true,
+    "same_alpha_grid": true,
+    "same_metric_implementation": true
+  },
+  "n_rows": 874
+}

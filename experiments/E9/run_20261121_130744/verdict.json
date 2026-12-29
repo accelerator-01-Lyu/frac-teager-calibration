@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "checks": {
+    "auc_drop_le_0.01": true,
+    "rtf_lt_0.1": true,
+    "memory_le_256mb": true,
+    "params_zero": true,
+    "overflow_lt_0.1pct": true
+  },
+  "synth_drop_max": 0.0,
+  "synth_drop_mean": 0.0,
+  "real_drop": -0.0010572856593616953,
+  "rtf_fixed_q15": 0.020805757474713794,
+  "mem_fixed_mb": 49.916,
+  "overflow_frame_rate_max": 0.0,
+  "trainable_params": 0
+}

@@ -1,0 +1,294 @@
+{
+  "verdict": "PASS_WITH_BOUNDARY",
+  "mode": "full",
+  "transfer_drop_stat": {
+    "mean_drop": -0.06309104938271606,
+    "median_drop": 0.0,
+    "max_drop": -0.4694999999999999,
+    "n_cells": 720,
+    "frac_drop_gt_003": 0.225
+  },
+  "transfer_drop_low_snr": {
+    "mean_drop": -0.06866203703703708,
+    "median_drop": -0.010666666666666658,
+    "max_drop": -0.4245555555555556,
+    "n_cells": 240,
+    "frac_drop_gt_003": 0.3416666666666667
+  },
+  "within_cell_transfer_gap": {
+    "mean_gap": -0.046631519274376414,
+    "min_gap": -0.47,
+    "n_cells": 980,
+    "frac_gap_lt_-003": 0.1336734693877551
+  },
+  "within_cell_gap_broadband": {
+    "mean_gap": -0.0009819819819819812,
+    "min_gap": -0.0377777777777778,
+    "n_cells": 740,
+    "frac_gap_lt_-003": 0.008108108108108109
+  },
+  "within_cell_gap_structured": {
+    "mean_gap": -0.18738425925925928,
+    "min_gap": -0.47,
+    "n_cells": 240,
+    "frac_gap_lt_-003": 0.5208333333333334
+  },
+  "oracle_vs_estimated_gap": {
+    "mean_gap": -0.00040432098765432096,
+    "sd_gap": 0.002797257943350127,
+    "n_pairs": 360
+  },
+  "negative_controls_auc": {
+    "control_shuffle_labels": 0.5855555555555556,
+    "control_random_alpha": 0.79
+  },
+  "controls_ok": true,
+  "notes": [
+    "mean stationary transfer AUC drop -0.0631 < -0.03",
+    "structured two_band source transfer gap -0.1874 < -0.03 (boundary-clamped order, counterexample e)"
+  ],
+  "run_dir": "D:\\SCI_Agent_Workspace\\12_SMFTEO_Proof\\experiments\\E3\\run_full_20261121_052853",
+  "elapsed_sec": 4403.74,
+  "n_real_noise_env": 17,
+  "real_noise_status": "evaluated",
+  "real_noise_auc": [
+    {
+      "test_noise": "real:DKITCHEN",
+      "arm": "oracle_test",
+      "mean": 0.7742777777777777,
+      "std": 0.08771096354165826,
+      "count": 20
+    },
+    {
+      "test_noise": "real:DKITCHEN",
+      "arm": "transferred",
+      "mean": 0.7742777777777777,
+      "std": 0.08771096354165826,
+      "count": 20
+    },
+    {
+      "test_noise": "real:DLIVING",
+      "arm": "oracle_test",
+      "mean": 0.9453888888888888,
+      "std": 0.04376420218754606,
+      "count": 20
+    },
+    {
+      "test_noise": "real:DLIVING",
+      "arm": "transferred",
+      "mean": 0.9453888888888888,
+      "std": 0.04376420218754606,
+      "count": 20
+    },
+    {
+      "test_noise": "real:DWASHING",
+      "arm": "oracle_test",
+      "mean": 0.9802777777777777,
+      "std": 0.023456580656360984,
+      "count": 20
+    },
+    {
+      "test_noise": "real:DWASHING",
+      "arm": "transferred",
+      "mean": 0.9802777777777777,
+      "std": 0.023456580656360984,
+      "count": 20
+    },
+    {
+      "test_noise": "real:NFIELD",
+      "arm": "oracle_test",
+      "mean": 0.9892222222222223,
+      "std": 0.014802577792119437,
+      "count": 20
+    },
+    {
+      "test_noise": "real:NFIELD",
+      "arm": "transferred",
+      "mean": 0.9892222222222223,
+      "std": 0.014802577792119437,
+      "count": 20
+    },
+    {
+      "test_noise": "real:NPARK_16k",
+      "arm": "oracle_test",
+      "mean": 0.8817222222222222,
+      "std": 0.09719488337420884,
+      "count": 20
+    },
+    {
+      "test_noise": "real:NPARK_16k",
+      "arm": "transferred",
+      "mean": 0.8817222222222222,
+      "std": 0.09719488337420884,
+      "count": 20
+    },
+    {
+      "test_noise": "real:NRIVER",
+      "arm": "oracle_test",
+      "mean": 0.8765555555555556,
+      "std": 0.12381624020511814,
+      "count": 20
+    },
+    {
+      "test_noise": "real:NRIVER",
+      "arm": "transferred",
+      "mean": 0.8765555555555556,
+      "std": 0.12381624020511814,
+      "count": 20
+    },
+    {
+      "test_noise": "real:OHALLWAY_16k",
+      "arm": "oracle_test",
+      "mean": 0.9372222222222222,
+      "std": 0.06629477167271264,
+      "count": 20
+    },
+    {
+      "test_noise": "real:OHALLWAY_16k",
+      "arm": "transferred",
+      "mean": 0.9372222222222222,
+      "std": 0.06629477167271264,
+      "count": 20
+    },
+    {
+      "test_noise": "real:OMEETING",
+      "arm": "oracle_test",
+      "mean": 0.9198888888888888,
+      "std": 0.06533255757983172,
+      "count": 20
+    },
+    {
+      "test_noise": "real:OMEETING",
+      "arm": "transferred",
+      "mean": 0.9198888888888888,
+      "std": 0.06533255757983172,
+      "count": 20
+    },
+    {
+      "test_noise": "real:OOFFICE",
+      "arm": "oracle_test",
+      "mean": 0.9405555555555555,
+      "std": 0.06574360974438671,
+      "count": 20
+    },
+    {
+      "test_noise": "real:OOFFICE",
+      "arm": "transferred",
+      "mean": 0.9405555555555555,
+      "std": 0.06574360974438671,
+      "count": 20
+    },
+    {
+      "test_noise": "real:PCAFETER",
+      "arm": "oracle_test",
+      "mean": 0.9522222222222222,
+      "std": 0.054654684180992015,
+      "count": 20
+    },
+    {
+      "test_noise": "real:PCAFETER",
+      "arm": "transferred",
+      "mean": 0.9522222222222222,
+      "std": 0.054654684180992015,
+      "count": 20
+    },
+    {
+      "test_noise": "real:PRESTO",
+      "arm": "oracle_test",
+      "mean": 0.9432222222222222,
+      "std": 0.05973941680940438,
+      "count": 20
+    },
+    {
+      "test_noise": "real:PRESTO",
+      "arm": "transferred",
+      "mean": 0.9432222222222222,
+      "std": 0.05973941680940438,
+      "count": 20
+    },
+    {
+      "test_noise": "real:PSTATION",
+      "arm": "oracle_test",
+      "mean": 0.9815555555555555,
+      "std": 0.02145276025776318,
+      "count": 20
+    },
+    {
+      "test_noise": "real:PSTATION",
+      "arm": "transferred",
+      "mean": 0.9815555555555555,
+      "std": 0.02145276025776318,
+      "count": 20
+    },
+    {
+      "test_noise": "real:SPSQUARE",
+      "arm": "oracle_test",
+      "mean": 0.9677777777777777,
+      "std": 0.040230007969929094,
+      "count": 20
+    },
+    {
+      "test_noise": "real:SPSQUARE",
+      "arm": "transferred",
+      "mean": 0.9677777777777777,
+      "std": 0.040230007969929094,
+      "count": 20
+    },
+    {
+      "test_noise": "real:STRAFFIC",
+      "arm": "oracle_test",
+      "mean": 0.9654444444444443,
+      "std": 0.03481670186914369,
+      "count": 20
+    },
+    {
+      "test_noise": "real:STRAFFIC",
+      "arm": "transferred",
+      "mean": 0.9654444444444443,
+      "std": 0.03481670186914369,
+      "count": 20
+    },
+    {
+      "test_noise": "real:TBUS",
+      "arm": "oracle_test",
+      "mean": 0.9682777777777778,
+      "std": 0.03654592027161204,
+      "count": 20
+    },
+    {
+      "test_noise": "real:TBUS",
+      "arm": "transferred",
+      "mean": 0.9682777777777778,
+      "std": 0.03654592027161204,
+      "count": 20
+    },
+    {
+      "test_noise": "real:TCAR",
+      "arm": "oracle_test",
+      "mean": 0.9956111111111111,
+      "std": 0.008950626246326558,
+      "count": 20
+    },
+    {
+      "test_noise": "real:TCAR",
+      "arm": "transferred",
+      "mean": 0.9956111111111111,
+      "std": 0.008950626246326558,
+      "count": 20
+    },
+    {
+      "test_noise": "real:TMETRO",
+      "arm": "oracle_test",
+      "mean": 0.9233888888888888,
+      "std": 0.0793184704409157,
+      "count": 20
+    },
+    {
+      "test_noise": "real:TMETRO",
+      "arm": "transferred",
+      "mean": 0.9233888888888888,
+      "std": 0.0793184704409157,
+      "count": 20
+    }
+  ]
+}

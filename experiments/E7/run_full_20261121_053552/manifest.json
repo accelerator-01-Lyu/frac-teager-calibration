@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0",
+  "experiment": "E7",
+  "created_utc": "2026-11-20T22:18:44.218411Z",
+  "command": "make_report.py",
+  "python": "3.13.18",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "params": {
+    "fs": 16000,
+    "win_ms": 25.0,
+    "hop_ms": 10.0,
+    "edge_frac": 0.2,
+    "alphas": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "noises": [
+      "white",
+      "butterworth",
+      "pink",
+      "two_band"
+    ],
+    "repeats": 3,
+    "pilot_sec": 10.0,
+    "full_sec": 60.0,
+    "fft_note": "per-frame circular DFT on 400-sample frame (25 ms @16k); core.stft zero-pads to 512/1024 for spectrum views only",
+    "paths": [
+      "batched (cached multiplier, 2-D FFT)",
+      "per_frame (core.psi_alpha loop, audit reference)"
+    ],
+    "runner": "run_e7.py --mode pilot|full|real",
+    "seed_note": "E7 efficiency arm: 3 repeats using SYNTH_SEEDS 0-2; the 20-seed detection protocol applies to E0-E6, not this pure-measurement arm."
+  },
+  "data_version": "synthetic: common.synth fixed seeds 0-2; real: MS-SNSD clean_test 1100 wav 16 kHz mono; LibriSpeech dev/test-clean 5323 flac 16 kHz mono",
+  "contract_compliance": {
+    "shared_core_used": true,
+    "same_split": true,
+    "same_threshold_rule": true,
+    "same_alpha_grid": true,
+    "same_metric_implementation": true,
+    "note": "E7 measures efficiency only; detector/bias/threshold rules are called from common.smfteo_core; baselines from common.baselines. Batched path reuses core multiplier/branch/DC-zero helpers; equivalence rel err < 1e-10 vs core.psi_alpha."
+  },
+  "n_rows": 552,
+  "results_files": [
+    "results.csv",
+    "results.json"
+  ],
+  "extra": {
+    "pilot_verdict": {
+      "equivalence": {
+        "max_abs_diff": 0.0009765625,
+        "max_rel_diff": 4.4095202815873256e-16,
+        "pass": true
+      },
+      "batched": {
+        "rtf_max": 0.018401,
+        "rtf_mean": 0.016365,
+        "rtf_median": 0.016179
+      },
+      "per_frame_reference": {
+        "rtf_max": 0.128633,
+        "rtf_mean": 0.108566
+      },
+      "rtf_threshold": 0.1,
+      "rtf_pass": true,
+      "params": 0,
+      "params_pass": true,
+      "memory_cv": {
+        "0.5": 0.0,
+        "1.0": 0.0,
+        "1.5": 0.0
+      },
+      "memory_cv_threshold": 0.1,
+      "memory_pass": true,
+      "pass": true
+    },
+    "full_summary": {
+      "by_path_alpha": {
+        "batched": {
+          "0.5": {
+            "n": 12,
+            "rtf_mean": 0.015316,
+            "rtf_median": 0.01535,
+            "rtf_p95": 0.016354,
+            "rtf_max": 0.016981,
+            "params": 0,
+            "mem_peak_bytes_mean": 191954065
+          },
+          "1.0": {
+            "n": 12,
+            "rtf_mean": 0.01535,
+            "rtf_median": 0.015464,
+            "rtf_p95": 0.016136,
+            "rtf_max": 0.016212,
+            "params": 0,
+            "mem_peak_bytes_mean": 191954057
+          },
+          "1.5": {
+            "n": 12,
+            "rtf_mean": 0.015252,
+            "rtf_median": 0.015327,
+            "rtf_p95": 0.016306,
+            "rtf_max": 0.016742,
+            "params": 0,
+            "mem_peak_bytes_mean": 191954057
+          }
+        },
+        "per_frame": {
+          "0.5": {
+            "n": 12,
+            "rtf_mean": 0.102429,
+            "rtf_median": 0.101709,
+            "rtf_p95": 0.112039,
+            "rtf_max": 0.119628,
+            "params": 0,
+            "mem_peak_bytes_mean": 191954065
+          },
+          "1.0": {
+            "n": 12,
+            "rtf_mean": 0.101705,
+            "rtf_median": 0.100499,
+            "rtf_p95": 0.108403,
+            "rtf_max": 0.109303,
+            "params": 0,
+            "mem_peak_bytes_mean": 191954057
+          },
+          "1.5": {
+            "n": 12,
+            "rtf_mean": 0.115624,
+            "rtf_median": 0.116362,
+            "rtf_p95": 0.120523,
+            "rtf_max": 0.12391,
+            "params": 0,
+            "mem_peak_bytes_mean": 191954057
+          }
+        }
+      },
+      "stage_share_batched": {
+        "framing_s": 0.027,
+        "fft_s": 0.85,
+        "psi_s": 0.1228,
+        "aggregate_s": 0.0002,
+        "bias_B_s": 0.0,
+        "threshold_s": 0.0
+      },
+      "rtf_overall_mean": 0.015306,
+      "rtf_overall_median": 0.015368,
+      "rtf_overall_p95": 0.016344
+    },
+    "real_summary": {
+      "real": {
+        "MS-SNSD": {
+          "n_utterances": 60,
+          "n_speakers": "unknown",
+          "duration_hours": 0.2034,
+          "io_wall_s": 0.539956,
+          "split": "clean_test (official test)",
+          "batched": {
+            "rtf_mean": 0.015979,
+            "rtf_median": 0.015714,
+            "rtf_p95": 0.018663,
+            "rtf_max": 0.024043,
+            "params": 0
+          },
+          "per_frame": {
+            "rtf_mean": 0.105151,
+            "rtf_median": 0.104306,
+            "rtf_p95": 0.122345,
+            "rtf_max": 0.140644,
+            "params": 0
+          }
+        },
+        "LibriSpeech": {
+          "n_utterances": 20,
+          "n_speakers": 19,
+          "duration_hours": 0.0401,
+          "io_wall_s": 0.343049,
+          "split": "dev-clean + test-clean",
+          "batched": {
+            "rtf_mean": 0.015674,
+            "rtf_median": 0.015204,
+            "rtf_p95": 0.019967,
+            "rtf_max": 0.022046,
+            "params": 0
+          },
+          "per_frame": {
+            "rtf_mean": 0.104731,
+            "rtf_median": 0.103593,
+            "rtf_p95": 0.11925,
+            "rtf_max": 0.166751,
+            "params": 0
+          }
+        }
+      },
+      "reference_backends": [
+        {
+          "method": "WebRTC VAD",
+          "available": false,
+          "params": null,
+          "params_note": "unavailable: dependency",
+          "wall_s": null,
+          "rtf": null,
+          "detail": "python package `webrtcvad` not installed; no prebuilt wheel for CPython 3.13 on this host (sdist build requires a C toolchain; install attempted and failed)."
+        },
+        {
+          "method": "Silero VAD",
+          "available": false,
+          "params": null,
+          "params_note": "unavailable: dependency",
+          "wall_s": null,
+          "rtf": null,
+          "detail": "`torch` not installed; Silero model loads only via torch.hub and no cached model bundle is present."
+        }
+      ]
+    },
+    "run_dirs": {
+      "pilot": "D:\\SCI_Agent_Workspace\\12_SMFTEO_Proof\\experiments\\E7\\run_pilot_20261121_053441",
+      "full": "D:\\SCI_Agent_Workspace\\12_SMFTEO_Proof\\experiments\\E7\\run_full_20261121_053552",
+      "real": "D:\\SCI_Agent_Workspace\\12_SMFTEO_Proof\\experiments\\E7\\run_real_20261121_060156"
+    }
+  }
+}

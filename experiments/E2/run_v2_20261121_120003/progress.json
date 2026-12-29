@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-11-21T07:18:58.489778Z",
+  "deadline_min": 35.0,
+  "total_cells": 400,
+  "completed_cells": 400,
+  "not_run": [],
+  "last_cell": {
+    "noise_kind": "two_band",
+    "seed": 19,
+    "snr_db": 15.0
+  },
+  "elapsed_wall_sec": 1081.5,
+  "process_time_sec": 84.64,
+  "stopped_at": "2026-11-21T07:36:21.377067Z"
+}

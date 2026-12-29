@@ -1,0 +1,57 @@
+{
+  "verdict": "PARTIAL",
+  "mode": "full-partial (time-boxed checkpoint consolidation)",
+  "n_seeds_completed": 20,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "noises_completed": [
+    "butterworth",
+    "white"
+  ],
+  "n_rows": 874,
+  "n_paired": 436,
+  "Z_minus_raw": {
+    "mean_diff": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_cells": 218
+  },
+  "Z_minus_R": {
+    "mean_diff": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_cells": 218
+  },
+  "B_audit": {
+    "mean_B_rel_residual_emp": -0.01174300247510879,
+    "max_abs_B_rel_residual_emp": 0.07000315623478583
+  },
+  "delta": {
+    "mean_delta_H0": 3.0938140490137624,
+    "mean_delta_H1": 0.2134399866069234
+  },
+  "negative_controls_auc": {
+    "control_shuffle_labels": 0.49472222222222223,
+    "control_random_alpha": 0.6966666666666667
+  }
+}

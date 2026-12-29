@@ -1,0 +1,524 @@
+{
+  "schema_version": "1.0",
+  "experiment": "E4",
+  "created_utc": "2026-11-21T04:21:14.612056Z",
+  "command": "run_e4_v2.py --mode pilot",
+  "python": "3.13.18",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "params": {
+    "protocol_version": "v2",
+    "supersedes": "run_full_20261121_065830",
+    "mode": "pilot",
+    "fs": 16000,
+    "frame_win_ms": 25.0,
+    "frame_hop_ms": 10.0,
+    "fft": "512-1024 (core.stft; frame win 400 @16k)",
+    "edge_frac": 0.2,
+    "alpha_grid": "[0,1.5] step 0.01 (core.alpha_grid)",
+    "snr_db": [
+      -5.0,
+      0.0,
+      10.0
+    ],
+    "bootstrap_n": 1000,
+    "bootstrap_unit": "utterance cluster",
+    "psi_ms_per_frame": 0.898,
+    "select_sec": 80.86,
+    "scoring_sec": 628.72,
+    "betas": [
+      0.01,
+      0.05
+    ],
+    "detectors": [
+      "energy",
+      "teo_a1",
+      "d_star",
+      "raw_psi_d",
+      "fixed_05",
+      "fixed_15",
+      "snr_star",
+      "hf_energy"
+    ],
+    "vad_backends": {
+      "webrtcvad": false,
+      "silero_vad": false,
+      "torch": false,
+      "librosa": false
+    },
+    "split": "speaker-disjoint dev-clean(40) / test-clean(40); speaker intersection proven 0 by build_inventory()",
+    "theory_v2_commit": {
+      "functions": [
+        "theory_v2.n_eff",
+        "theory_v2.null_variance",
+        "theory_v2.alpha_d_cv_corrected"
+      ],
+      "n_eff": 272.0682302771854,
+      "kappa_var": 1.4702194357366776,
+      "null_variance_std0": 0.0004077110128893998,
+      "cv_corrected_alpha": 1.5
+    },
+    "data_counts": {
+      "n_utterances": 200,
+      "n_speakers": 80,
+      "n_dev_speakers": 40,
+      "n_test_speakers": 4,
+      "n_noise_types": 14,
+      "duration_hours": 0.5051,
+      "n_dev_utterances": 2703,
+      "n_test_utterances_available": 2620,
+      "noise_class_files": {
+        "air_conditioner": 10,
+        "announcements": 11,
+        "appliance_washer_dryer": 12,
+        "car_noise": 5,
+        "copy_machine": 9,
+        "door_shutting": 10,
+        "eating_munching": 9,
+        "multi_talker_babble": 12,
+        "neighbor_speaking": 14,
+        "squeaky_chair": 11,
+        "traffic": 5,
+        "road_transport": 15,
+        "typing": 10,
+        "vacuum_cleaner": 9
+      }
+    },
+    "not_run": []
+  },
+  "data_version": "LibriSpeech dev/test-clean (OpenSLR 12, CC-BY-4.0); MS-SNSD noise_train (MIT code, Freesound CC0/DEMAND CC BY-SA 3.0 noise); DEMAND Zenodo 1227121 cc-by-4.0; inventory.json per-file list in this run dir.",
+  "contract_compliance": {
+    "shared_core": true,
+    "same_split": true,
+    "same_threshold_rule": true,
+    "same_alpha_grid": true,
+    "same_metric_implementation": true,
+    "note": "Operator/bias/grid/threshold/metrics/baselines imported from common; alpha/B_hat/sigma0/tau calibrated on dev-clean + dev noise pool only; test-clean never calibrated; cluster bootstrap 1000 resamples seed 20261121; old run_full_20261121_065830 preserved unchanged; missing VAD backends recorded unavailable."
+  },
+  "n_rows": 336,
+  "results_files": [
+    "results.csv",
+    "results.json"
+  ],
+  "extra": {
+    "paired": [
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_energy",
+        "point": 0.022296223958333306,
+        "ci_low": -0.012536690681470593,
+        "ci_high": 0.03668230575614895,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_teo_a1",
+        "point": 0.02381927083333335,
+        "ci_low": 0.008501856479953879,
+        "ci_high": 0.06342991837478053,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_raw_psi_d",
+        "point": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_fixed_05",
+        "point": -0.010291449652777729,
+        "ci_low": -0.02486284993443816,
+        "ci_high": 0.011257624768581033,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_fixed_15",
+        "point": 0.05580603298611109,
+        "ci_low": 0.0385377720625055,
+        "ci_high": 0.10276047642371854,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_snr_star",
+        "point": 0.20760338541666667,
+        "ci_low": 0.1840677057643355,
+        "ci_high": 0.27923659034227466,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_hf_energy",
+        "point": 0.2291938802083333,
+        "ci_low": 0.2117701877255713,
+        "ci_high": 0.3197776807858783,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_energy",
+        "point": 0.00950108506944447,
+        "ci_low": -0.010664715732160362,
+        "ci_high": 0.03156843972151973,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_teo_a1",
+        "point": 0.0719721354166667,
+        "ci_low": 0.05376097781640407,
+        "ci_high": 0.10532372121938187,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_raw_psi_d",
+        "point": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_fixed_05",
+        "point": 0.019376128472222254,
+        "ci_low": 0.009980356060262402,
+        "ci_high": 0.03838733547630253,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_fixed_15",
+        "point": 0.11379348958333335,
+        "ci_low": 0.09524857174032371,
+        "ci_high": 0.1568947224930119,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_snr_star",
+        "point": 0.30371171875,
+        "ci_low": 0.2688853411170699,
+        "ci_high": 0.3662043486552903,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_hf_energy",
+        "point": 0.36186423611111107,
+        "ci_low": 0.32151981534719937,
+        "ci_high": 0.41937243377832073,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_energy",
+        "point": -0.003593359375000049,
+        "ci_low": -0.007309791359138382,
+        "ci_high": -0.0011103807760675852,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_teo_a1",
+        "point": 0.0597588541666666,
+        "ci_low": 0.04514324269126749,
+        "ci_high": 0.0843636278650136,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_raw_psi_d",
+        "point": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_fixed_05",
+        "point": 0.014603993055555486,
+        "ci_low": 0.00966907507358687,
+        "ci_high": 0.024081920179577592,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_fixed_15",
+        "point": 0.1013823784722222,
+        "ci_low": 0.08094774211104351,
+        "ci_high": 0.13578409816941112,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_snr_star",
+        "point": 0.29078320312499994,
+        "ci_low": 0.263773475376552,
+        "ci_high": 0.3415721076059738,
+        "n_clusters": 200,
+        "n_boot": 1000
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_hf_energy",
+        "point": 0.5191676649305554,
+        "ci_low": 0.4589047218969234,
+        "ci_high": 0.5625148685101196,
+        "n_clusters": 200,
+        "n_boot": 1000
+      }
+    ],
+    "holm": [
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_energy",
+        "mean_diff": 0.01875,
+        "n_utts": 200,
+        "p_raw": 0.0006792402034989916,
+        "p_holm": 0.0026947979752096887
+      },
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_teo_a1",
+        "mean_diff": 0.011822916666666669,
+        "n_utts": 200,
+        "p_raw": 0.14872208882615345,
+        "p_holm": 0.2974441776523069
+      },
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_raw_psi_d",
+        "mean_diff": 0.0,
+        "n_utts": 200,
+        "p_raw": 1.0,
+        "p_holm": 1.0
+      },
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_fixed_05",
+        "mean_diff": -0.019487847222222222,
+        "n_utts": 200,
+        "p_raw": 0.0006736994938024222,
+        "p_holm": 0.0026947979752096887
+      },
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_fixed_15",
+        "mean_diff": 0.044123263888888896,
+        "n_utts": 200,
+        "p_raw": 5.398946041804085e-06,
+        "p_holm": 2.6994730209020423e-05
+      },
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_snr_star",
+        "mean_diff": 0.2523958333333333,
+        "n_utts": 200,
+        "p_raw": 9.664042516466188e-57,
+        "p_holm": 6.764829761526332e-56
+      },
+      {
+        "snr_db": -5.0,
+        "contrast": "d_star_minus_hf_energy",
+        "mean_diff": 0.3238975694444444,
+        "n_utts": 200,
+        "p_raw": 7.929664047629548e-50,
+        "p_holm": 4.7577984285777286e-49
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_energy",
+        "mean_diff": 0.006232638888888889,
+        "n_utts": 200,
+        "p_raw": 0.05322644521568913,
+        "p_holm": 0.10645289043137826
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_teo_a1",
+        "mean_diff": 0.04848090277777778,
+        "n_utts": 200,
+        "p_raw": 1.0041565430386309e-11,
+        "p_holm": 4.0166261721545236e-11
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_raw_psi_d",
+        "mean_diff": 0.0,
+        "n_utts": 200,
+        "p_raw": 1.0,
+        "p_holm": 1.0
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_fixed_05",
+        "mean_diff": 0.008359374999999999,
+        "n_utts": 200,
+        "p_raw": 0.025679251451326483,
+        "p_holm": 0.07703775435397944
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_fixed_15",
+        "mean_diff": 0.08282986111111111,
+        "n_utts": 200,
+        "p_raw": 3.506013419453564e-18,
+        "p_holm": 1.753006709726782e-17
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_snr_star",
+        "mean_diff": 0.3221875,
+        "n_utts": 200,
+        "p_raw": 3.6269613628641887e-69,
+        "p_holm": 2.538872954004932e-68
+      },
+      {
+        "snr_db": 0.0,
+        "contrast": "d_star_minus_hf_energy",
+        "mean_diff": 0.4501736111111111,
+        "n_utts": 200,
+        "p_raw": 1.516973614246358e-58,
+        "p_holm": 9.101841685478148e-58
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_energy",
+        "mean_diff": -0.0033246527777777797,
+        "n_utts": 200,
+        "p_raw": 3.2653992321738707e-06,
+        "p_holm": 6.5307984643477415e-06
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_teo_a1",
+        "mean_diff": 0.03602430555555555,
+        "n_utts": 200,
+        "p_raw": 5.008472108430849e-15,
+        "p_holm": 2.0033888433723395e-14
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_raw_psi_d",
+        "mean_diff": 0.0,
+        "n_utts": 200,
+        "p_raw": 1.0,
+        "p_holm": 1.0
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_fixed_05",
+        "mean_diff": 0.010217013888888888,
+        "n_utts": 200,
+        "p_raw": 9.136009102890653e-11,
+        "p_holm": 2.740802730867196e-10
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_fixed_15",
+        "mean_diff": 0.06356770833333332,
+        "n_utts": 200,
+        "p_raw": 8.144359736661124e-19,
+        "p_holm": 4.072179868330562e-18
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_snr_star",
+        "mean_diff": 0.27332465277777773,
+        "n_utts": 200,
+        "p_raw": 4.4970996708250445e-70,
+        "p_holm": 3.147969769577531e-69
+      },
+      {
+        "snr_db": 10.0,
+        "contrast": "d_star_minus_hf_energy",
+        "mean_diff": 0.55671875,
+        "n_utts": 200,
+        "p_raw": 4.2345676969307436e-63,
+        "p_holm": 2.540740618158446e-62
+      }
+    ],
+    "controls": [
+      {
+        "detector": "d_star",
+        "control": "shuffle_labels",
+        "auc": 0.5001193817515432
+      },
+      {
+        "detector": "teo_a1",
+        "control": "shuffle_labels",
+        "auc": 0.49810594618055554
+      },
+      {
+        "detector": "energy",
+        "control": "shuffle_labels",
+        "auc": 0.5052086902006173
+      }
+    ],
+    "recompute": {
+      "noise_cat": "air_conditioner",
+      "snr_db": -5.0,
+      "n_frames": 720,
+      "auc_core_rank": 0.7882021604938272,
+      "auc_manual_pairwise": 0.7882021604938272,
+      "abs_diff": 0.0
+    },
+    "orders": {
+      "alpha_D*": 0.2,
+      "alpha_SNR*": 0.01,
+      "omega_s_hz": 120.0,
+      "emp_d_argmax": 1.5,
+      "emp_snr_argmax": 0.06,
+      "cv_corrected_alpha": 1.5
+    },
+    "data_counts": {
+      "n_utterances": 200,
+      "n_speakers": 80,
+      "n_dev_speakers": 40,
+      "n_test_speakers": 4,
+      "n_noise_types": 14,
+      "duration_hours": 0.5051,
+      "n_dev_utterances": 2703,
+      "n_test_utterances_available": 2620,
+      "noise_class_files": {
+        "air_conditioner": 10,
+        "announcements": 11,
+        "appliance_washer_dryer": 12,
+        "car_noise": 5,
+        "copy_machine": 9,
+        "door_shutting": 10,
+        "eating_munching": 9,
+        "multi_talker_babble": 12,
+        "neighbor_speaking": 14,
+        "squeaky_chair": 11,
+        "traffic": 5,
+        "road_transport": 15,
+        "typing": 10,
+        "vacuum_cleaner": 9
+      }
+    }
+  }
+}

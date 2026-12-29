@@ -1,0 +1,137 @@
+{
+  "schema_version": "E2-checkpoint-1",
+  "experiment": "E2",
+  "protocol_version": "v2",
+  "supersedes": "run_full_20261121_065854",
+  "theory_v2_commit": "rank_invariance_check",
+  "created_utc": "2026-11-21T07:45:44.556743Z",
+  "params": {
+    "mode": "full-v2",
+    "fs": 16000,
+    "f_s_hz": 300.0,
+    "a_s": 1.0,
+    "n_win_samples": 1024,
+    "edge_frac": 0.2,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "n_seeds": 20,
+    "seed_expansion": "10->20, pre-registered",
+    "noises": [
+      "butterworth",
+      "pink",
+      "two_band",
+      "white"
+    ],
+    "snr_db": [
+      -5.0,
+      0.0,
+      5.0,
+      10.0,
+      15.0
+    ],
+    "scores": [
+      "raw_psi",
+      "Z_corrected",
+      "R_relative",
+      "trunc_pos"
+    ],
+    "psd_arms": [
+      "oracle",
+      "estimated"
+    ],
+    "r_per_class": 60,
+    "r_dev": 60,
+    "bootstrap_n": 1000,
+    "pooled_definition": "record-level concat across noise x seed at fixed (arm,score,snr); realization clusters; v2 CI = seed-cluster bootstrap 1000.",
+    "alpha_selection": "alpha_D* per noise (oracle moment, dev-side grid)",
+    "note": "v2 full-grid补跑; 旧 run_full_20261121_065854 保留不改。"
+  },
+  "data_version": "synthetic-v1: 16kHz tone + 4 Gaussian colored-noise families",
+  "contract_compliance": {
+    "shared_core": true,
+    "same_split": true,
+    "same_threshold_rule": true,
+    "same_alpha_grid": true,
+    "same_metric_implementation": true
+  },
+  "n_rows": 3200,
+  "n_cells_completed": 400,
+  "n_cells_not_run": 0,
+  "seed_coverage": {
+    "checkpoint": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "n_seeds": 20,
+      "seeds_per_family": {
+        "butterworth": 20,
+        "pink": 20,
+        "two_band": 20,
+        "white": 20
+      },
+      "note": "All 400 grid cells (4 families x 20 seeds x 5 SNRs) have checkpoint metric rows."
+    },
+    "pooled_sidecar": {
+      "seeds": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "n_seeds": 16,
+      "n_sidecar_cells": 316,
+      "note": "Record-level pooled scores are rebuilt from score sidecars only; seeds 0-3 are pre-restart cells without a sidecar and contribute checkpoint metric rows but no pooled scores. Pooled bootstrap therefore clusters over the 16 sidecar-backed seeds."
+    }
+  }
+}
