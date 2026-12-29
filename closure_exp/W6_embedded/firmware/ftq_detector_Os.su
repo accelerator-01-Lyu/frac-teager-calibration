@@ -1,0 +1,3 @@
+D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_detector.c:69:13:ftq_fft.constprop	80	static
+D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_detector.c:118:13:ftq_frac_deriv	2088	static
+D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_detector.c:145:5:ftq_detect_frame	4136	static

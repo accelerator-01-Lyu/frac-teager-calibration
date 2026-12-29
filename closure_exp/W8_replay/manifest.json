@@ -1,0 +1,34 @@
+{
+  "work_package": "W8",
+  "title": "R2.4 replay three-arm FAR + DKW self-consistency; R8.12 frame account (REWORK)",
+  "generated_utc": "2026-12-28T07:46:00Z",
+  "machine": "LAPTOP-1O4KUTOC",
+  "interpreter": "D:\\新建文件夹 (3)\\python.exe",
+  "seed": 20261228,
+  "protocol": {"fs": 16000, "win": 400, "hop": 160, "edge_frac": 0.20,
+               "alpha": 0.45, "beta": 0.01, "delta": 0.05, "n_dev_null": 510},
+  "deliverables": [
+    {"path": "results.json", "role": "machine-readable authoritative numbers", "gate": "G3, G7"},
+    {"path": "results.csv", "role": "one row per condition (3 persisted + 3 supplementary)", "rows": 6},
+    {"path": "REPORT.md", "role": "Chinese provenance, DKW relation, drift framing, four-layer account"},
+    {"path": "PATCH.md", "role": "paste-ready English replacement prose and SM table rows"},
+    {"path": "RUN_LOG.txt", "role": "commands, wall times, machine, seed, elapsed"},
+    {"path": "gates_result.md", "role": "G3 / G7 verdict against acceptance formula"},
+    {"path": "audit_probe/replay_raw.json", "role": "raw 20k supplementary replay output"},
+    {"path": "audit_probe/e3t_layer_agg.json", "role": "persisted E3-T four-layer Pd/FAR aggregation"},
+    {"path": "run_replay.py", "role": "three-arm supplementary replay script, reproducible"},
+    {"path": "build_outputs.py", "role": "results.json/csv generator"},
+    {"path": "audit_probe/verify_out.py", "role": "self-check: json parse, csv rows, layer sum, DKW 73778"}
+  ],
+  "read_only_inputs": [
+    "13_SMFTEO_Manuscript/sections/sec6_experiments.tex",
+    "13_SMFTEO_Manuscript/sections/sec5_theory.tex",
+    "13_SMFTEO_Manuscript/sections/sec7_envelope.tex",
+    "13_SMFTEO_Manuscript/SM/sm_sc_protocol.tex",
+    "13_SMFTEO_Manuscript/submission/response_letter.tex",
+    "13_SMFTEO_Manuscript/audit/revA/rev_g1_summary_a020.json",
+    "12_SMFTEO_Proof/experiments/E3/results.csv"
+  ],
+  "gates": {"G3": "partially_resolved", "G7": "partially_resolved"},
+  "note": "73,778 is the DKW dev-sample design n; realized arm pools are 32,400 / 28,800 / 10,200 / 246,525 and are not expected to equal it. The 20k replay is an independent supplementary experiment, not the E3-D table."
+}

@@ -1,0 +1,76 @@
+W5 quality-degradation ladder — run log
+======================================
+Date: 2026-12-28
+Review / gate: R5.2 / G13
+Working dir: D:\SCI_Agent_Workspace\15_Closure_Exp\W5_quality
+
+Interpreter
+-----------
+Python: 3.10.11 (D:\新建文件夹 (3)\python.exe)
+numpy 2.2.6 | scipy 1.15.3 | pandas 2.3.3 | matplotlib 3.10.9
+soundfile 0.14.0 | pystoi 0.4.1 (installed this session; extended=False, fs=16000)
+Thread pinning: OMP/OPENBLAS/MKL/NUMEXPR/BLIS = 1 (set in w5_common.py)
+Concurrency: multiprocessing Pool, 4 workers; peak per-worker working set < 230 MB.
+
+Inputs (read-only)
+------------------
+Inventory: shared/inventory.json (test-clean 2,596 retained utterances, 40 speakers;
+dev noise pool 156 rows; all-noise pool 420 rows; babble 30 rows)
+Operating point (dev-frozen): alpha=0.45, B_hat=11.8564878, sigma0=28.8590987,
+tau=67.1363028
+Noise/speech: E:\SCI_Datasets\SMFTEO\LibriSpeech\LibriSpeech\test-clean,
+              E:\SCI_Datasets\SMFTEO\MS-SNSD_full\MS-SNSD-master\noise_train
+
+Seeds
+-----
+Per-utterance RNG: 20261121 + orig_idx (shared REAL_RNG_SEED)
+Bootstrap: 20261121; dev null pool: 510 segments, seed 20261121
+Recalibration babble RNG: 20261121 + 1
+
+Commands
+--------
+1) python scripts/run_w5.py --workers 4 --chunk 120
+   - elapsed 2111.18 s wall; 2,596 utterances retained (24-utterance benchmark shard
+     was overwritten by the full run; all 40 speakers retained)
+   - output: work/shard_0000.npz ... work/shard_0021.npz, run_meta.json
+2) python scripts/aggregate_w5.py
+   - pooled metrics, Wilson FAR CIs, speaker-cluster bootstrap AUC CIs, paired
+     speaker-cluster bootstrap delta-AUC CIs, dev-side degraded recalibration,
+     quality means/stds, figures
+   - bootstrap cap: 10 frames per speaker cluster, 2,000 frames total, 1,000 resamples
+   - elapsed 325.8 s; output: results.json, results.csv, results_per_snr.csv,
+     fig_auc_vs_quality.png, fig_far_vs_quality.png
+3) python scripts/audit_claims.py
+   - manuscript wording scan; output: audit_claims.csv (16 matches)
+
+Tier implementation notes
+------------------------
+L1: resample_poly 16->8 kHz (1,2) then 8->16 kHz (2,1); output trimmed to input length.
+L2: G.711 mu-law companding mu=255; companded range uniformly quantized to 256 levels;
+    inverse companding decode.
+L3: babble scaled to 5 dB SNR relative to speech variance; added to H1 mixed observation
+    and to H0 noise-only observation; recalibration null adds babble at 5 dB vs null var.
+L4: RIR h(t)=exp(-6.9078 t/T60), T60=0.40 s, direct sample=1, peak-normalized;
+    deterministic (no diffuse noise floor); fftconvolve, trimmed to input length.
+L5: per-utterance 90th-percentile magnitude threshold; top 10% samples set to +/-0.1 FS.
+
+Metric definitions
+------------------
+STOI: pystoi 0.4.1, extended=False, fs=16000 (Taal et al., IEEE TASLP 19(11), 2011).
+LSD: 20 log10 |X_deg|/|X_ref|, mean over active frames and FFT bins (FFT 512, Hann).
+segSNR: per-frame 10 log10(sum s^2 / sum(s-d)^2), clipped [-10,35] dB, active frames.
+
+Headline numbers (see results.json#ladder)
+------------------------------------------
+AUC range [0.7110, 0.8746]; L0 AUC 0.8685 [0.8534, 0.9223].
+Worst paired delta-AUC: -0.1575 [-0.1893, -0.1242] (L4 reverb).
+Recalibrated FAR range 0.0054-0.0160; L4 deployed FAR 0.4499 (frozen threshold breaks
+under reverb; restored to 0.0063 after recalibration).
+Quality range: STOI 0.7136-0.8143; LSD 8.049-20.898 dB; segSNR -9.986-9.315 dB.
+
+Known limitations / audit notes
+-------------------------------
+- The synthetic RIR is an exponential-decay model, not a measured room impulse response.
+- 24 utterances from the initial benchmark are not in the retained shards; n_null per
+  tier (186,892) remains well above the 2,000-frame gate.
+- No source zip / PDF / SM build script was touched (read-only areas respected).

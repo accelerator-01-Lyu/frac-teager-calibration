@@ -1,0 +1,80 @@
+W1_consistency RUN LOG — 2026-12-28 (Asia/Shanghai)
+=====================================================
+
+Environment
+-----------
+Host: LAPTOP-1O4KUTOC (Windows), current env client:582478:917455320645972
+Interpreter: D:\新建文件夹 (3)\python.exe (numpy 2.2.6 / scipy 1.15.3 / pandas 2.3.3)
+Workdir: D:\SCI_Agent_Workspace\15_Closure_Exp\W1_consistency
+Read-only inputs: 13_SMFTEO_Manuscript\**, 12_SMFTEO_Proof\**
+Protected: submission\source.zip, submission\*.pdf, SM\build_sm3.ps1 (untouched)
+
+Memory gate (before launch)
+--------------------------
+2026-12-28 15:2x  FreePhysicalMemory ~3.52 GB; existing python procs 6, WS sum within budget.
+2026-12-28 15:31  FreePhysicalMemory ~1.93 GB; existing python procs 16, WS sum ~2.77 GB.
+Per-process cap 1.2 GB; W1 jobs are numpy/pandas light (single bootstrap over 204 rows).
+
+Parallel job model
+-------------------
+Reproducible hidden-window launcher: runner.ps1
+  Job e9  : recompute.py e9   (speaker-cluster bootstrap, 2000 reps, seed 20261122)
+  Job agg : recompute.py agg  (evidence JSON/CSV aggregation)
+Both Start-Process -WindowStyle Hidden, stdout/stderr redirected to job_e9.log / job_agg.log;
+polled by process HasExited; handshake read from log tail. Two jobs run concurrently.
+(The positional e9/agg stage args are NOT parsed by recompute.py: each invocation runs the
+stage=all compute. To avoid a concurrent-write race on results.json, regenerate the artifact
+with the single foreground entry `python recompute.py`; runner.ps1 is a hidden-process smoke
+launcher for the two read-only evidence checks.)
+
+Evidence read (persisted, read-only)
+-------------------------------------
+[1] 12_SMFTEO_Proof/experiments/E9/e9_paired_ci.json                     (authoritative E9 CI)
+[2] 12_SMFTEO_Proof/experiments/E9/run_20261121_130744/real_utterances.csv  (204 rows, 39 spk)
+[3] 12_SMFTEO_Proof/experiments/E3/e3_far_persisted.csv                  (E3-T arms, Wilson)
+[4] audit/rev/rev_e3t_recal_summary.json                                 (recal pooled FAR/Pd)
+[5] audit/rev/rev_p6_amfm_fit.csv                                       (AM-FM K fit)
+[6] audit/rev/rev_p6_summary.json                                        (bound check K<C_alpha)
+[7] audit/revD/far_constrained_selector_summary.json                     (3/510 fires)
+[8] audit/revD/alpha_vs_carrier.csv                                      (mode-b distribution)
+[9] audit/revD/alpha_vs_carrier_selections.csv                          (endpoint clamp scan)
+[10] audit/revD/dev_vs_oracle_caliber.csv                                (four-channel Pd)
+[11] audit/revD/energy_quintile_auc.csv                                  (conditional quintile AUC)
+[12] audit/rev/rev_g4_group_variance_summary.json                        (group variance)
+[13] audit/rev4/org_gh_metrics.json                                       (rho 0.8663, energy AUC)
+[14] audit/rev4/rev4_gh_null_quantiles.csv                               (dev/test null p99)
+[15] audit/rev4/rev4_gh_compare_table.csv                                 (compare-table energy set)
+[16] audit/rev/rev_e9_ci.json                                             (audit recompute copy)
+
+Run record
+----------
+15:2x  Step 1  Read verify_1228 reports (A_response_letter / D_experiments / B_maintext_sync), map N1-N16, T1-T4, M1-M8.
+15:2x  Step 2  Scaffold W1_consistency; inspect E9 CSV, metrics.auc_rank, shared/calibration.json.
+15:2x  Step 3  First recompute.py pass: fix JSON key mismatches (selections.0.01, pooled.spearman,
+               caliber snr_bucket/target, compare-table detector=Energy, quintile snr_bucket).
+15:2x  Step 4  E9 verification rerun: point estimate |delta|<=1e-4 on all four widths;
+               CI endpoint max abs diff 0.000302 (Q9, bootstrap percentile noise).
+15:30  Step 5  E3-T / fit / selector / mode-b / frontend / quintile / group-variance blocks computed;
+               results.json + results.csv written (19 records).
+15:31  Step 6  On-disk tex/letter/SM cross-check; FIX_LIST.csv, PATCH.md, REPORT.md written.
+15:31  Step 7  Gate self-judgment recorded in REPORT.md.
+
+Gate verdicts
+-------------
+G4 E9 CIs ............ REWORK (1 row: sec6:1368 Q11 lower bound archived -0.0003 -> -0.0002)
+G5 E3-T eight numbers . PASS (all JSON-landed; FAR <=0.01pp, Pd <=0.001)
+G9 R4.9 K ratios ..... REWORK (add body landing; recompute |delta|<=0.5% PASS)
+
+Outputs
+-------
+results.json   19 records, authoritative value + evidence + command + verdict
+results.csv    flat mirror of results.json
+FIX_LIST.csv   file,line,old_fragment,new_fragment,authoritative_value,evidence,review_id
+PATCH.md       paste-ready English sentences + LaTeX rows for letter/body/SM
+REPORT.md      Chinese report: per-item conclusion, gaps + substitutes, aligned items
+runner.ps1      hidden-window concurrent job launcher + log handshake
+
+Reproduce
+---------
+cd D:\SCI_Agent_Workspace\15_Closure_Exp\W1_consistency
+& 'D:\新建文件夹 (3)\python.exe' recompute.py

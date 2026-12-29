@@ -1,0 +1,11 @@
+arm                far%     k/n         cluster95%           DKW(0.01355) halfwidth  tau_sd   rule
+noise_recal         3.549%    362/10200  [3.03,4.06]%  half=0.515%  tau_sd=7.5596  ['quantile'] n_dev=[30]
+same_family         2.794%    285/10200  [1.84,3.82]%  half=0.990%  tau_sd=7.9927  ['gaussian'] n_dev=[30]
+transfer_uncal      2.824%    288/10200  [2.38,3.28]%  half=0.451%  tau_sd=0.9694  ['gaussian'] n_dev=[30]
+
+floor 1/31 = 3.2258%
+transfer - floor = -0.402 pp
+recal    - floor = +0.323 pp
+recal - transfer = +0.725 pp
+tau_sd ratio recal/transfer = 7.80
+DKW recomputed at n=10,200: 0.01345

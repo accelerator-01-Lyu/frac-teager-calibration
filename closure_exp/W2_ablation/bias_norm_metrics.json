@@ -1,0 +1,77 @@
+{
+ "work_package": "W2",
+ "review_id": "R1.7",
+ "protocol": {
+  "B_hat": 11.856487828913568,
+  "sigma0": 28.85909867070878,
+  "tau": 67.13630283933821,
+  "beta": 0.01,
+  "bootstrap_n": 1000,
+  "bootstrap_unit": "speaker",
+  "seed": 20261121
+ },
+ "n_frames": 471550,
+ "n_utterances": 2620,
+ "n_speakers": 40,
+ "rank_check": {
+  "n_cells": 13100,
+  "n_pairwise_pairs": 4243585,
+  "flipped_pairs": 0,
+  "flipped_pair_fraction": 0.0,
+  "cells_with_flip": 0,
+  "cells_with_flip_fraction": 0.0,
+  "per_cell_auc_diff_mean": 0.0,
+  "per_cell_auc_diff_max_abs": 0.0
+ },
+ "pooled_rank": {
+  "spearman_Z_R": 1.0,
+  "kendall_Z_R": 0.9999999999999998,
+  "spearman_psi_Z": 1.0
+ },
+ "pooled_metrics": {
+  "Z": {
+   "auc": 0.8896707163619941,
+   "eer": 0.18104548828332098,
+   "pd_far01": 0.03127133920050896,
+   "pd_far05": 0.27499946983352774,
+   "far_dev": 0.01229562082493903,
+   "far_dev_ci95": [
+    0.01185867575603421,
+    0.01274845787361338
+   ],
+   "pd_dev": 0.04327430813275369
+  },
+  "R": {
+   "auc": 0.8896707163619941,
+   "eer": 0.18104548828332098,
+   "pd_far01": 0.03127133920050896,
+   "pd_far05": 0.27499946983352774,
+   "far_dev": 0.01229562082493903,
+   "far_dev_ci95": [
+    0.01185867575603421,
+    0.01274845787361338
+   ],
+   "pd_dev": 0.04327430813275369
+  }
+ },
+ "paired_delta": {
+  "auc_R_minus_Z": {
+   "point": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_clusters": 40,
+   "n_boot": 1000
+  },
+  "pd01_R_minus_Z": {
+   "point": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_clusters": 40,
+   "n_boot": 1000
+  }
+ }
+}

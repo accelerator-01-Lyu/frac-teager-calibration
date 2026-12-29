@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and this release."
+title: "SMFTEO: fractional-order Teager detector with a calibrated null law (reference implementation and experiment harness)"
+version: "1.1.0"
+date-released: "2026-12-28"
+license: MIT
+authors:
+  - family-names: "Fu"
+    given-names: "Jinze"
+  - family-names: "Liu"
+    given-names: "Haolin"
+repository-artifact: "supplementary material of the submission (content-addressed release; see RELEASE_ID.txt)"
+preferred-citation:
+  type: article
+  title: "Order-resolved noise nulls for a fractional Teager detector: calibration, order selection and a zero-training VAD operating point"
+  authors:
+    - family-names: "Fu"
+      given-names: "Jinze"
+    - family-names: "Liu"
+      given-names: "Haolin"

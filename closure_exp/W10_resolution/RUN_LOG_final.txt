@@ -1,0 +1,64 @@
+[18:14:04] environments: 17
+[18:14:04]   DKITCHEN: E:\SCI_Datasets\SMFTEO\DEMAND\DKITCHEN\ch01.wav
+[18:14:04]   DLIVING: E:\SCI_Datasets\SMFTEO\DEMAND\DLIVING\ch01.wav
+[18:14:04]   DWASHING: E:\SCI_Datasets\SMFTEO\DEMAND\DWASHING\ch01.wav
+[18:14:04]   NFIELD: E:\SCI_Datasets\SMFTEO\DEMAND\NFIELD\ch01.wav
+[18:14:04]   NPARK_16k: E:\SCI_Datasets\SMFTEO\DEMAND\NPARK_16k\NPARK\ch01.wav
+[18:14:04]   NRIVER: E:\SCI_Datasets\SMFTEO\DEMAND\NRIVER\ch01.wav
+[18:14:04]   OHALLWAY_16k: E:\SCI_Datasets\SMFTEO\DEMAND\OHALLWAY_16k\OHALLWAY\ch01.wav
+[18:14:04]   OMEETING: E:\SCI_Datasets\SMFTEO\DEMAND\OMEETING\ch01.wav
+[18:14:04]   OOFFICE: E:\SCI_Datasets\SMFTEO\DEMAND\OOFFICE\ch01.wav
+[18:14:04]   PCAFETER: E:\SCI_Datasets\SMFTEO\DEMAND\PCAFETER\ch01.wav
+[18:14:04]   PRESTO: E:\SCI_Datasets\SMFTEO\DEMAND\PRESTO\ch01.wav
+[18:14:04]   PSTATION: E:\SCI_Datasets\SMFTEO\DEMAND\PSTATION\ch01.wav
+[18:14:04]   SPSQUARE: E:\SCI_Datasets\SMFTEO\DEMAND\SPSQUARE\ch01.wav
+[18:14:04]   STRAFFIC: E:\SCI_Datasets\SMFTEO\DEMAND\STRAFFIC\ch01.wav
+[18:14:04]   TBUS: E:\SCI_Datasets\SMFTEO\DEMAND\TBUS\ch01.wav
+[18:14:04]   TCAR: E:\SCI_Datasets\SMFTEO\DEMAND\TCAR\ch01.wav
+[18:14:04]   TMETRO: E:\SCI_Datasets\SMFTEO\DEMAND\TMETRO\ch01.wav
+[18:14:04]   cut DKITCHEN: 10 cells (10 total)
+[18:14:04]   cut DLIVING: 10 cells (20 total)
+[18:14:04]   cut DWASHING: 10 cells (30 total)
+[18:14:04]   cut NFIELD: 10 cells (40 total)
+[18:14:04]   cut NPARK_16k: 10 cells (50 total)
+[18:14:04]   cut NRIVER: 10 cells (60 total)
+[18:14:04]   cut OHALLWAY_16k: 10 cells (70 total)
+[18:14:04]   cut OMEETING: 10 cells (80 total)
+[18:14:04]   cut OOFFICE: 10 cells (90 total)
+[18:14:04]   cut PCAFETER: 10 cells (100 total)
+[18:14:04]   cut PRESTO: 10 cells (110 total)
+[18:14:04]   cut PSTATION: 10 cells (120 total)
+[18:14:04]   cut SPSQUARE: 10 cells (130 total)
+[18:14:04]   cut STRAFFIC: 10 cells (140 total)
+[18:14:05]   cut TBUS: 10 cells (150 total)
+[18:14:05]   cut TCAR: 10 cells (160 total)
+[18:14:05]   cut TMETRO: 10 cells (170 total)
+[18:14:05] === alpha = 0.2 ===
+[18:14:05]   scored 34/170 cells
+[18:14:06]   scored 68/170 cells
+[18:14:07]   scored 102/170 cells
+[18:14:07]   scored 136/170 cells
+[18:14:08]   scored 170/170 cells
+[18:14:08]   A1  FAR= 0.0074%  k=4/54400  tau_sd=0.0000
+[18:14:08]   A2  FAR= 0.0018%  k=1/54400  tau_sd=0.0000
+[18:14:08]   B1  FAR= 3.5533%  k=1933/54400  tau_sd=0.0145
+[18:14:08]   B1max FAR= 3.0882%  k=1680/54400  tau_sd=0.0188
+[18:14:08]   B2  FAR= 3.0294%  k=1648/54400  tau_sd=0.0120
+[18:14:08]   C1  FAR= 1.2978%  k=706/54400  tau_sd=0.0138
+[18:14:08]   D1  FAR= 0.8346%  k=454/54400  tau_sd=0.0002
+[18:14:08]   --- ref: B_src=0.0341 sigma_src=0.0693 tau_gauss=0.1613 tau_quant=0.2748 q_pool=0.0098
+[18:14:08] === alpha = 0.45 ===
+[18:14:09]   scored 34/170 cells
+[18:14:09]   scored 68/170 cells
+[18:14:10]   scored 102/170 cells
+[18:14:11]   scored 136/170 cells
+[18:14:11]   scored 170/170 cells
+[18:14:11]   A1  FAR= 0.0000%  k=0/54400  tau_sd=0.0000
+[18:14:11]   A2  FAR= 0.0000%  k=0/54400  tau_sd=0.0000
+[18:14:11]   B1  FAR= 3.6471%  k=1984/54400  tau_sd=0.9673
+[18:14:11]   B1max FAR= 3.2059%  k=1744/54400  tau_sd=1.2231
+[18:14:11]   B2  FAR= 4.4816%  k=2438/54400  tau_sd=0.6453
+[18:14:12]   C1  FAR= 1.2812%  k=697/54400  tau_sd=0.8901
+[18:14:12]   D1  FAR= 0.7996%  k=435/54400  tau_sd=0.0542
+[18:14:12]   --- ref: B_src=11.8565 sigma_src=28.8591 tau_gauss=67.1363 tau_quant=124.8283 q_pool=0.9602
+[18:14:12] wrote D:\SCI_Agent_Workspace\15_Closure_Exp\W10_resolution\results.json  (8.0s)

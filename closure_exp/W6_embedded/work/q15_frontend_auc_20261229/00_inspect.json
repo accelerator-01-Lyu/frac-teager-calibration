@@ -1,0 +1,143 @@
+{
+ "replay": {
+  "n_rows": 628580,
+  "cols": [
+   "chunk",
+   "row",
+   "label",
+   "snr_db",
+   "noise_cat",
+   "utt_id",
+   "speaker",
+   "realized_snr_db",
+   "noise_file"
+  ],
+  "n_chunks": 32,
+  "rows_per_chunk_min": 8580,
+  "rows_per_chunk_max": 20000,
+  "labels": {
+   "1": 314290,
+   "0": 314290
+  },
+  "snr_counts": {
+   "-5.0": 125716,
+   "0.0": 125716,
+   "10.0": 125716,
+   "5.0": 125716,
+   "15.0": 125716
+  },
+  "row_unique": 628580,
+  "row_min_max": [
+   0,
+   628579
+  ],
+  "chunk_size_mismatches": {
+   "1": [
+    16000800,
+    20000,
+    16000000
+   ],
+   "32": [
+    6863200,
+    8580,
+    6864000
+   ]
+  },
+  "n_label_cells": 26200,
+  "per_cell_count_stats": {
+   "min": 14,
+   "max": 24,
+   "mean": 23.991603053435114
+  },
+  "h1_hist": {
+   "24": 13080,
+   "14": 5,
+   "17": 5,
+   "23": 5,
+   "20": 5
+  }
+ },
+ "recorded": {
+  "n_rows": 493050,
+  "snr_counts": {
+   "-5.0": 98610,
+   "0.0": 98610,
+   "10.0": 98610,
+   "5.0": 98610,
+   "15.0": 98610
+  },
+  "labels": {
+   "1": 246525,
+   "0": 246525
+  },
+  "n_utts": 2620,
+  "n_speakers": 40,
+  "n_cats": 14,
+  "n_label_cells": 26200,
+  "per_cell_count_stats": {
+   "min": 14,
+   "max": 24,
+   "mean": 18.818702290076335
+  },
+  "h1_hist": {
+   "18": 11295,
+   "24": 1790,
+   "14": 5,
+   "17": 5,
+   "20": 5
+  }
+ },
+ "cell_compare": {
+  "replay_gt_recorded": 22590,
+  "replay_eq_recorded": 3610,
+  "replay_lt_recorded": 0,
+  "n_cells": 26200
+ },
+ "anchor_check": {
+  "pooled_auc_score_d_star": 0.8937199707513384,
+  "pooled_auc_score_raw_psi_d": 0.8937199707513384,
+  "pooled_vs_paper_08937": 1.997075133830517e-05,
+  "per_snr": {
+   "-5.0": {
+    "auc_d_star": 0.7468117483049886,
+    "n": 98610,
+    "n_null": 49305,
+    "n_sig": 49305
+   },
+   "0.0": {
+    "auc_d_star": 0.8686018574728632,
+    "n": 98610,
+    "n_null": 49305,
+    "n_sig": 49305
+   },
+   "5.0": {
+    "auc_d_star": 0.9500526401248729,
+    "n": 98610,
+    "n_null": 49305,
+    "n_sig": 49305
+   },
+   "10.0": {
+    "auc_d_star": 0.9856568488379305,
+    "n": 98610,
+    "n_null": 49305,
+    "n_sig": 49305
+   },
+   "15.0": {
+    "auc_d_star": 0.9960659494938267,
+    "n": 98610,
+    "n_null": 49305,
+    "n_sig": 49305
+   }
+  }
+ },
+ "sat": {
+  "n_rows": 628580,
+  "row_unique": 628580,
+  "row_min_max": [
+   0,
+   628579
+  ],
+  "psi_min": -615,
+  "psi_max": 12488
+ }
+}

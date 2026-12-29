@@ -1,0 +1,38 @@
+{
+ "optimizations": {
+  "-Os": {
+   "elf": "D:\\SCI_Agent_Workspace\\15_Closure_Exp\\W11_firmware_fix\\work\\build\\firmware_v7_Os.elf",
+   "sections": {
+    ".text": 2136,
+    ".rodata": 4964
+   },
+   "flash_total": 7100,
+   "static_ram": 0,
+   "stack": {
+    "r4_16": 232,
+    "r5_25": 304,
+    "frac": 56,
+    "inv_mixed": 3440,
+    "ftq_detect_frame": 12864
+   },
+   "stack_max_func": 12864
+  },
+  "-O2": {
+   "elf": "D:\\SCI_Agent_Workspace\\15_Closure_Exp\\W11_firmware_fix\\work\\build\\firmware_v7_O2.elf",
+   "sections": {
+    ".text": 2244,
+    ".rodata": 4968
+   },
+   "flash_total": 7212,
+   "static_ram": 0,
+   "stack": {
+    "r4_16": 232,
+    "r5_25": 312,
+    "frac": 48,
+    "inv_mixed": 3448,
+    "ftq_detect_frame": 12872
+   },
+   "stack_max_func": 12872
+  }
+ }
+}

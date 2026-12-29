@@ -1,0 +1,89 @@
+=== W6 cross-compile footprint report ===
+generated: 2026-12-28T15:22:53.888408+08:00
+toolchain: D:\SCI_Agent_Workspace\toolchains\xpack-arm-none-eabi-gcc-15.2.1-1.1\bin\arm-none-eabi-gcc.exe
+toolchain_version: arm-none-eabi-gcc.exe (xPack GNU Arm Embedded GCC x86_64) 15.2.1 20251203
+source_sha256: {
+ "ftq_detector.c": "43c0cdf652e9158c3b766a0cacadbdc34e71ce94f60712b5984138adcd594bd4",
+ "ftq_tables.c": "1568602d1b9d82c8bac138218fadd94360e9989be0b2bd50965e7ef08f49c2e2",
+ "ftq_fixed.h": "cddfe5d2ace9a404c984ece13ddf336004c5244cc7592e2184b92de010e60294"
+}
+----------------------------------------------------------------------
+optimization: -Os
++ D:\SCI_Agent_Workspace\toolchains\xpack-arm-none-eabi-gcc-15.2.1-1.1\bin\arm-none-eabi-gcc.exe -mcpu=cortex-m4 -mthumb -std=c99 -Wall -Wextra -ffreestanding -fno-strict-aliasing -D FTQ_CORTEX_M4 -nostdlib -Os -fstack-usage -c D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_detector.c -o D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_detector_Os.o
++ D:\SCI_Agent_Workspace\toolchains\xpack-arm-none-eabi-gcc-15.2.1-1.1\bin\arm-none-eabi-gcc.exe -mcpu=cortex-m4 -mthumb -std=c99 -Wall -Wextra -ffreestanding -fno-strict-aliasing -D FTQ_CORTEX_M4 -nostdlib -Os -fstack-usage -c D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_tables.c -o D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_tables_Os.o
++ D:\SCI_Agent_Workspace\toolchains\xpack-arm-none-eabi-gcc-15.2.1-1.1\bin\arm-none-eabi-gcc.exe -mcpu=cortex-m4 -mthumb -Os -ffreestanding -fno-strict-aliasing -D FTQ_CORTEX_M4 -nostdlib -T fw.ld D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_detector_Os.o D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_tables_Os.o -o D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\firmware_Os.elf -Wl,-e,ftq_detect_frame
+--- size -A (objects) ---
+D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_detector_Os.o  :
+section           size   addr
+.text              844      0
+.data                0      0
+.bss                 0      0
+.comment            58      0
+.ARM.attributes     46      0
+Total              948
+
+
+D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_tables_Os.o  :
+section           size   addr
+.text                0      0
+.data                0      0
+.bss                 0      0
+.rodata           5920      0
+.comment            58      0
+.ARM.attributes     46      0
+Total             6024
+
+
+--- size -A (elf) ---
+D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\firmware_Os.elf  :
+section           size        addr
+.text              844   134217728
+.rodata           5920   134218572
+.comment            57           0
+.ARM.attributes     46           0
+Total             6867
+
+
+--- size Berkeley ---
+   text	   data	    bss	    dec	    hex	filename
+   6764	      0	      0	   6764	   1a6c	D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\firmware_Os.elf
+----------------------------------------------------------------------
+optimization: -O2
++ D:\SCI_Agent_Workspace\toolchains\xpack-arm-none-eabi-gcc-15.2.1-1.1\bin\arm-none-eabi-gcc.exe -mcpu=cortex-m4 -mthumb -std=c99 -Wall -Wextra -ffreestanding -fno-strict-aliasing -D FTQ_CORTEX_M4 -nostdlib -O2 -fstack-usage -c D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_detector.c -o D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_detector_O2.o
++ D:\SCI_Agent_Workspace\toolchains\xpack-arm-none-eabi-gcc-15.2.1-1.1\bin\arm-none-eabi-gcc.exe -mcpu=cortex-m4 -mthumb -std=c99 -Wall -Wextra -ffreestanding -fno-strict-aliasing -D FTQ_CORTEX_M4 -nostdlib -O2 -fstack-usage -c D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_tables.c -o D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_tables_O2.o
++ D:\SCI_Agent_Workspace\toolchains\xpack-arm-none-eabi-gcc-15.2.1-1.1\bin\arm-none-eabi-gcc.exe -mcpu=cortex-m4 -mthumb -O2 -ffreestanding -fno-strict-aliasing -D FTQ_CORTEX_M4 -nostdlib -T fw.ld D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_detector_O2.o D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_tables_O2.o -o D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\firmware_O2.elf -Wl,-e,ftq_detect_frame
+--- size -A (objects) ---
+D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_detector_O2.o  :
+section           size   addr
+.text              992      0
+.data                0      0
+.bss                 0      0
+.comment            58      0
+.ARM.attributes     46      0
+Total             1096
+
+
+D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\ftq_tables_O2.o  :
+section           size   addr
+.text                0      0
+.data                0      0
+.bss                 0      0
+.rodata           5920      0
+.comment            58      0
+.ARM.attributes     46      0
+Total             6024
+
+
+--- size -A (elf) ---
+D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\firmware_O2.elf  :
+section           size        addr
+.text              992   134217728
+.rodata           5920   134218720
+.comment            57           0
+.ARM.attributes     46           0
+Total             7015
+
+
+--- size Berkeley ---
+   text	   data	    bss	    dec	    hex	filename
+   6912	      0	      0	   6912	   1b00	D:\SCI_Agent_Workspace\15_Closure_Exp\W6_embedded\firmware\firmware_O2.elf

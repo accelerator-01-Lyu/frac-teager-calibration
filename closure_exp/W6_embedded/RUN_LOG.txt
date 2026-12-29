@@ -1,0 +1,77 @@
+W6_embedded RUN LOG — 2026-12-28
+================================
+
+Environment
+-----------
+OS: Windows (LAPTOP-1O4KUTOC), AMD64
+Python: D:\新建文件夹 (3)\python.exe 3.10.11
+  numpy 2.2.6, pandas 2.3.3, unicorn 2.1.4, pyelftools, scipy 1.15.3, soundfile
+Target toolchain: xPack arm-none-eabi-gcc 15.2.1 20251203
+  D:\SCI_Agent_Workspace\toolchains\xpack-arm-none-eabi-gcc-15.2.1-1.1\bin
+Host compiler: MinGW GCC 4.7.0 20111220 (D:\Anaconda\MinGW\bin\gcc.exe)
+Concurrency: 2 hidden background workers (Start-Process -WindowStyle Hidden);
+  OMP/OPENBLAS/MKL threads pinned to 1; single process memory < 1.2 GB.
+
+Source hashes (firmware/, sha256)
+--------------------------------
+ftq_detector.c 43c0cdf652e9158c3b766a0cacadbdc34e71ce94f60712b5984138adcd594bd4
+ftq_tables.c   1568602d1b9d82c8bac138218fadd94360e9989be0b2bd50965e7ef08f49c2e2
+ftq_fixed.h    cddfe5d2ace9a404c984ece13ddf336004c5244cc7592e2184b92de010e60294
+
+Step 1 — Cross-compile target firmware (executed footprint)
+----------------------------------------------------------
+script: src/build_fw.py
+  arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -std=c99 -ffreestanding -Os/-O2
+    -fstack-usage -c ftq_detector.c / ftq_tables.c
+  link -T fw.ld -Wl,-e,ftq_detect_frame -> firmware_Os.elf / firmware_O2.elf
+  arm-none-eabi-size -A; .su stack usage
+output: work/footprint.json, work/size_report_w6.txt
+
+Step 2 — Host anchor + instrumented audit build
+------------------------------------------------
+# Shipped-source host anchor (host C vs Python mirror equivalence)
+  gcc -O2 -std=c99 -I firmware -o work/host_audit.exe src/host_main.c
+      firmware/ftq_detector.c firmware/ftq_tables.c
+# Instrumented audit detector (transcribed copy, stage clamp counters)
+  gcc -O2 -std=c99 -I firmware -o work/audit_host.exe src/audit_main.c
+      src/audit_det.c firmware/ftq_tables.c -lm
+# Equivalence check (audit_det vs shipped host C, 240 frozen frames)
+  python src/validate_audit_det.py
+  -> work/audit_det_equivalence.json (bit_exact=true, 0/240 mismatch)
+
+Step 3 — Replay real frame pool
+--------------------------------
+  python src/regen_frames.py
+    -> work/frames_chunk_*.bin, work/frames_meta.csv, work/regen_validation.json
+       (628,580 frames; 26,200 recorded cells; K=2 headroom, qscale 8192)
+  python src/build_batch.py
+    -> work/batch_frames.npz (1000 = 240 frozen + 760 stratified real), work/batch_meta.csv
+
+Step 4 — Saturation / quantization audit over replay pool
+---------------------------------------------------------
+  audit_host.exe work/sat_summary.json work/sat_perframe.csv <frames_chunk_*.bin>
+  -> work/sat_summary.json (628,580 frames)
+  python src/bounds_mc.py
+    -> work/bounds.json (rounding/accumulated MC n=1e6; saturation from sat_summary)
+
+Step 5 — Unicorn instruction-level simulation (parallel, 2 workers)
+------------------------------------------------------------------
+  python src/w6_worker.py 0   500  work/worker_A.json
+  python src/w6_worker.py 500 1000 work/worker_B.json
+  python src/w6_aggregate.py
+    -> work/unicorn_aggregate.json, work/unicorn_perframe.csv
+
+Step 6 — Assemble closure package
+---------------------------------
+  python src/assemble_results.py
+    -> results.json, results.csv, manifest.json
+
+Re-run order: regen_frames.py -> build_batch.py -> w6_worker.py (x2) ->
+  w6_aggregate.py -> bounds_mc.py -> assemble_results.py
+
+Notes
+-----
+- Energy: claimed=false; no mJ/µA/V derived (results.json#energy).
+- Old analytical cycle model: audit/rev/rev_cycle_model.json (energy.claimed=false).
+- Frozen v4 old-chain snapshot columns are a known fork; equivalence anchor is
+  shipped-host C == Python mirror == Unicorn ELF (see REPORT.md §4.5).

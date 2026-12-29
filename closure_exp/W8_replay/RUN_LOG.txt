@@ -1,0 +1,53 @@
+W8_replay RUN LOG — 2026-12-28 (REWORK)
+Machine: LAPTOP-1O4KUTOC (Windows, 20 logical cores, 16 GB RAM)
+Interpreter: D:\新建文件夹 (3)\python.exe (Python 3.10.11; numpy 2.2.6 / scipy 1.15.3)
+Working dir: D:\SCI_Agent_Workspace\15_Closure_Exp\W8_replay\
+Shared layer: D:\SCI_Agent_Workspace\15_Closure_Exp\shared\smfteo_shared.py
+Random seed (replay): 20261228
+Time base: UTC+8.
+
+1) Environment probe (first pass)
+   Command: python audit_probe\probe_env.py
+   Result: shared import OK; 142 noise rows; dev_n_null=510; op_point alpha=0.45 tau=67.136.
+
+2) Smoke replay (small scale)
+   Command: python run_replay.py --n-t 2000 --n-dev 200
+   Result: schema/psi pipeline OK.
+
+3) Persisted E3-T layer aggregation (read-only results.csv)
+   Commands:
+     python audit_probe\agg_layers.py     (arm x layer x SNR cell/n_h0)
+     python audit_probe\agg_twoband.py   (two-band direction split)
+     python audit_probe\agg_pd_table.py   (four-layer Pd/FAR -> e3t_layer_agg.json)
+   Result: per arm 1,080 cells / 32,400 null frames; layers diagonal 10,800,
+     broadband_offdiag 10,800, two_band_target 5,400, two_band_source 5,400.
+   Gap 5,400 = two_band_source (two_band -> broadband off-diag, 180 cells).
+
+4) Memory gate before supplementary replay
+   memcheck.ps1: free 6.5 GB, 6 python procs 892 MB; single-process cap 1.2 GB honored.
+
+5) Supplementary 20,000-frame three-arm replay (background, hidden, log handshake)
+   Command: python run_replay.py --n-t 20000 --n-dev 510
+   Log: audit_probe\replay_run2.log ; raw: audit_probe\replay_raw.json
+   Elapsed 1.2 s (meta.elapsed_s); deterministic, two runs reproduce identical counts.
+   Result:
+     transferred   FAR 6.805% [6.464, 7.162] k=1361 |diff|=0.05805  outside eps=0.009653
+     recalibrated  FAR 2.160% [1.968, 2.371] k=432  |diff|=0.01160  outside
+     same_family   FAR 0.620% [0.520, 0.739] k=124  |diff|=0.00380  inside
+   This is an independent supplementary replay; it does NOT enter the E3-D 17-environment table.
+
+6) Output build
+   Command: python build_outputs.py
+   Generates results.json / results.csv from replay_raw.json + e3t_layer_agg.json.
+   DKW: tight eps=0.005 -> 73,778; corollary eps=0.01 -> 73,778.
+   Drift above 1% design point (persisted): 1.824 / 2.549 / 1.794 pp.
+   Layer sum 32,400; missing two-band layer 5,400.
+
+7) Self-check
+   Command: python audit_probe\verify_out.py
+   Result: json.load OK; CSV 6 rows; four-layer sum = 32,400; gap = 5,400; DKW = 73,778;
+   G3=partially_resolved, G7=partially_resolved.
+
+Note: The first Start-Process hidden launcher failed on the non-ASCII exe path; the replay
+was run via the harness background task with stdout/stderr redirected to replay_run2.log.
+No visible desktop window was opened.

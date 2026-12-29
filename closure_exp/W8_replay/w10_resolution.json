@@ -1,0 +1,96 @@
+{
+ "package": "W10_resolution (linked into W8_replay because G3 lives here)",
+ "question": "is the 2.79-3.55 % replay FAR transfer drift or a calibration-resolution floor?",
+ "answer": "resolution floor: a 1 % quantile from 30 null frames has expected CDF position 30/31=0.9677, so FAR floor = 1/31 = 3.2258 %",
+ "protocol": {
+  "fs": 16000,
+  "win": 400,
+  "hop": 160,
+  "edge_frac": 0.2,
+  "n_cells": 170,
+  "n_cal": 320,
+  "n_eval": 320,
+  "n_seeds": 10,
+  "base_seed": 20261228,
+  "n_boot": 2000,
+  "frame_draw": "disjoint",
+  "note": "170 independent null cells (17 DEMAND env x 10 seeds); the revA 340-cell grid duplicates each null draw across two SNR labels, and null frames are SNR-independent."
+ },
+ "arms": {
+  "0.20": {
+   "A1": 7.352941176470588e-05,
+   "A2": 1.838235294117647e-05,
+   "B1": 0.035533088235294115,
+   "B1max": 0.030882352941176472,
+   "B2": 0.030294117647058822,
+   "C1": 0.012977941176470588,
+   "D1": 0.008345588235294117
+  },
+  "0.45": {
+   "A1": 0.0,
+   "A2": 0.0,
+   "B1": 0.036470588235294116,
+   "B1max": 0.032058823529411765,
+   "B2": 0.044816176470588234,
+   "C1": 0.0128125,
+   "D1": 0.007996323529411764
+  }
+ },
+ "cluster_ci_persisted_340cells": {
+  "noise_recal": {
+   "far": 0.035490196078431374,
+   "ci": [
+    0.030294117647058822,
+    0.04059068627450981
+   ],
+   "halfwidth": 0.005148284313725495,
+   "wilson_halfwidth": 0.0035940859085079463
+  },
+  "same_family": {
+   "far": 0.027941176470588237,
+   "ci": [
+    0.01842892156862745,
+    0.038237745098039226
+   ],
+   "halfwidth": 0.009904411764705887,
+   "wilson_halfwidth": 0.00320261360730819
+  },
+  "transfer_uncal": {
+   "far": 0.02823529411764706,
+   "ci": [
+    0.023823529411764705,
+    0.03284313725490196
+   ],
+   "halfwidth": 0.004509803921568628,
+   "wilson_halfwidth": 0.0032188819998370793
+  }
+ },
+ "W11": {
+  "resolution_floor_1_over_31": 0.03225806451612903,
+  "transfer_far": 0.02823529411764706,
+  "recal_far": 0.035490196078431374,
+  "same_family_far": 0.027941176470588237,
+  "transfer_minus_floor_pp": -0.4022770398481972,
+  "recal_minus_floor_pp": 0.3232131562302343,
+  "recal_minus_transfer_pp": 0.7254901960784315,
+  "tau_sd_ratio_recal_over_transfer": 7.798048622341606,
+  "n_dev_null_per_cell": [
+   30
+  ],
+  "rule_transfer": [
+   "gaussian"
+  ],
+  "rule_recal": [
+   "quantile"
+  ]
+ },
+ "dkw": {
+  "radius_persisted_0p01355": 0.01355,
+  "radius_recomputed_n10200_delta005": 0.013447208789234716,
+  "radius_n54400_delta005": 0.005822812210735323,
+  "n_total_frames": 10200
+ },
+ "full_evidence": "D:\\SCI_Agent_Workspace\\15_Closure_Exp\\W10_resolution\\results.json",
+ "report": "D:\\SCI_Agent_Workspace\\15_Closure_Exp\\W10_resolution\\REPORT.md",
+ "gates": "D:\\SCI_Agent_Workspace\\13_SMFTEO_Manuscript\\audit\\verify_1228\\GATES_W10_resolution.md"
+}

@@ -1,0 +1,26 @@
+{
+ "n_frames": 240,
+ "host_exe": "host_audit.exe",
+ "host_vs_replica": {
+  "psi_mismatch": 0,
+  "z_mismatch": 0,
+  "fire_mismatch": 0
+ },
+ "counters_replica": {
+  "fft_inv": 33133,
+  "mult_m2a": 4
+ },
+ "max_ratio_replica": {
+  "fft_fwd": 0.999969481490524,
+  "mult_ma": 0.6938688314462722,
+  "fft_inv": 2.414136173589282,
+  "mult_m2a": 2.1387371440778833,
+  "output": 0.4393749809259316
+ },
+ "clamp_frames": {
+  "fft_inv": true,
+  "mult_m2a": true
+ },
+ "host_stderr": "frames=240",
+ "diffs_sample": []
+}

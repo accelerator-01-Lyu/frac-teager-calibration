@@ -1,0 +1,53 @@
+{
+ "work_package": "W2",
+ "created_utc": "2026-12-28T07:41:31.470100Z",
+ "machine": "LAPTOP-1O4KUTOC",
+ "python": "3.10.11 (3.10.11)",
+ "packages": {
+  "numpy": "2.2.6",
+  "pandas": "2.3.3"
+ },
+ "seeds": {
+  "frame_pool": 20261121,
+  "bootstrap": 20261121,
+  "bootstrap_n": 1000
+ },
+ "data_scale": {
+  "n_utterances": 2620,
+  "n_speakers": 40,
+  "n_noise_classes": 14,
+  "snr_grid": [
+   -5.0,
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "n_frames": 471550,
+  "n_h1": 235775,
+  "n_h0": 235775,
+  "n_cells": 13100,
+  "frames_per_snr": 94310,
+  "h1_per_cell_cap": 18,
+  "h0_per_cell": "equal to H1"
+ },
+ "calibration": {
+  "alpha_deploy": 0.45,
+  "alpha_ref": 1.0,
+  "B_hat": 11.856487828913568,
+  "sigma0": 28.85909867070878,
+  "tau_deploy": 67.13630283933821,
+  "n_dev_null": 510
+ },
+ "code_sha256": {
+  "build_pool.py": "c583f0a9f5cca20a8628457bf4598197539e00a918b352a3d693a582f3fc15c6",
+  "analyze_ablation.py": "cc597c3e05645b236a40f4bc03fe745964a49fb19f3523732fc1b83c2a6ace4c",
+  "analyze_bias_norm.py": "244a39f5789da6c9dfc616f423bdb764fb82bc8c7325ccbf403eca227950ff80",
+  "make_deliverables.py": "384284c770b4d298fa1a1ba4c59222e54ae5a1addf2cd0248a45fbc1cbc66656",
+  "shared/smfteo_shared.py": "8d753a06ee29658bdef560941b156ffdac5a9a6e15ff3c286a6469f6408b9e6f",
+  "shared/calibration.json": "6794009954f4edbc4b04d024800737aee36d7d4d9b7b187462cfa372c36fd3bd",
+  "shared/inventory.json": "2d6a6c3ff3afec595505ceeba2644d9fb0131eb8a089cae3b6038617fc8f689c",
+  "shared/dev_pool.npz": "347718cd7379186b03a7bba097b8bc25dc32771f34db6bbe9c70a5b15499d2cc"
+ },
+ "reproduce_command": "python build_pool.py ; python analyze_ablation.py ; python analyze_bias_norm.py ; python make_deliverables.py"
+}

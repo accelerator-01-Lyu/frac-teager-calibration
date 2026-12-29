@@ -1,0 +1,263 @@
+{
+ "n_frames": 24000,
+ "detectors": {
+  "energy": {
+   "timing": {
+    "n_frames": 24000,
+    "us_per_frame_median": 0.8125000476866262,
+    "us_per_frame_p95": 0.9125001270149369,
+    "us_per_frame_mean": 0.845704167962443,
+    "total_wall_sec": 0.020905400000629015
+   },
+   "memory": {
+    "tracemalloc_peak_kB": 266.24,
+    "tracemalloc_current_kB": 0.65,
+    "rss_bytes": null
+   },
+   "storage": {
+    "table_entries": 0,
+    "rom_bytes": 0,
+    "note": "no deployed table"
+   },
+   "arithmetic": {
+    "mults": 400,
+    "adds": 400,
+    "fft_calls": 0,
+    "fft_points": 0,
+    "fft_complex_mults": 0,
+    "fft_real_mults": 0
+   }
+  },
+  "teo_a1": {
+   "timing": {
+    "n_frames": 24000,
+    "us_per_frame_median": 25.464062446189928,
+    "us_per_frame_p95": 56.670937351555025,
+    "us_per_frame_mean": 29.973325004903018,
+    "total_wall_sec": 0.7210324000043329
+   },
+   "memory": {
+    "tracemalloc_peak_kB": 1818.82,
+    "tracemalloc_current_kB": 1.94,
+    "rss_bytes": null
+   },
+   "storage": {
+    "table_entries": 0,
+    "rom_bytes": 0,
+    "note": "D^1 multiplier reduces to sign/imag; no lookup table"
+   },
+   "arithmetic": {
+    "mults": 24745,
+    "adds": 800,
+    "fft_calls": 3,
+    "fft_points": 1200,
+    "fft_complex_mults": 5186,
+    "fft_real_mults": 20745
+   }
+  },
+  "glrt_220": {
+   "timing": {
+    "n_frames": 24000,
+    "us_per_frame_median": 2.104687496284896,
+    "us_per_frame_p95": 3.585937395200743,
+    "us_per_frame_mean": 2.501758340258675,
+    "total_wall_sec": 0.06112120000034338
+   },
+   "memory": {
+    "tracemalloc_peak_kB": 13.85,
+    "tracemalloc_current_kB": 0.69,
+    "rss_bytes": null
+   },
+   "storage": {
+    "table_entries": 800,
+    "rom_bytes": 1608,
+    "mantissa_bytes": 1600,
+    "exponent_bytes": 0,
+    "scalar_bytes": 8
+   },
+   "arithmetic": {
+    "mults": 1606,
+    "adds": 800,
+    "fft_calls": 0,
+    "fft_points": 0,
+    "fft_complex_mults": 0,
+    "fft_real_mults": 0
+   }
+  },
+  "glrt_500": {
+   "timing": {
+    "n_frames": 24000,
+    "us_per_frame_median": 2.184375034630648,
+    "us_per_frame_p95": 4.984374982086592,
+    "us_per_frame_mean": 2.9087083351745,
+    "total_wall_sec": 0.07098680000490276
+   },
+   "memory": {
+    "tracemalloc_peak_kB": 13.18,
+    "tracemalloc_current_kB": 0.03,
+    "rss_bytes": null
+   },
+   "storage": {
+    "table_entries": 800,
+    "rom_bytes": 1608,
+    "mantissa_bytes": 1600,
+    "exponent_bytes": 0,
+    "scalar_bytes": 8
+   },
+   "arithmetic": {
+    "mults": 1606,
+    "adds": 800,
+    "fft_calls": 0,
+    "fft_points": 0,
+    "fft_complex_mults": 0,
+    "fft_real_mults": 0
+   }
+  },
+  "glrt_1000": {
+   "timing": {
+    "n_frames": 24000,
+    "us_per_frame_median": 2.012499976444815,
+    "us_per_frame_p95": 5.785625046428321,
+    "us_per_frame_mean": 2.6290666698211376,
+    "total_wall_sec": 0.06417940000392264
+   },
+   "memory": {
+    "tracemalloc_peak_kB": 13.18,
+    "tracemalloc_current_kB": 0.03,
+    "rss_bytes": null
+   },
+   "storage": {
+    "table_entries": 800,
+    "rom_bytes": 1608,
+    "mantissa_bytes": 1600,
+    "exponent_bytes": 0,
+    "scalar_bytes": 8
+   },
+   "arithmetic": {
+    "mults": 1606,
+    "adds": 800,
+    "fft_calls": 0,
+    "fft_points": 0,
+    "fft_complex_mults": 0,
+    "fft_real_mults": 0
+   }
+  },
+  "ca_cfar": {
+   "timing": {
+    "n_frames": 24000,
+    "us_per_frame_median": 4.515625050771632,
+    "us_per_frame_p95": 6.304843782345415,
+    "us_per_frame_mean": 4.49314583541612,
+    "total_wall_sec": 0.10917329999938374
+   },
+   "memory": {
+    "tracemalloc_peak_kB": 266.89,
+    "tracemalloc_current_kB": 1.36,
+    "rss_bytes": null
+   },
+   "storage": {
+    "table_entries": 0,
+    "rom_bytes": 0,
+    "note": "window length / guard / rank are compile-time constants"
+   },
+   "arithmetic": {
+    "mults": 1,
+    "adds": 11,
+    "fft_calls": 0,
+    "fft_points": 0,
+    "fft_complex_mults": 0,
+    "fft_real_mults": 0
+   }
+  },
+  "os_cfar": {
+   "timing": {
+    "n_frames": 24000,
+    "us_per_frame_median": 8.759375077715958,
+    "us_per_frame_p95": 16.911562454424708,
+    "us_per_frame_mean": 10.083095831760147,
+    "total_wall_sec": 0.24304639999900246
+   },
+   "memory": {
+    "tracemalloc_peak_kB": 265.61,
+    "tracemalloc_current_kB": 0.03,
+    "rss_bytes": null
+   },
+   "storage": {
+    "table_entries": 0,
+    "rom_bytes": 0,
+    "note": "window length / guard / rank are compile-time constants"
+   },
+   "arithmetic": {
+    "mults": 1,
+    "adds": 66,
+    "fft_calls": 0,
+    "fft_points": 0,
+    "fft_complex_mults": 0,
+    "fft_real_mults": 0
+   }
+  },
+  "hf": {
+   "timing": {
+    "n_frames": 24000,
+    "us_per_frame_median": 5.103124976812978,
+    "us_per_frame_p95": 14.514375118324095,
+    "us_per_frame_mean": 6.466150006114428,
+    "total_wall_sec": 0.15638849999959348
+   },
+   "memory": {
+    "tracemalloc_peak_kB": 302.74,
+    "tracemalloc_current_kB": 0.9,
+    "rss_bytes": null
+   },
+   "storage": {
+    "table_entries": 0,
+    "rom_bytes": 0,
+    "note": "offline band mask; no deployed lookup table"
+   },
+   "arithmetic": {
+    "mults": 7117,
+    "adds": 201,
+    "fft_calls": 1,
+    "fft_points": 400,
+    "fft_complex_mults": 1729,
+    "fft_real_mults": 6915
+   }
+  },
+  "dstar": {
+   "timing": {
+    "n_frames": 24000,
+    "us_per_frame_median": 144.414062560827,
+    "us_per_frame_p95": 242.1781250177446,
+    "us_per_frame_mean": 165.13048750160428,
+    "total_wall_sec": 3.9674780999994255
+   },
+   "memory": {
+    "tracemalloc_peak_kB": 1822.09,
+    "tracemalloc_current_kB": 5.18,
+    "rss_bytes": null
+   },
+   "storage": {
+    "table_entries": 1600,
+    "rom_bytes": 3228,
+    "mantissa_bytes": 3200,
+    "exponent_bytes": 4,
+    "scalar_bytes": 24
+   },
+   "arithmetic": {
+    "mults": 24745,
+    "adds": 800,
+    "fft_calls": 3,
+    "fft_points": 1200,
+    "fft_complex_mults": 5186,
+    "fft_real_mults": 20745
+   }
+  }
+ },
+ "meta": {
+  "fs": 16000,
+  "win": 400,
+  "hop": 160,
+  "python": "3.10.11",
+  "numpy": "2.2.6"
+ }
+}

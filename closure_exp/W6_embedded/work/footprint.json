@@ -1,0 +1,65 @@
+{
+ "work_package": "W6",
+ "generated": "2026-12-28T15:22:53.888408+08:00",
+ "toolchain": "D:\\SCI_Agent_Workspace\\toolchains\\xpack-arm-none-eabi-gcc-15.2.1-1.1\\bin\\arm-none-eabi-gcc.exe",
+ "toolchain_version": "arm-none-eabi-gcc.exe (xPack GNU Arm Embedded GCC x86_64) 15.2.1 20251203",
+ "source_sha256": {
+  "ftq_detector.c": "43c0cdf652e9158c3b766a0cacadbdc34e71ce94f60712b5984138adcd594bd4",
+  "ftq_tables.c": "1568602d1b9d82c8bac138218fadd94360e9989be0b2bd50965e7ef08f49c2e2",
+  "ftq_fixed.h": "cddfe5d2ace9a404c984ece13ddf336004c5244cc7592e2184b92de010e60294"
+ },
+ "optimizations": {
+  "-Os": {
+   "elf": "firmware_Os.elf",
+   "sections": {
+    ".text": 844,
+    ".rodata": 5920
+   },
+   "flash_total": 6764,
+   "static_ram": 0,
+   "stack_static_per_function": {
+    "ftq_fft.constprop": 80,
+    "ftq_frac_deriv": 2088,
+    "ftq_detect_frame": 4136
+   },
+   "stack_max_func": 4136,
+   "static_instructions_by_function": {
+    "ftq_fft.constprop.0": 147,
+    "ftq_frac_deriv": 52,
+    "ftq_detect_frame": 83
+   },
+   "symbols": [
+    "08000240 T ftq_detect_frame",
+    "08000000 t ftq_fft.constprop.0",
+    "0800019c t ftq_frac_deriv"
+   ],
+   "elf_sha256": "769dc8eaa644f0ca7c11c0b2bfdc11bfadd47c581e007cc1dd8dc6cb33ef421f"
+  },
+  "-O2": {
+   "elf": "firmware_O2.elf",
+   "sections": {
+    ".text": 992,
+    ".rodata": 5920
+   },
+   "flash_total": 6912,
+   "static_ram": 0,
+   "stack_static_per_function": {
+    "ftq_fft.constprop": 88,
+    "ftq_frac_deriv": 2088,
+    "ftq_detect_frame": 4136
+   },
+   "stack_max_func": 4136,
+   "static_instructions_by_function": {
+    "ftq_fft.constprop.0": 171,
+    "ftq_frac_deriv": 66,
+    "ftq_detect_frame": 92
+   },
+   "symbols": [
+    "080002c4 T ftq_detect_frame",
+    "08000000 t ftq_fft.constprop.0",
+    "080001f8 t ftq_frac_deriv"
+   ],
+   "elf_sha256": "91c735b5dc6f5fc6d8cb463481b0e854c6758fcdba8026c3e441bfec3bd9aca3"
+  }
+ }
+}

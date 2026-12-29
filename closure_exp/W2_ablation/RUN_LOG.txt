@@ -1,0 +1,46 @@
+W2 ablation — run log (2026-12-28, Asia/Shanghai)
+=====================================================
+
+Interpreter : D:\新建文件夹 (3)\python.exe  (Python 3.10, numpy 2.2.6 /
+             scipy 1.15.3 / pandas 2.3.3 / soundfile 0.14.0)
+Machine     : LAPTOP-1O4KUTOC (20 logical cores, 16 GB RAM)
+Concurrency : multiprocessing Pool, 4 workers; OMP/OPENBLAS/MKL/NUMEXPR/BLIS
+             threads pinned to 1 (set inside smfteo_shared.py and each script).
+Seeds       : frame-pool / bootstrap RNG seed = 20261121 (REAL_RNG_SEED);
+              bootstrap n = 1000 resamples, cluster unit = speaker (utt_id
+              retained as cell id; per-cell records grouped by speaker).
+Reproduce chain (one command, run from this directory):
+  D:\新建文件夹 (3)\python.exe build_pool.py
+  D:\新建文件夹 (3)\python.exe analyze_ablation.py
+  D:\新建文件夹 (3)\python.exe analyze_bias_norm.py
+  D:\新建文件夹 (3)\python.exe make_deliverables.py
+
+Stage timings (wall-clock, seconds)
+-----------------------------------
+build_pool.py          : 91.0 s   (2620 utterances x 5 SNR; sidecars/ +
+                                     pool_scores.npz + pool_meta.json)
+analyze_ablation.py    : 88.1 s   (30 rows: pooled + 5 SNR x 5 configs;
+                                     ablation_metrics.json/.csv)
+analyze_bias_norm.py   : 279.1 s  (13,100 cells; 4,243,585 pairwise order
+                                     checks; bias_norm_metrics.json/.csv)
+make_deliverables.py   : <1 s     (results.json / results.csv / manifest.json)
+
+Environment / data
+------------------
+Data roots (read-only):
+  E:\SCI_Datasets\SMFTEO\LibriSpeech\LibriSpeech\test-clean  (40 speakers)
+  E:\SCI_Datasets\SMFTEO\MS-SNSD_full\MS-SNSD-master\noise_train
+  E:\SCI_Datasets\SMFTEO\DEMAND
+Calibration (dev-only, frozen, not recomputed on test side):
+  alpha_deploy = 0.45, alpha_ref = 1.0, beta = 0.01
+  B_hat = 11.8564878, sigma0 = 28.8590987, tau_deploy = 67.1363028
+  n_dev_null = 510 segments, n_dev_h1 = 240 frames
+Frame pool: 2620 test-clean utterances, 40 speakers, 14 noise classes,
+  5 SNR {-5,0,5,10,15} dB; 13,100 cells; 471,550 frames
+  (H1 = H0 = 235,775; 94,310 frames per SNR bucket).
+  H1 active frames <=18 per cell, H0 pure-noise frames equal to H1, even-pick
+  (S.build_cell_frames, E4 rule). Noise class per utterance = round-robin
+  orig_idx % 14; one noise realization per utterance reused across the SNR grid.
+
+Code provenance: sha256 of every script and shared file is recorded in
+manifest.json#code_sha256.

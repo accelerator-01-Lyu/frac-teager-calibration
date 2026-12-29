@@ -1,0 +1,89 @@
+{
+ "work_package": "W7",
+ "issue": "R4.7",
+ "created": "2026-12-28 15:43:46",
+ "protocol": {
+  "interpreter": "D:\\新建文件夹 (3)\\python.exe",
+  "python": "3.10.11",
+  "platform": "Windows-10-10.0.22621-SP0",
+  "fs_hz": 512.0,
+  "n_record": 2048,
+  "edge_frac": 0.1,
+  "alpha_provenance_body": 0.6,
+  "alpha_deploy": 0.45,
+  "deployed_op_point": {
+   "alpha": 0.45,
+   "B_hat": 11.856487828913568,
+   "sigma0": 28.85909867070878,
+   "tau": 67.13630283933821,
+   "beta": 0.01
+  },
+  "seeds": {
+   "score": 20261120,
+   "kurtosis": 20261121
+  },
+  "arms": {
+   "main": {
+    "n_dev": 2000,
+    "n_test": 2000
+   },
+   "big": {
+    "n_dev": 10000,
+    "n_test": 10000
+   }
+  },
+  "n_moment_batch": 10000,
+  "n_bias_pool": 20000,
+  "tone": {
+   "f0_hz": 20.0,
+   "amplitude": 1.0
+  },
+  "families": [
+   "gaussian",
+   "laplace",
+   "compound_gauss"
+  ],
+  "threshold_rule": "own-family dev empirical 99%/95% quantile",
+  "bias_law": "B(a)=2 sin^2(pi a/2) M(a), white discrete one-sided moment"
+ },
+ "evidence_files": [
+  "recap_compound_gauss.json",
+  "recap_gaussian.json",
+  "recap_laplace.json",
+  "worker_compound_gauss.err.log",
+  "worker_compound_gauss.log",
+  "worker_compound_gauss.out.log",
+  "worker_gaussian.err.log",
+  "worker_gaussian.log",
+  "worker_gaussian.out.log",
+  "worker_laplace.err.log",
+  "worker_laplace.log",
+  "worker_laplace.out.log"
+ ],
+ "deliverables": [
+  "results.json",
+  "results.csv",
+  "REPORT.md",
+  "PATCH.md",
+  "RUN_LOG.txt",
+  "manifest.json",
+  "gates_result.md"
+ ],
+ "source_scripts": [
+  "build_results.py",
+  "launcher.py",
+  "run_w7_worker.py",
+  "validate.py"
+ ],
+ "gate": {
+  "id": "G2",
+  "rule": "12/12 readings present in JSON, |delta|<=0.0005, n=10,000 group"
+ },
+ "checks": {
+  "readings_total": 12,
+  "readings_match": 9,
+  "readings_mismatch": 3,
+  "tol": 0.0005,
+  "verdict_raw": "REWORK"
+ }
+}

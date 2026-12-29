@@ -1,0 +1,21 @@
+{
+ "n_frames_emitted": 628580,
+ "n_target": 26200,
+ "n_key_hit": 628580,
+ "n_missing_in_replay": 0,
+ "n_extra_in_replay": 0,
+ "missing_sample": [],
+ "extra_sample": [],
+ "n_utterances": 2620,
+ "headroom_K": 2,
+ "qscale": 8192.0,
+ "snr_grid": [
+  -5.0,
+  0.0,
+  10.0,
+  5.0,
+  15.0
+ ],
+ "elapsed_sec": 100.68,
+ "note": "H1/H0 even_pick RNG sequence replicated from run_e4_v2 score_utterance_cell; frames.csv is the recorded target."
+}

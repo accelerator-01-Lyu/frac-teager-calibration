@@ -1,0 +1,18 @@
+{
+  "fs_hz": 16000,
+  "win_ms": 25.0,
+  "hop_ms": 10.0,
+  "fft_n": 512,
+  "real_rng_seed": 20261121,
+  "bootstrap_n": 1000,
+  "bootstrap_seed": 20261122,
+  "bootstrap_unit": "utterance",
+  "alpha_d_star": 0.2,
+  "snr_buckets_db": [
+    -5,
+    0,
+    5,
+    10,
+    15
+  ]
+}

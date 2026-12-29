@@ -1,0 +1,38 @@
+{
+ "package": "W3_baselines",
+ "generated_utc": "2026-12-28T07:45:46.523639Z",
+ "n_frames": 471550,
+ "detectors": [
+  "energy",
+  "teo_a1",
+  "glrt_220",
+  "glrt_500",
+  "glrt_1000",
+  "ca_cfar",
+  "os_cfar",
+  "hf",
+  "dstar"
+ ],
+ "scripts": [
+  "w3_core.py",
+  "run_w3.py",
+  "compute_metrics.py",
+  "bench_cost.py",
+  "bench_offline.py",
+  "assemble.py"
+ ],
+ "data_files": [
+  "scores.npz",
+  "cost.json",
+  "offline.json",
+  "results.json",
+  "results.csv"
+ ],
+ "docs": [
+  "REPORT.md",
+  "PATCH.md",
+  "RUN_LOG.txt"
+ ],
+ "interpreter": "D:\\\u65b0\u5efa\u6587\u4ef6\u5939 (3)\\python.exe",
+ "shared_protocol": "D:\\SCI_Agent_Workspace\\15_Closure_Exp\\shared"
+}

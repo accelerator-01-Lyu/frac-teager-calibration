@@ -1,0 +1,1013 @@
+{
+  "records": [
+    {
+      "id": "E9_Q15",
+      "topic": "a",
+      "quantity": "E9 Q15 paired fixed-minus-float AUC",
+      "value": {
+        "auc_float": 0.699779,
+        "auc_fixed": 0.700836,
+        "delta_point": 0.001057,
+        "ci95": [
+          -0.00024,
+          0.002946
+        ],
+        "ci90": [
+          -5.2e-05,
+          0.002521
+        ],
+        "my_rerun": {
+          "delta_point": 0.001057,
+          "ci95": [
+            -0.00024,
+            0.002946
+          ],
+          "ci90": [
+            -5.2e-05,
+            0.002521
+          ],
+          "point_abs_diff": 0.0,
+          "ci_endpoint_max_diff": 0.0
+        }
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E9/e9_paired_ci.json #widths.Q15 (authoritative persisted); verification rerun from run_20261121_130744/real_utterances.csv, 2000/seed 20261122",
+      "command": "python recompute.py --block e9  # speaker-cluster bootstrap, 2000 resamples, seed 20261122, source real_utterances.csv",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.17",
+      "note": "Authoritative CIs are the persisted proof-tree artifact. The rerun reproduces the point estimate within 1e-4; percentile endpoints differ by bootstrap resampling noise. ci95 = 95% percentile, ci90 = 90% percentile; interval type must match the label.",
+      "archived_ci95": [
+        -0.0001,
+        0.0029
+      ]
+    },
+    {
+      "id": "E9_Q13",
+      "topic": "a",
+      "quantity": "E9 Q13 paired fixed-minus-float AUC",
+      "value": {
+        "auc_float": 0.699779,
+        "auc_fixed": 0.701101,
+        "delta_point": 0.001322,
+        "ci95": [
+          0.000145,
+          0.00335
+        ],
+        "ci90": [
+          0.000269,
+          0.002935
+        ],
+        "my_rerun": {
+          "delta_point": 0.001334,
+          "ci95": [
+            6.3e-05,
+            0.003334
+          ],
+          "ci90": [
+            0.000214,
+            0.002929
+          ],
+          "point_abs_diff": 1.2e-05,
+          "ci_endpoint_max_diff": 8.2e-05
+        }
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E9/e9_paired_ci.json #widths.Q13 (authoritative persisted); verification rerun from run_20261121_130744/real_utterances.csv, 2000/seed 20261122",
+      "command": "python recompute.py --block e9  # speaker-cluster bootstrap, 2000 resamples, seed 20261122, source real_utterances.csv",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.13",
+      "note": "Authoritative CIs are the persisted proof-tree artifact. The rerun reproduces the point estimate within 1e-4; percentile endpoints differ by bootstrap resampling noise. ci95 = 95% percentile, ci90 = 90% percentile; interval type must match the label.",
+      "archived_ci95": [
+        0.0001,
+        0.0033
+      ]
+    },
+    {
+      "id": "E9_Q11",
+      "topic": "a",
+      "quantity": "E9 Q11 paired fixed-minus-float AUC",
+      "value": {
+        "auc_float": 0.699779,
+        "auc_fixed": 0.700824,
+        "delta_point": 0.001045,
+        "ci95": [
+          -0.000222,
+          0.002984
+        ],
+        "ci90": [
+          -1.1e-05,
+          0.002577
+        ],
+        "my_rerun": {
+          "delta_point": 0.001045,
+          "ci95": [
+            -0.000283,
+            0.002976
+          ],
+          "ci90": [
+            -2.6e-05,
+            0.002569
+          ],
+          "point_abs_diff": 0.0,
+          "ci_endpoint_max_diff": 6.1e-05
+        }
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E9/e9_paired_ci.json #widths.Q11 (authoritative persisted); verification rerun from run_20261121_130744/real_utterances.csv, 2000/seed 20261122",
+      "command": "python recompute.py --block e9  # speaker-cluster bootstrap, 2000 resamples, seed 20261122, source real_utterances.csv",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.11",
+      "note": "Authoritative CIs are the persisted proof-tree artifact. The rerun reproduces the point estimate within 1e-4; percentile endpoints differ by bootstrap resampling noise. ci95 = 95% percentile, ci90 = 90% percentile; interval type must match the label.",
+      "archived_ci95": [
+        -0.0003,
+        0.003
+      ]
+    },
+    {
+      "id": "E9_Q9",
+      "topic": "a",
+      "quantity": "E9 Q9 paired fixed-minus-float AUC",
+      "value": {
+        "auc_float": 0.699779,
+        "auc_fixed": 0.706363,
+        "delta_point": 0.006584,
+        "ci95": [
+          0.002217,
+          0.012339
+        ],
+        "ci90": [
+          0.002753,
+          0.011435
+        ],
+        "my_rerun": {
+          "delta_point": 0.006596,
+          "ci95": [
+            0.001915,
+            0.012256
+          ],
+          "ci90": [
+            0.002655,
+            0.011297
+          ],
+          "point_abs_diff": 1.2e-05,
+          "ci_endpoint_max_diff": 0.000302
+        }
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E9/e9_paired_ci.json #widths.Q9 (authoritative persisted); verification rerun from run_20261121_130744/real_utterances.csv, 2000/seed 20261122",
+      "command": "python recompute.py --block e9  # speaker-cluster bootstrap, 2000 resamples, seed 20261122, source real_utterances.csv",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.9",
+      "note": "Authoritative CIs are the persisted proof-tree artifact. The rerun reproduces the point estimate within 1e-4; percentile endpoints differ by bootstrap resampling noise. ci95 = 95% percentile, ci90 = 90% percentile; interval type must match the label.",
+      "archived_ci95": [
+        0.002,
+        0.0119
+      ]
+    },
+    {
+      "id": "E3T_legacy_pooled",
+      "topic": "b",
+      "quantity": "E3-T transferred (legacy, unrecalibrated) pooled FAR/Pd",
+      "value": {
+        "far01": 0.113646,
+        "far05": 0.170833,
+        "far01_lo": 0.110032,
+        "far01_hi": 0.117363,
+        "far05_lo": 0.166531,
+        "far05_hi": 0.175224,
+        "pd01": 0.818472,
+        "pd05": 0.868056,
+        "n_h0": 28800
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E3/e3_far_persisted.csv #arm=transferred,train=test=pooled; rev_e3t_recal_summary.json #rows/pooled (legacy Pd)",
+      "command": "python recompute.py --block e3t",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R3.7",
+      "note": "Legacy arm = B/sigma0/threshold from training noise dev pool; retained only as pre-recalibration baseline. Pd 0.818/0.868 from recal summary pooled legacy row."
+    },
+    {
+      "id": "E3T_estimated_test_pooled",
+      "topic": "b",
+      "quantity": "E3-T estimated-test (same-family) pooled FAR",
+      "value": {
+        "far01": 0.010417,
+        "far05": 0.052917,
+        "far01_lo": 0.009308,
+        "far01_hi": 0.011656,
+        "far05_lo": 0.05039,
+        "far05_hi": 0.055562,
+        "n_h0": 28800
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E3/e3_far_persisted.csv #arm=estimated_test,train=test=pooled",
+      "command": "python recompute.py --block e3t",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R3.7",
+      "note": "This is the persisted 'same-family' 1.04%/5.29% reading; distinct from the recal recompute in the recal summary (0.94%/4.27%). The two arms must not be merged."
+    },
+    {
+      "id": "E3T_recal_pooled",
+      "topic": "b",
+      "quantity": "E3-T recalibrated pooled FAR/Pd",
+      "value": {
+        "far01": 0.009375,
+        "far05": 0.042708,
+        "pd01": 0.725035,
+        "pd05": 0.785764,
+        "n_h0": 28800
+      },
+      "evidence": "audit/rev/rev_e3t_recal_summary.json #rows/pooled (far_recal/pd_recal)",
+      "command": "python recompute.py --block e3t",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R3.7",
+      "note": "Recal arm = B/sigma0/threshold from test noise dev pool (per-room noise-only recal)."
+    },
+    {
+      "id": "FIT_0.2",
+      "topic": "d",
+      "quantity": "R4.9 AM-FM fit at alpha=0.2",
+      "value": {
+        "K": 0.716461,
+        "K/C_sigma": 7.502877,
+        "K/C_alpha": 0.716461,
+        "C_sigma": 0.095492,
+        "C_alpha": 1.0,
+        "K<C_alpha": true
+      },
+      "evidence": "audit/rev/rev_p6_amfm_fit.csv #row alpha; rev_p6_summary.json #bound_check",
+      "command": "python recompute.py --block fit",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.9",
+      "note": "Reported 7.50/0.76/0.095 are K/C_sigma; the bound check K<C_alpha uses K/C_alpha = 0.7165/0.4976/0.0473. K/C_sigma and K/C_alpha are different ratios and must not be interchanged."
+    },
+    {
+      "id": "FIT_0.6",
+      "topic": "d",
+      "quantity": "R4.9 AM-FM fit at alpha=0.6",
+      "value": {
+        "K": 0.497627,
+        "K/C_sigma": 0.760306,
+        "K/C_alpha": 0.497627,
+        "C_sigma": 0.654508,
+        "C_alpha": 1.0,
+        "K<C_alpha": true
+      },
+      "evidence": "audit/rev/rev_p6_amfm_fit.csv #row alpha; rev_p6_summary.json #bound_check",
+      "command": "python recompute.py --block fit",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.9",
+      "note": "Reported 7.50/0.76/0.095 are K/C_sigma; the bound check K<C_alpha uses K/C_alpha = 0.7165/0.4976/0.0473. K/C_sigma and K/C_alpha are different ratios and must not be interchanged."
+    },
+    {
+      "id": "FIT_1.0",
+      "topic": "d",
+      "quantity": "R4.9 AM-FM fit at alpha=1.0",
+      "value": {
+        "K": 0.094583,
+        "K/C_sigma": 0.094583,
+        "K/C_alpha": 0.047291,
+        "C_sigma": 1.0,
+        "C_alpha": 2.0,
+        "K<C_alpha": true
+      },
+      "evidence": "audit/rev/rev_p6_amfm_fit.csv #row alpha; rev_p6_summary.json #bound_check",
+      "command": "python recompute.py --block fit",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.9",
+      "note": "Reported 7.50/0.76/0.095 are K/C_sigma; the bound check K<C_alpha uses K/C_alpha = 0.7165/0.4976/0.0473. K/C_sigma and K/C_alpha are different ratios and must not be interchanged."
+    },
+    {
+      "id": "SEL_fires",
+      "topic": "f",
+      "quantity": "Constrained selector dev fires at alpha*=0.48",
+      "value": {
+        "n_dev_null_frames": 510,
+        "dev_far_at_alpha_star": 0.0058823529411764705,
+        "fires": 3,
+        "dev_rate_pct": 0.5882,
+        "fires_div_n": "3/510",
+        "one_fire_far": 0.001961
+      },
+      "evidence": "audit/revD/far_constrained_selector_summary.json #constants",
+      "command": "python recompute.py --block selector",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R1.1",
+      "note": "3 fires / 510 frames = 0.5882% (~0.59%). 11/510 = 2.16% cannot coexist with 0.59%."
+    },
+    {
+      "id": "GH_spearman",
+      "topic": "f",
+      "quantity": "GH SPP vs frame-energy Spearman rho (labeled split)",
+      "value": {
+        "spearman_pooled": 0.8662876021160978,
+        "n_frames": 628580,
+        "note": "0.76 cited in manuscript/letter has no persisted source; persisted rho = 0.8663"
+      },
+      "evidence": "audit/rev4/org_gh_metrics.json #pooled.spearman_gh_vs_energy",
+      "command": "python recompute.py --block gh",
+      "manuscript": "",
+      "status": "conflict",
+      "review_id": "R2.5",
+      "note": "Persisted Spearman 0.8663 on the 628,580-frame replay split; the 0.76 value for the labeled 471,550-frame split is not reproduced in this audit tree."
+    },
+    {
+      "id": "GH_null_q99",
+      "topic": "f",
+      "quantity": "Null-score 99th percentiles and tail gaps",
+      "value": {
+        "dev_null_pooled_q99": 0.6403433481305922,
+        "test_null_pooled_q99": 0.4411218600184783,
+        "test_null_15dB_q99_manuscript": 0.0455,
+        "gap_dev_minus_test_pooled": 0.199221,
+        "gap_dev_minus_test_15dB": 0.594843,
+        "gap_15dB_source": "15 dB test-null p99 not persisted as a per-SNR row in the audit tree; 0.0455 is the manuscript/audit-D cited bucket value."
+      },
+      "evidence": "audit/rev4/rev4_gh_null_quantiles.csv #dev_null/test_null p99",
+      "command": "python recompute.py --block gh",
+      "manuscript": "",
+      "status": "conflict",
+      "review_id": "R2.5",
+      "note": "0.5948 = dev 0.64034 - test-15dB 0.0455; dev 0.64034 - test-pooled 0.44112 = 0.19922. The sentence that pairs the pooled test p99 with the 0.5948 gap mixes calibers."
+    },
+    {
+      "id": "MODEB_1000",
+      "topic": "f",
+      "quantity": "Mode-(b) dev-PSD proxy selected-order distribution, 1000 Hz",
+      "value": {
+        "base": {
+          "n_selections": 187,
+          "mode": 0.29,
+          "median": 0.45,
+          "q25": 0.4,
+          "q75": 0.51,
+          "min": 0.29,
+          "max": 0.65,
+          "std": 0.091299726935015,
+          "frac_within_0.35_pm0.05": 0.1176,
+          "frac_within_0.45_pm0.05": 0.4706
+        },
+        "bootstrap": {
+          "mode": 0.42,
+          "median": 0.45,
+          "q25": 0.395,
+          "q75": 0.51,
+          "min": 0.24,
+          "max": 0.78,
+          "std": 0.0994611004830946,
+          "frac_within_0.35_pm0.05": 0.1765,
+          "frac_within_0.45_pm0.05": 0.4492
+        }
+      },
+      "evidence": "audit/revD/alpha_vs_carrier.csv #carrier_hz=1000",
+      "command": "python recompute.py --block modeb",
+      "manuscript": "",
+      "status": "conflict",
+      "review_id": "R1.1",
+      "note": "1000 Hz persisted: base median 0.45, IQR 0.40-0.51, range 0.29-0.65, std 0.091, 47.1% within 0.45+-0.05, 11.8% within 0.35+-0.05; bootstrap median 0.45, IQR 0.395-0.51, range 0.24-0.78, std 0.099, 44.9% within 0.45+-0.05, 17.6% within 0.35+-0.05. Body Sec.6.1 reads the base arm and aligns; reply letter R1.1 reads the bootstrap arm and has std 0.096 (->0.099), 45.5% (->44.9%), mode 0.45 (->0.42)."
+    },
+    {
+      "id": "ENERGY_baselines",
+      "topic": "f",
+      "quantity": "Frame-energy per-SNR AUC, two persisted sets",
+      "value": {
+        "compare_table_auc": [
+          0.7253,
+          0.8464,
+          0.9583,
+          0.993,
+          0.9997
+        ],
+        "compare_table_pooled": 0.8738,
+        "org_metrics_auc": [
+          0.7141,
+          0.8521,
+          0.95,
+          0.9889,
+          0.9982
+        ],
+        "org_metrics_pooled": 0.8739
+      },
+      "evidence": "audit/rev4/rev4_gh_compare_table.csv #detector=Energy; audit/rev4/org_gh_metrics.json #per_snr.auc_energy",
+      "command": "python recompute.py --block gh",
+      "manuscript": "",
+      "status": "conflict",
+      "review_id": "R2.5",
+      "note": "Two persisted energy baseline sets coexist; the main table must declare which one it uses. compare_table set: 0.7253/0.8464/0.9583/0.9930/0.9997; org set: 0.7141/0.8521/0.9500/0.9889/0.9982."
+    },
+    {
+      "id": "FRONTEND_pd",
+      "topic": "f",
+      "quantity": "Four-channel deployable vs oracle pooled Pd (dev-calibrated / oracle test null)",
+      "value": {
+        "energy": {
+          "dev_pd01": 0.0257,
+          "dev_pd05": 0.2177,
+          "oracle_pd01": 0.0414,
+          "oracle_pd05": 0.2624
+        },
+        "SPP": {
+          "dev_pd01": 0.0115,
+          "dev_pd05": 0.0954,
+          "oracle_pd01": 0.0142,
+          "oracle_pd05": 0.1128
+        },
+        "high band": {
+          "dev_pd01": 0.0104,
+          "dev_pd05": 0.0381,
+          "oracle_pd01": 0.0099,
+          "oracle_pd05": 0.0387
+        },
+        "low band": {
+          "dev_pd01": 0.0,
+          "dev_pd05": 0.0001,
+          "oracle_pd01": 0.0,
+          "oracle_pd05": 0.0001
+        },
+        "voiced": {
+          "dev_pd01": 0.0502,
+          "dev_pd05": 0.1575,
+          "oracle_pd01": 0.0494,
+          "oracle_pd05": 0.1565
+        }
+      },
+      "evidence": "audit/revD/dev_vs_oracle_caliber.csv #pooled, dev_calibrated vs oracle_test_null",
+      "command": "python recompute.py --block frontend",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R2.5",
+      "note": "Deployable = dev_calibrated; oracle = oracle_test_null. energy/SPP/high band/voiced match manuscript; low band pooled Pd is near chance and should be listed explicitly."
+    },
+    {
+      "id": "QUINTILE_auc",
+      "topic": "f",
+      "quantity": "Within-energy-quintile conditional AUC, pooled",
+      "value": {
+        "energy": {
+          "quintile_auc": [
+            0.4972,
+            0.4988,
+            0.4961,
+            0.5015,
+            0.5003
+          ],
+          "range": [
+            0.4961,
+            0.5015
+          ]
+        },
+        "SPP": {
+          "quintile_auc": [
+            0.4979,
+            0.5179,
+            0.5161,
+            0.5055,
+            0.5091
+          ],
+          "range": [
+            0.4979,
+            0.5179
+          ]
+        },
+        "high band": {
+          "quintile_auc": [
+            0.5003,
+            0.5115,
+            0.5111,
+            0.5141,
+            0.5188
+          ],
+          "range": [
+            0.5003,
+            0.5188
+          ]
+        },
+        "low band": {
+          "quintile_auc": [
+            0.4957,
+            0.4843,
+            0.482,
+            0.4902,
+            0.5026
+          ],
+          "range": [
+            0.482,
+            0.5026
+          ]
+        },
+        "mid band": {
+          "quintile_auc": [
+            0.4967,
+            0.4972,
+            0.5015,
+            0.4959,
+            0.5053
+          ],
+          "range": [
+            0.4959,
+            0.5053
+          ]
+        },
+        "voiced": {
+          "quintile_auc": [
+            0.4986,
+            0.4969,
+            0.4961,
+            0.4981,
+            0.5008
+          ],
+          "range": [
+            0.4961,
+            0.5008
+          ]
+        }
+      },
+      "evidence": "audit/revD/energy_quintile_auc.csv #pooled; empty-null quintiles (high SNR) are NaN",
+      "command": "python recompute.py --block quintile",
+      "manuscript": "",
+      "status": "conflict",
+      "review_id": "R3.3",
+      "note": "Empty-null quintile cells carry no AUC and are marked non-interpretable, not read as within-stratum discrimination. low-band Q2/Q3 pooled AUC sit below the 0.496 manuscript floor."
+    },
+    {
+      "id": "GROUP_variance",
+      "topic": "f",
+      "quantity": "Energy detector between/intra group variance ratios",
+      "value": {
+        "speaker_H1": {
+          "between_to_intra": 0.08942,
+          "between_group_var": 3.410520834721851e-05,
+          "intra_group_var": 0.00038139303942105003,
+          "n_groups": 40
+        },
+        "speaker_H0": {
+          "between_to_intra": 0.01126,
+          "between_group_var": 2.49258701388447e-06,
+          "intra_group_var": 0.00022144642701096812,
+          "n_groups": 40
+        },
+        "utterance_H1": {
+          "between_to_intra": 0.33337,
+          "between_group_var": 0.00010365575910905143,
+          "intra_group_var": 0.00031093243261665825,
+          "n_groups": 2620
+        },
+        "utterance_H0": {
+          "between_to_intra": 0.03377,
+          "between_group_var": 7.155331283553644e-06,
+          "intra_group_var": 0.00021191089491180573,
+          "n_groups": 2620
+        }
+      },
+      "evidence": "audit/rev/rev_g4_group_variance_summary.json #detector=energy",
+      "command": "python recompute.py --block variance",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R2.6",
+      "note": "speaker H1/H0 0.089/0.011; utterance H1/H0 0.333/0.0338 = between/intra ratios."
+    },
+    {
+      "id": "R12_clamped",
+      "topic": "e",
+      "quantity": "R1.2 selector cells clamped to a grid endpoint",
+      "value": {
+        "n_total_selections": 561,
+        "n_clamped": 0,
+        "clamped_cells": [],
+        "treatment": "Clamped selections are recorded as boundary readings; they are NOT counted as detector performance and do not enter the deployment-order comparison. The detection conclusion rests on the nearest admissible interior order."
+      },
+      "evidence": "audit/revD/alpha_vs_carrier_selections.csv #env,carrier_hz,rep,alpha,D_max",
+      "command": "python recompute.py --block clamp",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R1.2",
+      "note": "Persisted E3-D carrier proxy records no endpoint clamp (min alpha 0.13 base / 0.17 boot). The upper-bound clamp alpha=1.50 belongs to the rejected empirical-reference selector; the alpha=0 degenerate endpoint is the Sec.6.5 Fig.7 sweep reading (Psi=0, AUC=0.5 by construction) and is reported separately, not pooled into any performance number."
+    }
+  ],
+  "e9": {
+    "meta": {
+      "source_csv": "D:\\SCI_Agent_Workspace\\12_SMFTEO_Proof\\experiments\\E9\\run_20261121_130744\\real_utterances.csv",
+      "n_utterances": 204,
+      "n_speakers": 39,
+      "n_environments": 17,
+      "cluster_unit": "speaker",
+      "n_boot": 2000,
+      "seed": 20261122,
+      "ci_method": "percentile bootstrap on paired fixed-minus-float AUC"
+    },
+    "widths": {
+      "Q15": {
+        "auc_float": 0.699779,
+        "auc_fixed": 0.700836,
+        "delta_point": 0.001057,
+        "ci95": [
+          -0.00024,
+          0.002946
+        ],
+        "ci90": [
+          -5.2e-05,
+          0.002521
+        ],
+        "rerun_delta": 0.001057,
+        "rerun_ci95": [
+          -0.00024,
+          0.002946
+        ],
+        "rerun_ci90": [
+          -5.2e-05,
+          0.002521
+        ],
+        "rerun_point_diff": 0.0,
+        "rerun_ci_maxdiff": 0.0,
+        "archived_report_ci95": [
+          -0.0001,
+          0.0029
+        ],
+        "archived_report_delta": 0.0011,
+        "match_audit": true
+      },
+      "Q13": {
+        "auc_float": 0.699779,
+        "auc_fixed": 0.701101,
+        "delta_point": 0.001322,
+        "ci95": [
+          0.000145,
+          0.00335
+        ],
+        "ci90": [
+          0.000269,
+          0.002935
+        ],
+        "rerun_delta": 0.001334,
+        "rerun_ci95": [
+          6.3e-05,
+          0.003334
+        ],
+        "rerun_ci90": [
+          0.000214,
+          0.002929
+        ],
+        "rerun_point_diff": 1.2e-05,
+        "rerun_ci_maxdiff": 8.2e-05,
+        "archived_report_ci95": [
+          0.0001,
+          0.0033
+        ],
+        "archived_report_delta": 0.0013,
+        "match_audit": true
+      },
+      "Q11": {
+        "auc_float": 0.699779,
+        "auc_fixed": 0.700824,
+        "delta_point": 0.001045,
+        "ci95": [
+          -0.000222,
+          0.002984
+        ],
+        "ci90": [
+          -1.1e-05,
+          0.002577
+        ],
+        "rerun_delta": 0.001045,
+        "rerun_ci95": [
+          -0.000283,
+          0.002976
+        ],
+        "rerun_ci90": [
+          -2.6e-05,
+          0.002569
+        ],
+        "rerun_point_diff": 0.0,
+        "rerun_ci_maxdiff": 6.1e-05,
+        "archived_report_ci95": [
+          -0.0003,
+          0.003
+        ],
+        "archived_report_delta": 0.001,
+        "match_audit": true
+      },
+      "Q9": {
+        "auc_float": 0.699779,
+        "auc_fixed": 0.706363,
+        "delta_point": 0.006584,
+        "ci95": [
+          0.002217,
+          0.012339
+        ],
+        "ci90": [
+          0.002753,
+          0.011435
+        ],
+        "rerun_delta": 0.006596,
+        "rerun_ci95": [
+          0.001915,
+          0.012256
+        ],
+        "rerun_ci90": [
+          0.002655,
+          0.011297
+        ],
+        "rerun_point_diff": 1.2e-05,
+        "rerun_ci_maxdiff": 0.000302,
+        "archived_report_ci95": [
+          0.002,
+          0.0119
+        ],
+        "archived_report_delta": 0.0066,
+        "match_audit": true
+      }
+    }
+  },
+  "e9_ci": [
+    {
+      "id": "E9_Q15",
+      "topic": "a",
+      "quantity": "E9 Q15 paired fixed-minus-float AUC",
+      "value": {
+        "auc_float": 0.699779,
+        "auc_fixed": 0.700836,
+        "delta_point": 0.001057,
+        "ci95": [
+          -0.00024,
+          0.002946
+        ],
+        "ci90": [
+          -5.2e-05,
+          0.002521
+        ],
+        "my_rerun": {
+          "delta_point": 0.001057,
+          "ci95": [
+            -0.00024,
+            0.002946
+          ],
+          "ci90": [
+            -5.2e-05,
+            0.002521
+          ],
+          "point_abs_diff": 0.0,
+          "ci_endpoint_max_diff": 0.0
+        }
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E9/e9_paired_ci.json #widths.Q15 (authoritative persisted); verification rerun from run_20261121_130744/real_utterances.csv, 2000/seed 20261122",
+      "command": "python recompute.py --block e9  # speaker-cluster bootstrap, 2000 resamples, seed 20261122, source real_utterances.csv",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.17",
+      "note": "Authoritative CIs are the persisted proof-tree artifact. The rerun reproduces the point estimate within 1e-4; percentile endpoints differ by bootstrap resampling noise. ci95 = 95% percentile, ci90 = 90% percentile; interval type must match the label.",
+      "archived_ci95": [
+        -0.0001,
+        0.0029
+      ]
+    },
+    {
+      "id": "E9_Q13",
+      "topic": "a",
+      "quantity": "E9 Q13 paired fixed-minus-float AUC",
+      "value": {
+        "auc_float": 0.699779,
+        "auc_fixed": 0.701101,
+        "delta_point": 0.001322,
+        "ci95": [
+          0.000145,
+          0.00335
+        ],
+        "ci90": [
+          0.000269,
+          0.002935
+        ],
+        "my_rerun": {
+          "delta_point": 0.001334,
+          "ci95": [
+            6.3e-05,
+            0.003334
+          ],
+          "ci90": [
+            0.000214,
+            0.002929
+          ],
+          "point_abs_diff": 1.2e-05,
+          "ci_endpoint_max_diff": 8.2e-05
+        }
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E9/e9_paired_ci.json #widths.Q13 (authoritative persisted); verification rerun from run_20261121_130744/real_utterances.csv, 2000/seed 20261122",
+      "command": "python recompute.py --block e9  # speaker-cluster bootstrap, 2000 resamples, seed 20261122, source real_utterances.csv",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.13",
+      "note": "Authoritative CIs are the persisted proof-tree artifact. The rerun reproduces the point estimate within 1e-4; percentile endpoints differ by bootstrap resampling noise. ci95 = 95% percentile, ci90 = 90% percentile; interval type must match the label.",
+      "archived_ci95": [
+        0.0001,
+        0.0033
+      ]
+    },
+    {
+      "id": "E9_Q11",
+      "topic": "a",
+      "quantity": "E9 Q11 paired fixed-minus-float AUC",
+      "value": {
+        "auc_float": 0.699779,
+        "auc_fixed": 0.700824,
+        "delta_point": 0.001045,
+        "ci95": [
+          -0.000222,
+          0.002984
+        ],
+        "ci90": [
+          -1.1e-05,
+          0.002577
+        ],
+        "my_rerun": {
+          "delta_point": 0.001045,
+          "ci95": [
+            -0.000283,
+            0.002976
+          ],
+          "ci90": [
+            -2.6e-05,
+            0.002569
+          ],
+          "point_abs_diff": 0.0,
+          "ci_endpoint_max_diff": 6.1e-05
+        }
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E9/e9_paired_ci.json #widths.Q11 (authoritative persisted); verification rerun from run_20261121_130744/real_utterances.csv, 2000/seed 20261122",
+      "command": "python recompute.py --block e9  # speaker-cluster bootstrap, 2000 resamples, seed 20261122, source real_utterances.csv",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.11",
+      "note": "Authoritative CIs are the persisted proof-tree artifact. The rerun reproduces the point estimate within 1e-4; percentile endpoints differ by bootstrap resampling noise. ci95 = 95% percentile, ci90 = 90% percentile; interval type must match the label.",
+      "archived_ci95": [
+        -0.0003,
+        0.003
+      ]
+    },
+    {
+      "id": "E9_Q9",
+      "topic": "a",
+      "quantity": "E9 Q9 paired fixed-minus-float AUC",
+      "value": {
+        "auc_float": 0.699779,
+        "auc_fixed": 0.706363,
+        "delta_point": 0.006584,
+        "ci95": [
+          0.002217,
+          0.012339
+        ],
+        "ci90": [
+          0.002753,
+          0.011435
+        ],
+        "my_rerun": {
+          "delta_point": 0.006596,
+          "ci95": [
+            0.001915,
+            0.012256
+          ],
+          "ci90": [
+            0.002655,
+            0.011297
+          ],
+          "point_abs_diff": 1.2e-05,
+          "ci_endpoint_max_diff": 0.000302
+        }
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E9/e9_paired_ci.json #widths.Q9 (authoritative persisted); verification rerun from run_20261121_130744/real_utterances.csv, 2000/seed 20261122",
+      "command": "python recompute.py --block e9  # speaker-cluster bootstrap, 2000 resamples, seed 20261122, source real_utterances.csv",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.9",
+      "note": "Authoritative CIs are the persisted proof-tree artifact. The rerun reproduces the point estimate within 1e-4; percentile endpoints differ by bootstrap resampling noise. ci95 = 95% percentile, ci90 = 90% percentile; interval type must match the label.",
+      "archived_ci95": [
+        0.002,
+        0.0119
+      ]
+    }
+  ],
+  "e3t": [
+    {
+      "id": "E3T_legacy_pooled",
+      "topic": "b",
+      "quantity": "E3-T transferred (legacy, unrecalibrated) pooled FAR/Pd",
+      "value": {
+        "far01": 0.113646,
+        "far05": 0.170833,
+        "far01_lo": 0.110032,
+        "far01_hi": 0.117363,
+        "far05_lo": 0.166531,
+        "far05_hi": 0.175224,
+        "pd01": 0.818472,
+        "pd05": 0.868056,
+        "n_h0": 28800
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E3/e3_far_persisted.csv #arm=transferred,train=test=pooled; rev_e3t_recal_summary.json #rows/pooled (legacy Pd)",
+      "command": "python recompute.py --block e3t",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R3.7",
+      "note": "Legacy arm = B/sigma0/threshold from training noise dev pool; retained only as pre-recalibration baseline. Pd 0.818/0.868 from recal summary pooled legacy row."
+    },
+    {
+      "id": "E3T_estimated_test_pooled",
+      "topic": "b",
+      "quantity": "E3-T estimated-test (same-family) pooled FAR",
+      "value": {
+        "far01": 0.010417,
+        "far05": 0.052917,
+        "far01_lo": 0.009308,
+        "far01_hi": 0.011656,
+        "far05_lo": 0.05039,
+        "far05_hi": 0.055562,
+        "n_h0": 28800
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E3/e3_far_persisted.csv #arm=estimated_test,train=test=pooled",
+      "command": "python recompute.py --block e3t",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R3.7",
+      "note": "This is the persisted 'same-family' 1.04%/5.29% reading; distinct from the recal recompute in the recal summary (0.94%/4.27%). The two arms must not be merged."
+    },
+    {
+      "id": "E3T_recal_pooled",
+      "topic": "b",
+      "quantity": "E3-T recalibrated pooled FAR/Pd",
+      "value": {
+        "far01": 0.009375,
+        "far05": 0.042708,
+        "pd01": 0.725035,
+        "pd05": 0.785764,
+        "n_h0": 28800
+      },
+      "evidence": "audit/rev/rev_e3t_recal_summary.json #rows/pooled (far_recal/pd_recal)",
+      "command": "python recompute.py --block e3t",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R3.7",
+      "note": "Recal arm = B/sigma0/threshold from test noise dev pool (per-room noise-only recal)."
+    }
+  ],
+  "r49": [
+    {
+      "id": "FIT_0.2",
+      "topic": "d",
+      "quantity": "R4.9 AM-FM fit at alpha=0.2",
+      "value": {
+        "K": 0.716461,
+        "K/C_sigma": 7.502877,
+        "K/C_alpha": 0.716461,
+        "C_sigma": 0.095492,
+        "C_alpha": 1.0,
+        "K<C_alpha": true
+      },
+      "evidence": "audit/rev/rev_p6_amfm_fit.csv #row alpha; rev_p6_summary.json #bound_check",
+      "command": "python recompute.py --block fit",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.9",
+      "note": "Reported 7.50/0.76/0.095 are K/C_sigma; the bound check K<C_alpha uses K/C_alpha = 0.7165/0.4976/0.0473. K/C_sigma and K/C_alpha are different ratios and must not be interchanged."
+    },
+    {
+      "id": "FIT_0.6",
+      "topic": "d",
+      "quantity": "R4.9 AM-FM fit at alpha=0.6",
+      "value": {
+        "K": 0.497627,
+        "K/C_sigma": 0.760306,
+        "K/C_alpha": 0.497627,
+        "C_sigma": 0.654508,
+        "C_alpha": 1.0,
+        "K<C_alpha": true
+      },
+      "evidence": "audit/rev/rev_p6_amfm_fit.csv #row alpha; rev_p6_summary.json #bound_check",
+      "command": "python recompute.py --block fit",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.9",
+      "note": "Reported 7.50/0.76/0.095 are K/C_sigma; the bound check K<C_alpha uses K/C_alpha = 0.7165/0.4976/0.0473. K/C_sigma and K/C_alpha are different ratios and must not be interchanged."
+    },
+    {
+      "id": "FIT_1.0",
+      "topic": "d",
+      "quantity": "R4.9 AM-FM fit at alpha=1.0",
+      "value": {
+        "K": 0.094583,
+        "K/C_sigma": 0.094583,
+        "K/C_alpha": 0.047291,
+        "C_sigma": 1.0,
+        "C_alpha": 2.0,
+        "K<C_alpha": true
+      },
+      "evidence": "audit/rev/rev_p6_amfm_fit.csv #row alpha; rev_p6_summary.json #bound_check",
+      "command": "python recompute.py --block fit",
+      "manuscript": "",
+      "status": "aligned",
+      "review_id": "R4.9",
+      "note": "Reported 7.50/0.76/0.095 are K/C_sigma; the bound check K<C_alpha uses K/C_alpha = 0.7165/0.4976/0.0473. K/C_sigma and K/C_alpha are different ratios and must not be interchanged."
+    }
+  ]
+}

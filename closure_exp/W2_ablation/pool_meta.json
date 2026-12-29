@@ -1,0 +1,17 @@
+{
+ "n_utterances": 2620,
+ "n_frames": 471550,
+ "n_h1": 235775,
+ "n_h0": 235775,
+ "snr_grid": [
+  -5.0,
+  0.0,
+  5.0,
+  10.0,
+  15.0
+ ],
+ "seed": 20261121,
+ "alpha_deploy": 0.45,
+ "alpha_ref": 1.0,
+ "elapsed_sec": 91.0
+}

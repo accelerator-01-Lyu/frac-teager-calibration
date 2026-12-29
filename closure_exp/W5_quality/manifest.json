@@ -1,0 +1,106 @@
+{
+ "work_package": "W5",
+ "review_id": "R5.2",
+ "gate": "G13",
+ "generated": "2026-12-28T16:51:48.008761",
+ "interpreter": "D:\\\\\u65b0\u5efa\u6587\u4ef6\u5939 (3)\\\\python.exe 3.10.11",
+ "packages": {
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.9",
+  "soundfile": "0.14.0",
+  "pystoi": "0.4.1"
+ },
+ "seeds": {
+  "utterance_rng": 20261121,
+  "bootstrap": 20261121,
+  "dev_null": 510
+ },
+ "counts": {
+  "utterances": 2596,
+  "speakers": 40,
+  "snr_grid": [
+   -5,
+   0,
+   5,
+   10
+  ],
+  "tiers": 6,
+  "frames_per_tier_null": 186892,
+  "frames_per_tier_alt": 186892,
+  "bootstrap_resamples": 1000
+ },
+ "artifacts": [
+  {
+   "path": "audit_claims.csv",
+   "bytes": 4312,
+   "sha256": "b102cec17e60b0e841f9f15b038dd50c9b3654799548ba2168c8d62658614fab"
+  },
+  {
+   "path": "fig_auc_vs_quality.png",
+   "bytes": 51166,
+   "sha256": "b8809e7f56ff80afd07c286ca9e7f66b980006b24e9c01dd066bd26c6e2c847e"
+  },
+  {
+   "path": "fig_far_vs_quality.png",
+   "bytes": 57886,
+   "sha256": "860001e8672d253fba9093534d7a9cab3500065284317dc766abbcfb5ab18435"
+  },
+  {
+   "path": "manifest.json",
+   "bytes": 2707,
+   "sha256": "5f8e33ee1a9f26a14ac65e17a01cbf40b6e8a6f2da2df2fd7b066ff293e38643"
+  },
+  {
+   "path": "PATCH.md",
+   "bytes": 4340,
+   "sha256": "26e77f9b835f0702e94c34de84426fbacd1aedc256b515e3490b9e3e7ff22ede"
+  },
+  {
+   "path": "REPORT.md",
+   "bytes": 10265,
+   "sha256": "f0329d0830ad4079ad248121f7f947e2cb8cb6acf5255b5e76ca7e4e2f14e1b1"
+  },
+  {
+   "path": "results.csv",
+   "bytes": 2307,
+   "sha256": "139b01fe85f87518b052661120c9e74d6ec0585ce3bb9f6ff8960b2a549a3bc6"
+  },
+  {
+   "path": "results.json",
+   "bytes": 20276,
+   "sha256": "e38afa80cca3b1bc88b0b39dc42938b00282d4729abe28790888568a65452740"
+  },
+  {
+   "path": "results_per_snr.csv",
+   "bytes": 1351,
+   "sha256": "b54fc739c0d8117b53a8cd9fad28a88261d0f4f5e04a259e7d5b94c70dfd8b0f"
+  },
+  {
+   "path": "RUN_LOG.txt",
+   "bytes": 3805,
+   "sha256": "e516ac8e0217b49a334548a16affc6abca6b8c1ac5903b394379e20135554b9b"
+  },
+  {
+   "path": "scripts\\aggregate_w5.py",
+   "bytes": 16152,
+   "sha256": "6964f436aef081ba322440adfbf5d0ccf34e9ba6e5115a222b262a62f92b0d59"
+  },
+  {
+   "path": "scripts\\audit_claims.py",
+   "bytes": 4117,
+   "sha256": "bd37078a5aacff400481f35a061f7be248641fec84b36b2d0c6437726cf5cf30"
+  },
+  {
+   "path": "scripts\\run_w5.py",
+   "bytes": 4971,
+   "sha256": "db4789278cb4f39efb458dfa2647372c660e615e76d4698177e9d042d60483ec"
+  },
+  {
+   "path": "scripts\\w5_common.py",
+   "bytes": 8125,
+   "sha256": "9aa2b8e8c9a09b4762ede105f2ca9afddd4a76a2e3dfd598e2b0af951f2d6617"
+  }
+ ]
+}

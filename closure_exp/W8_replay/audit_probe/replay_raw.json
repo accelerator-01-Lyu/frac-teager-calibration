@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "alpha": 0.45,
+    "beta": 0.01,
+    "delta": 0.05,
+    "n_test": 20000,
+    "n_dev": 510,
+    "seed": 20261228,
+    "source_classes": [
+      "air_conditioner",
+      "announcements",
+      "appliance_washer_dryer",
+      "car_noise",
+      "copy_machine",
+      "door_shutting",
+      "eating_munching"
+    ],
+    "target_classes": [
+      "multi_talker_babble",
+      "neighbor_speaking",
+      "squeaky_chair",
+      "traffic",
+      "road_transport",
+      "typing",
+      "vacuum_cleaner"
+    ],
+    "frame_win": 400,
+    "frame_hop": 160,
+    "free_ram_gb": NaN,
+    "elapsed_s": 1.24
+  },
+  "dkw": {
+    "formula": "eps = sqrt(ln(2/delta)/(2n)) + 1/n",
+    "radius_test_n": 0.009653227913199208,
+    "radius_test_tight": 0.009603227913199208,
+    "n_required_tight_eps005": 73778,
+    "n_required_corollary_eps01": 73778
+  },
+  "arms": {
+    "transferred": {
+      "n_null": 20000,
+      "k_false_alarm": 1361,
+      "far": 0.06805,
+      "far_percent": 6.805,
+      "wilson95": [
+        6.4642,
+        7.1624
+      ],
+      "B": 17.333313712162784,
+      "sigma0": 5.792149590901616,
+      "tau": 13.4745548869205,
+      "rule": "gaussian",
+      "dev": "source-class independent dev draw",
+      "abs_diff_to_nominal": 0.05805,
+      "dkw_radius": 0.009653227913199208,
+      "within_nominal_eps": false
+    },
+    "recalibrated": {
+      "n_null": 20000,
+      "k_false_alarm": 432,
+      "far": 0.0216,
+      "far_percent": 2.16,
+      "wilson95": [
+        1.9675,
+        2.3709
+      ],
+      "B": 9.262463024765784,
+      "sigma0": 22.407838382103783,
+      "tau": 52.12842718205789,
+      "rule": "gaussian",
+      "dev": "target-class dev draw A",
+      "abs_diff_to_nominal": 0.011600000000000001,
+      "dkw_radius": 0.009653227913199208,
+      "within_nominal_eps": false
+    },
+    "same_family": {
+      "n_null": 20000,
+      "k_false_alarm": 124,
+      "far": 0.0062,
+      "far_percent": 0.62,
+      "wilson95": [
+        0.5203,
+        0.7387
+      ],
+      "B": 10.746425351534523,
+      "sigma0": 23.982587647340996,
+      "tau": 113.05342685714915,
+      "rule": "empirical-quantile",
+      "dev": "target-class dev draw B",
+      "abs_diff_to_nominal": 0.0038000000000000004,
+      "dkw_radius": 0.009653227913199208,
+      "within_nominal_eps": true
+    }
+  }
+}

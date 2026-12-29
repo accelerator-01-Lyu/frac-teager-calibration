@@ -1,0 +1,1364 @@
+{
+ "work_package": "W2",
+ "review_id": "R4.18",
+ "protocol": {
+  "fs": 16000,
+  "win": 400,
+  "hop": 160,
+  "alpha_deploy": 0.45,
+  "alpha_ref": 1.0,
+  "beta": 0.01,
+  "B_hat": 11.856487828913568,
+  "sigma0": 28.85909867070878,
+  "tau_deploy": 67.13630283933821,
+  "n_dev_null": 510,
+  "seed": 20261121,
+  "bootstrap_n": 1000,
+  "bootstrap_unit": "speaker",
+  "auc_tol": 0.002,
+  "far_tol_pp": 0.2
+ },
+ "n_frames": 471550,
+ "n_h1": 235775,
+ "n_h0": 235775,
+ "n_utterances": 2620,
+ "n_speakers": 40,
+ "n_noise_classes": 14,
+ "dev_taus": {
+  "C1": 11988548.895278472,
+  "C2": 78.99279066825179,
+  "C3": 67.13630283933821,
+  "C4": 2.3263478740408408,
+  "C5": 2.3263478740408408
+ },
+ "native_taus": {
+  "C1": 11988548.895278472,
+  "C2": 0.0,
+  "C3": 0.0,
+  "C4": 0.0,
+  "C5": 2.3263478740408408
+ },
+ "rank_diagnostics": {
+  "C2_vs_C3": {
+   "spearman_rho": 1.0,
+   "kendall_tau": 0.9999999999999998,
+   "auc_delta": 0.0
+  },
+  "C2_vs_C4": {
+   "spearman_rho": 1.0,
+   "kendall_tau": 0.9999999999999998,
+   "auc_delta": 0.0
+  },
+  "C2_vs_C5": {
+   "spearman_rho": 1.0,
+   "kendall_tau": 0.9999999999999998,
+   "auc_delta": 0.0
+  },
+  "C3_vs_C4": {
+   "spearman_rho": 1.0,
+   "kendall_tau": 0.9999999999999998,
+   "auc_delta": 0.0
+  },
+  "C3_vs_C5": {
+   "spearman_rho": 1.0,
+   "kendall_tau": 0.9999999999999998,
+   "auc_delta": 0.0
+  },
+  "C4_vs_C5": {
+   "spearman_rho": 1.0,
+   "kendall_tau": 0.9999999999999998,
+   "auc_delta": 0.0
+  }
+ },
+ "pairwise_discriminability": [
+  {
+   "a": "C1",
+   "b": "C2",
+   "abs_auc_delta": 0.05003002939801471,
+   "abs_far_delta_pp": 0.06319584349485738,
+   "abs_native_far_delta_pp": 96.8062771710317,
+   "resolvable": true,
+   "resolvable_by": "auc",
+   "equivalence": "distinct"
+  },
+  {
+   "a": "C1",
+   "b": "C3",
+   "abs_auc_delta": 0.05003002939801471,
+   "abs_far_delta_pp": 0.06319584349485738,
+   "abs_native_far_delta_pp": 6.854416286714028,
+   "resolvable": true,
+   "resolvable_by": "auc",
+   "equivalence": "distinct"
+  },
+  {
+   "a": "C1",
+   "b": "C4",
+   "abs_auc_delta": 0.05003002939801471,
+   "abs_far_delta_pp": 0.06319584349485738,
+   "abs_native_far_delta_pp": 6.854416286714028,
+   "resolvable": true,
+   "resolvable_by": "auc",
+   "equivalence": "distinct"
+  },
+  {
+   "a": "C1",
+   "b": "C5",
+   "abs_auc_delta": 0.05003002939801471,
+   "abs_far_delta_pp": 0.06319584349485738,
+   "abs_native_far_delta_pp": 0.06319584349485738,
+   "resolvable": true,
+   "resolvable_by": "auc",
+   "equivalence": "distinct"
+  },
+  {
+   "a": "C2",
+   "b": "C3",
+   "abs_auc_delta": 0.0,
+   "abs_far_delta_pp": 0.0,
+   "abs_native_far_delta_pp": 89.95186088431767,
+   "resolvable": true,
+   "resolvable_by": "native_far",
+   "equivalence": "rank-equivalent: constant shift/positive scale of the same psi_alpha; AUC and ROC operating points are invariant"
+  },
+  {
+   "a": "C2",
+   "b": "C4",
+   "abs_auc_delta": 0.0,
+   "abs_far_delta_pp": 0.0,
+   "abs_native_far_delta_pp": 89.95186088431767,
+   "resolvable": true,
+   "resolvable_by": "native_far",
+   "equivalence": "rank-equivalent: constant shift/positive scale of the same psi_alpha; AUC and ROC operating points are invariant"
+  },
+  {
+   "a": "C2",
+   "b": "C5",
+   "abs_auc_delta": 0.0,
+   "abs_far_delta_pp": 0.0,
+   "abs_native_far_delta_pp": 96.74308132753684,
+   "resolvable": true,
+   "resolvable_by": "native_far",
+   "equivalence": "rank-equivalent: constant shift/positive scale of the same psi_alpha; AUC and ROC operating points are invariant"
+  },
+  {
+   "a": "C3",
+   "b": "C4",
+   "abs_auc_delta": 0.0,
+   "abs_far_delta_pp": 0.0,
+   "abs_native_far_delta_pp": 0.0,
+   "resolvable": false,
+   "resolvable_by": "none",
+   "equivalence": "rank-equivalent: constant shift/positive scale of the same psi_alpha; AUC and ROC operating points are invariant"
+  },
+  {
+   "a": "C3",
+   "b": "C5",
+   "abs_auc_delta": 0.0,
+   "abs_far_delta_pp": 0.0,
+   "abs_native_far_delta_pp": 6.791220443219172,
+   "resolvable": true,
+   "resolvable_by": "native_far",
+   "equivalence": "rank-equivalent: constant shift/positive scale of the same psi_alpha; AUC and ROC operating points are invariant"
+  },
+  {
+   "a": "C4",
+   "b": "C5",
+   "abs_auc_delta": 0.0,
+   "abs_far_delta_pp": 0.0,
+   "abs_native_far_delta_pp": 6.791220443219172,
+   "resolvable": true,
+   "resolvable_by": "native_far",
+   "equivalence": "rank-equivalent: constant shift/positive scale of the same psi_alpha; AUC and ROC operating points are invariant"
+  }
+ ],
+ "paired_auc_contrasts": {
+  "C5_minus_C1": {
+   "point": 0.04384515224358976,
+   "ci95": [
+    0.029114441779152917,
+    0.06196966436799149
+   ],
+   "n_clusters": 40,
+   "n_boot": 1000
+  },
+  "C5_minus_C2": {
+   "point": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_clusters": 40,
+   "n_boot": 1000
+  },
+  "C3_minus_C2": {
+   "point": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_clusters": 40,
+   "n_boot": 1000
+  },
+  "C4_minus_C3": {
+   "point": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_clusters": 40,
+   "n_boot": 1000
+  },
+  "C5_minus_C4": {
+   "point": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_clusters": 40,
+   "n_boot": 1000
+  }
+ },
+ "rows": [
+  {
+   "snr_db": "pooled",
+   "config": "C1",
+   "config_label": "Classical fixed TEO (alpha=1, no bias correction, offline fixed threshold)",
+   "steps": {
+    "order": "fixed alpha=1.0",
+    "bias": "none",
+    "scale": "none",
+    "threshold": "offline fixed (dev-null Gaussian)"
+   },
+   "n_frames": 471550,
+   "n_h1": 235775,
+   "n_h0": 235775,
+   "auc": 0.8396406869639794,
+   "auc_ci95": [
+    0.8174521188574717,
+    0.8885505357142857
+   ],
+   "eer": 0.2331163185240165,
+   "pd_far01": 0.02089280033930654,
+   "pd_far05": 0.1651701834375994,
+   "dprime": 0.09166824921286974,
+   "dev_far": 0.011663662389990457,
+   "dev_far_ci95": [
+    0.011238168978430572,
+    0.01210506837385726
+   ],
+   "dev_far_k": 2750,
+   "dev_pd": 0.025761849220655286,
+   "tau": 11988548.895278472,
+   "native_tau": 11988548.895278472,
+   "native_far": 0.011663662389990457,
+   "native_far_ci95": [
+    0.011238168978430572,
+    0.01210506837385726
+   ],
+   "native_pd": 0.025761849220655286
+  },
+  {
+   "snr_db": "pooled",
+   "config": "C2",
+   "config_label": "Adaptive order, raw psi (no bias subtraction)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "none",
+    "scale": "none",
+    "threshold": "fixed zero (no calibration)"
+   },
+   "n_frames": 471550,
+   "n_h1": 235775,
+   "n_h0": 235775,
+   "auc": 0.8896707163619941,
+   "auc_ci95": [
+    0.8679960469543148,
+    0.9261335386856798
+   ],
+   "eer": 0.18104548828332098,
+   "pd_far01": 0.03127133920050896,
+   "pd_far05": 0.27499946983352774,
+   "dprime": 0.24861634243260702,
+   "dev_far": 0.01229562082493903,
+   "dev_far_ci95": [
+    0.01185867575603421,
+    0.01274845787361338
+   ],
+   "dev_far_k": 2899,
+   "dev_pd": 0.04327430813275369,
+   "tau": 78.99279066825179,
+   "native_tau": 0.0,
+   "native_far": 0.9797264341003075,
+   "native_far_ci95": [
+    0.9791496942309696,
+    0.9802875419533847
+   ],
+   "native_pd": 0.9999406213551055
+  },
+  {
+   "snr_db": "pooled",
+   "config": "C3",
+   "config_label": "Adaptive order, bias-subtracted Z=psi-Bhat (no sigma0 scaling)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "none",
+    "threshold": "fixed zero (no calibration)"
+   },
+   "n_frames": 471550,
+   "n_h1": 235775,
+   "n_h0": 235775,
+   "auc": 0.8896707163619941,
+   "auc_ci95": [
+    0.8679960469543148,
+    0.9261335386856798
+   ],
+   "eer": 0.18104548828332098,
+   "pd_far01": 0.03127133920050896,
+   "pd_far05": 0.27499946983352774,
+   "dprime": 0.24861634243260702,
+   "dev_far": 0.01229562082493903,
+   "dev_far_ci95": [
+    0.01185867575603421,
+    0.01274845787361338
+   ],
+   "dev_far_k": 2899,
+   "dev_pd": 0.04327430813275369,
+   "tau": 67.13630283933821,
+   "native_tau": 0.0,
+   "native_far": 0.08020782525713074,
+   "native_far_ci95": [
+    0.07911829424929087,
+    0.08131103530709796
+   ],
+   "native_pd": 0.45649029795355744
+  },
+  {
+   "snr_db": "pooled",
+   "config": "C4",
+   "config_label": "Adaptive order, z-score Z/sigma0 (no dev-frozen threshold rule)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "divide sigma0",
+    "threshold": "fixed zero (no dev-frozen rule)"
+   },
+   "n_frames": 471550,
+   "n_h1": 235775,
+   "n_h0": 235775,
+   "auc": 0.8896707163619941,
+   "auc_ci95": [
+    0.8679960469543148,
+    0.9261335386856798
+   ],
+   "eer": 0.18104548828332098,
+   "pd_far01": 0.03127133920050896,
+   "pd_far05": 0.27499946983352774,
+   "dprime": 0.24861634243260713,
+   "dev_far": 0.01229562082493903,
+   "dev_far_ci95": [
+    0.01185867575603421,
+    0.01274845787361338
+   ],
+   "dev_far_k": 2899,
+   "dev_pd": 0.04327430813275369,
+   "tau": 2.3263478740408408,
+   "native_tau": 0.0,
+   "native_far": 0.08020782525713074,
+   "native_far_ci95": [
+    0.07911829424929087,
+    0.08131103530709796
+   ],
+   "native_pd": 0.45649029795355744
+  },
+  {
+   "snr_db": "pooled",
+   "config": "C5",
+   "config_label": "Full deployment: order + bias + dev-null Gaussian threshold",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "divide sigma0",
+    "threshold": "dev-null Gaussian tau=z_{1-beta} sigma0"
+   },
+   "n_frames": 471550,
+   "n_h1": 235775,
+   "n_h0": 235775,
+   "auc": 0.8896707163619941,
+   "auc_ci95": [
+    0.8679960469543148,
+    0.9261335386856798
+   ],
+   "eer": 0.18104548828332098,
+   "pd_far01": 0.03127133920050896,
+   "pd_far05": 0.27499946983352774,
+   "dprime": 0.24861634243260713,
+   "dev_far": 0.01229562082493903,
+   "dev_far_ci95": [
+    0.01185867575603421,
+    0.01274845787361338
+   ],
+   "dev_far_k": 2899,
+   "dev_pd": 0.04327430813275369,
+   "tau": 2.3263478740408408,
+   "native_tau": 2.3263478740408408,
+   "native_far": 0.01229562082493903,
+   "native_far_ci95": [
+    0.01185867575603421,
+    0.01274845787361338
+   ],
+   "native_pd": 0.04327430813275369
+  },
+  {
+   "snr_db": -5.0,
+   "config": "C1",
+   "config_label": "Classical fixed TEO (alpha=1, no bias correction, offline fixed threshold)",
+   "steps": {
+    "order": "fixed alpha=1.0",
+    "bias": "none",
+    "scale": "none",
+    "threshold": "offline fixed (dev-null Gaussian)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.71539068648109,
+   "auc_ci95": [
+    0.6456762952368044,
+    0.755572700378817
+   ],
+   "eer": 0.33951860884317675,
+   "pd_far01": 0.01037005619764606,
+   "pd_far05": 0.06991835436327007,
+   "dprime": 0.04478382228828411,
+   "dev_far": 0.04294348425405577,
+   "dev_far_ci95": [
+    0.04115061920985598,
+    0.044810810999588974
+   ],
+   "dev_far_k": 2025,
+   "dev_pd": 0.059060545011133496,
+   "tau": 11988548.895278472,
+   "native_tau": 11988548.895278472,
+   "native_far": 0.04294348425405577,
+   "native_far_ci95": [
+    0.04115061920985598,
+    0.044810810999588974
+   ],
+   "native_pd": 0.059060545011133496
+  },
+  {
+   "snr_db": -5.0,
+   "config": "C2",
+   "config_label": "Adaptive order, raw psi (no bias subtraction)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "none",
+    "scale": "none",
+    "threshold": "fixed zero (no calibration)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.7561276577904098,
+   "auc_ci95": [
+    0.695156792501787,
+    0.7983396550696914
+   ],
+   "eer": 0.3088537800869473,
+   "pd_far01": 0.012109002226699184,
+   "pd_far05": 0.09568444491570353,
+   "dprime": 0.1234646263936437,
+   "dev_far": 0.04718481603223412,
+   "dev_far_ci95": [
+    0.04530765415720528,
+    0.049135748628883265
+   ],
+   "dev_far_k": 2225,
+   "dev_pd": 0.08928003393065423,
+   "tau": 78.99279066825179,
+   "native_tau": 0.0,
+   "native_far": 0.9797264341003075,
+   "native_far_ci95": [
+    0.9784147655658098,
+    0.9809599476469053
+   ],
+   "native_pd": 0.9999151733644365
+  },
+  {
+   "snr_db": -5.0,
+   "config": "C3",
+   "config_label": "Adaptive order, bias-subtracted Z=psi-Bhat (no sigma0 scaling)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "none",
+    "threshold": "fixed zero (no calibration)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.7561276577904098,
+   "auc_ci95": [
+    0.695156792501787,
+    0.7983396550696914
+   ],
+   "eer": 0.3088537800869473,
+   "pd_far01": 0.012109002226699184,
+   "pd_far05": 0.09568444491570353,
+   "dprime": 0.1234646263936437,
+   "dev_far": 0.04718481603223412,
+   "dev_far_ci95": [
+    0.04530765415720528,
+    0.049135748628883265
+   ],
+   "dev_far_k": 2225,
+   "dev_pd": 0.08928003393065423,
+   "tau": 67.13630283933821,
+   "native_tau": 0.0,
+   "native_far": 0.25738521895875305,
+   "native_far_ci95": [
+    0.25345908642476556,
+    0.26135087725977935
+   ],
+   "native_pd": 0.5990457003499099
+  },
+  {
+   "snr_db": -5.0,
+   "config": "C4",
+   "config_label": "Adaptive order, z-score Z/sigma0 (no dev-frozen threshold rule)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "divide sigma0",
+    "threshold": "fixed zero (no dev-frozen rule)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.7561276577904098,
+   "auc_ci95": [
+    0.695156792501787,
+    0.7983396550696914
+   ],
+   "eer": 0.3088537800869473,
+   "pd_far01": 0.012109002226699184,
+   "pd_far05": 0.09568444491570353,
+   "dprime": 0.12346462639364376,
+   "dev_far": 0.04718481603223412,
+   "dev_far_ci95": [
+    0.04530765415720528,
+    0.049135748628883265
+   ],
+   "dev_far_k": 2225,
+   "dev_pd": 0.08928003393065423,
+   "tau": 2.3263478740408408,
+   "native_tau": 0.0,
+   "native_far": 0.25738521895875305,
+   "native_far_ci95": [
+    0.25345908642476556,
+    0.26135087725977935
+   ],
+   "native_pd": 0.5990457003499099
+  },
+  {
+   "snr_db": -5.0,
+   "config": "C5",
+   "config_label": "Full deployment: order + bias + dev-null Gaussian threshold",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "divide sigma0",
+    "threshold": "dev-null Gaussian tau=z_{1-beta} sigma0"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.7561276577904098,
+   "auc_ci95": [
+    0.695156792501787,
+    0.7983396550696914
+   ],
+   "eer": 0.3088537800869473,
+   "pd_far01": 0.012109002226699184,
+   "pd_far05": 0.09568444491570353,
+   "dprime": 0.12346462639364376,
+   "dev_far": 0.04718481603223412,
+   "dev_far_ci95": [
+    0.04530765415720528,
+    0.049135748628883265
+   ],
+   "dev_far_k": 2225,
+   "dev_pd": 0.08928003393065423,
+   "tau": 2.3263478740408408,
+   "native_tau": 2.3263478740408408,
+   "native_far": 0.04718481603223412,
+   "native_far_ci95": [
+    0.04530765415720528,
+    0.049135748628883265
+   ],
+   "native_pd": 0.08928003393065423
+  },
+  {
+   "snr_db": 0.0,
+   "config": "C1",
+   "config_label": "Classical fixed TEO (alpha=1, no bias correction, offline fixed threshold)",
+   "steps": {
+    "order": "fixed alpha=1.0",
+    "bias": "none",
+    "scale": "none",
+    "threshold": "offline fixed (dev-null Gaussian)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.7925951757313253,
+   "auc_ci95": [
+    0.7326655622785918,
+    0.8311884707270049
+   ],
+   "eer": 0.2725267734068497,
+   "pd_far01": 0.020315979217474286,
+   "pd_far05": 0.12978475241225745,
+   "dprime": 0.134136479042503,
+   "dev_far": 0.012723995334535044,
+   "dev_far_ci95": [
+    0.011751335575393082,
+    0.013776040025466275
+   ],
+   "dev_far_k": 600,
+   "dev_pd": 0.02765348319372283,
+   "tau": 11988548.895278472,
+   "native_tau": 11988548.895278472,
+   "native_far": 0.012723995334535044,
+   "native_far_ci95": [
+    0.011751335575393082,
+    0.013776040025466275
+   ],
+   "native_pd": 0.02765348319372283
+  },
+  {
+   "snr_db": 0.0,
+   "config": "C2",
+   "config_label": "Adaptive order, raw psi (no bias subtraction)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "none",
+    "scale": "none",
+    "threshold": "fixed zero (no calibration)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.856120149900115,
+   "auc_ci95": [
+    0.8073975005105232,
+    0.8905371789740837
+   ],
+   "eer": 0.22048563248860142,
+   "pd_far01": 0.034672887286607994,
+   "pd_far05": 0.2585515851977521,
+   "dprime": 0.3542469017142057,
+   "dev_far": 0.011875728978899375,
+   "dev_far_ci95": [
+    0.010936989476141865,
+    0.012893991609388776
+   ],
+   "dev_far_k": 560,
+   "dev_pd": 0.04423709044640017,
+   "tau": 78.99279066825179,
+   "native_tau": 0.0,
+   "native_far": 0.9797264341003075,
+   "native_far_ci95": [
+    0.9784147655658098,
+    0.9809599476469053
+   ],
+   "native_pd": 0.9999787933411091
+  },
+  {
+   "snr_db": 0.0,
+   "config": "C3",
+   "config_label": "Adaptive order, bias-subtracted Z=psi-Bhat (no sigma0 scaling)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "none",
+    "threshold": "fixed zero (no calibration)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.856120149900115,
+   "auc_ci95": [
+    0.8073975005105232,
+    0.8905371789740837
+   ],
+   "eer": 0.22048563248860142,
+   "pd_far01": 0.034672887286607994,
+   "pd_far05": 0.2585515851977521,
+   "dprime": 0.3542469017142056,
+   "dev_far": 0.011875728978899375,
+   "dev_far_ci95": [
+    0.010936989476141865,
+    0.012893991609388776
+   ],
+   "dev_far_k": 560,
+   "dev_pd": 0.04423709044640017,
+   "tau": 67.13630283933821,
+   "native_tau": 0.0,
+   "native_far": 0.10609691443113138,
+   "native_far_ci95": [
+    0.10334933849775928,
+    0.10890866337790876
+   ],
+   "native_pd": 0.4942423921111229
+  },
+  {
+   "snr_db": 0.0,
+   "config": "C4",
+   "config_label": "Adaptive order, z-score Z/sigma0 (no dev-frozen threshold rule)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "divide sigma0",
+    "threshold": "fixed zero (no dev-frozen rule)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.856120149900115,
+   "auc_ci95": [
+    0.8073975005105232,
+    0.8905371789740837
+   ],
+   "eer": 0.22048563248860142,
+   "pd_far01": 0.034672887286607994,
+   "pd_far05": 0.2585515851977521,
+   "dprime": 0.3542469017142056,
+   "dev_far": 0.011875728978899375,
+   "dev_far_ci95": [
+    0.010936989476141865,
+    0.012893991609388776
+   ],
+   "dev_far_k": 560,
+   "dev_pd": 0.04423709044640017,
+   "tau": 2.3263478740408408,
+   "native_tau": 0.0,
+   "native_far": 0.10609691443113138,
+   "native_far_ci95": [
+    0.10334933849775928,
+    0.10890866337790876
+   ],
+   "native_pd": 0.4942423921111229
+  },
+  {
+   "snr_db": 0.0,
+   "config": "C5",
+   "config_label": "Full deployment: order + bias + dev-null Gaussian threshold",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "divide sigma0",
+    "threshold": "dev-null Gaussian tau=z_{1-beta} sigma0"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.856120149900115,
+   "auc_ci95": [
+    0.8073975005105232,
+    0.8905371789740837
+   ],
+   "eer": 0.22048563248860142,
+   "pd_far01": 0.034672887286607994,
+   "pd_far05": 0.2585515851977521,
+   "dprime": 0.3542469017142056,
+   "dev_far": 0.011875728978899375,
+   "dev_far_ci95": [
+    0.010936989476141865,
+    0.012893991609388776
+   ],
+   "dev_far_k": 560,
+   "dev_pd": 0.04423709044640017,
+   "tau": 2.3263478740408408,
+   "native_tau": 2.3263478740408408,
+   "native_far": 0.011875728978899375,
+   "native_far_ci95": [
+    0.010936989476141865,
+    0.012893991609388776
+   ],
+   "native_pd": 0.04423709044640017
+  },
+  {
+   "snr_db": 5.0,
+   "config": "C1",
+   "config_label": "Classical fixed TEO (alpha=1, no bias correction, offline fixed threshold)",
+   "steps": {
+    "order": "fixed alpha=1.0",
+    "bias": "none",
+    "scale": "none",
+    "threshold": "offline fixed (dev-null Gaussian)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.8642942904112184,
+   "auc_ci95": [
+    0.8191528375996966,
+    0.899519463384708
+   ],
+   "eer": 0.2121938288622628,
+   "pd_far01": 0.0621355105503128,
+   "pd_far05": 0.2675220019085993,
+   "dprime": 0.32071013373619794,
+   "dev_far": 0.002205492524652741,
+   "dev_far_ci95": [
+    0.0018207151751159576,
+    0.002671368435667293
+   ],
+   "dev_far_k": 104,
+   "dev_pd": 0.015883787509277915,
+   "tau": 11988548.895278472,
+   "native_tau": 11988548.895278472,
+   "native_far": 0.002205492524652741,
+   "native_far_ci95": [
+    0.0018207151751159576,
+    0.002671368435667293
+   ],
+   "native_pd": 0.015883787509277915
+  },
+  {
+   "snr_db": 5.0,
+   "config": "C2",
+   "config_label": "Adaptive order, raw psi (no bias subtraction)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "none",
+    "scale": "none",
+    "threshold": "fixed zero (no calibration)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9321382256367594,
+   "auc_ci95": [
+    0.9106779141222664,
+    0.9564766333011044
+   ],
+   "eer": 0.13996394867988549,
+   "pd_far01": 0.16129784752412257,
+   "pd_far05": 0.5801081539603435,
+   "dprime": 0.6977673636097979,
+   "dev_far": 0.002184285865761849,
+   "dev_far_ci95": [
+    0.0018015367247000288,
+    0.002648137023200004
+   ],
+   "dev_far_k": 103,
+   "dev_pd": 0.030155868942848055,
+   "tau": 78.99279066825179,
+   "native_tau": 0.0,
+   "native_far": 0.9797264341003075,
+   "native_far_ci95": [
+    0.9784147655658098,
+    0.9809599476469053
+   ],
+   "native_pd": 0.9999575866822182
+  },
+  {
+   "snr_db": 5.0,
+   "config": "C3",
+   "config_label": "Adaptive order, bias-subtracted Z=psi-Bhat (no sigma0 scaling)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "none",
+    "threshold": "fixed zero (no calibration)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9321382256367594,
+   "auc_ci95": [
+    0.9106779141222664,
+    0.9564766333011044
+   ],
+   "eer": 0.13996394867988549,
+   "pd_far01": 0.16129784752412257,
+   "pd_far05": 0.5801081539603435,
+   "dprime": 0.6977673636097982,
+   "dev_far": 0.002184285865761849,
+   "dev_far_ci95": [
+    0.0018015367247000288,
+    0.002648137023200004
+   ],
+   "dev_far_k": 103,
+   "dev_pd": 0.030155868942848055,
+   "tau": 67.13630283933821,
+   "native_tau": 0.0,
+   "native_far": 0.029837769059484678,
+   "native_far_ci95": [
+    0.028340011947178518,
+    0.03141212300043773
+   ],
+   "native_pd": 0.4234333580744354
+  },
+  {
+   "snr_db": 5.0,
+   "config": "C4",
+   "config_label": "Adaptive order, z-score Z/sigma0 (no dev-frozen threshold rule)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "divide sigma0",
+    "threshold": "fixed zero (no dev-frozen rule)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9321382256367594,
+   "auc_ci95": [
+    0.9106779141222664,
+    0.9564766333011044
+   ],
+   "eer": 0.13996394867988549,
+   "pd_far01": 0.16129784752412257,
+   "pd_far05": 0.5801081539603435,
+   "dprime": 0.6977673636097981,
+   "dev_far": 0.002184285865761849,
+   "dev_far_ci95": [
+    0.0018015367247000288,
+    0.002648137023200004
+   ],
+   "dev_far_k": 103,
+   "dev_pd": 0.030155868942848055,
+   "tau": 2.3263478740408408,
+   "native_tau": 0.0,
+   "native_far": 0.029837769059484678,
+   "native_far_ci95": [
+    0.028340011947178518,
+    0.03141212300043773
+   ],
+   "native_pd": 0.4234333580744354
+  },
+  {
+   "snr_db": 5.0,
+   "config": "C5",
+   "config_label": "Full deployment: order + bias + dev-null Gaussian threshold",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "divide sigma0",
+    "threshold": "dev-null Gaussian tau=z_{1-beta} sigma0"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9321382256367594,
+   "auc_ci95": [
+    0.9106779141222664,
+    0.9564766333011044
+   ],
+   "eer": 0.13996394867988549,
+   "pd_far01": 0.16129784752412257,
+   "pd_far05": 0.5801081539603435,
+   "dprime": 0.6977673636097981,
+   "dev_far": 0.002184285865761849,
+   "dev_far_ci95": [
+    0.0018015367247000288,
+    0.002648137023200004
+   ],
+   "dev_far_k": 103,
+   "dev_pd": 0.030155868942848055,
+   "tau": 2.3263478740408408,
+   "native_tau": 2.3263478740408408,
+   "native_far": 0.002184285865761849,
+   "native_far_ci95": [
+    0.0018015367247000288,
+    0.002648137023200004
+   ],
+   "native_pd": 0.030155868942848055
+  },
+  {
+   "snr_db": 10.0,
+   "config": "C1",
+   "config_label": "Classical fixed TEO (alpha=1, no bias correction, offline fixed threshold)",
+   "steps": {
+    "order": "fixed alpha=1.0",
+    "bias": "none",
+    "scale": "none",
+    "threshold": "offline fixed (dev-null Gaussian)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9217848105163892,
+   "auc_ci95": [
+    0.895181701874868,
+    0.9482968976530338
+   ],
+   "eer": 0.1552963630580002,
+   "pd_far01": 0.1750821758032022,
+   "pd_far05": 0.4985897571837557,
+   "dprime": 0.44258836835277954,
+   "dev_far": 0.0004241331778178348,
+   "dev_far_ci95": [
+    0.00027458990930931767,
+    0.0006550652192836245
+   ],
+   "dev_far_k": 20,
+   "dev_pd": 0.013296575124589122,
+   "tau": 11988548.895278472,
+   "native_tau": 11988548.895278472,
+   "native_far": 0.0004241331778178348,
+   "native_far_ci95": [
+    0.00027458990930931767,
+    0.0006550652192836245
+   ],
+   "native_pd": 0.013296575124589122
+  },
+  {
+   "snr_db": 10.0,
+   "config": "C2",
+   "config_label": "Adaptive order, raw psi (no bias subtraction)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "none",
+    "scale": "none",
+    "threshold": "fixed zero (no calibration)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9748074305065647,
+   "auc_ci95": [
+    0.9725455975961178,
+    0.9898740842475214
+   ],
+   "eer": 0.07765878485844556,
+   "pd_far01": 0.4803944438553706,
+   "pd_far05": 0.8621991305269855,
+   "dprime": 0.8308528376814374,
+   "dev_far": 0.00023327324779980914,
+   "dev_far_ci95": [
+    0.00013026537395979161,
+    0.00041770098868418895
+   ],
+   "dev_far_k": 11,
+   "dev_pd": 0.0266991835436327,
+   "tau": 78.99279066825179,
+   "native_tau": 0.0,
+   "native_far": 0.9797264341003075,
+   "native_far_ci95": [
+    0.9784147655658098,
+    0.9809599476469053
+   ],
+   "native_pd": 0.9999363800233273
+  },
+  {
+   "snr_db": 10.0,
+   "config": "C3",
+   "config_label": "Adaptive order, bias-subtracted Z=psi-Bhat (no sigma0 scaling)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "none",
+    "threshold": "fixed zero (no calibration)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9748074305065647,
+   "auc_ci95": [
+    0.9725455975961178,
+    0.9898740842475214
+   ],
+   "eer": 0.07765878485844556,
+   "pd_far01": 0.4803944438553706,
+   "pd_far05": 0.8621991305269855,
+   "dprime": 0.8308528376814375,
+   "dev_far": 0.00023327324779980914,
+   "dev_far_ci95": [
+    0.00013026537395979161,
+    0.00041770098868418895
+   ],
+   "dev_far_k": 11,
+   "dev_pd": 0.0266991835436327,
+   "tau": 67.13630283933821,
+   "native_tau": 0.0,
+   "native_far": 0.006489237620612873,
+   "native_far_ci95": [
+    0.005803638163332176,
+    0.007255237749861104
+   ],
+   "native_pd": 0.3895239105078995
+  },
+  {
+   "snr_db": 10.0,
+   "config": "C4",
+   "config_label": "Adaptive order, z-score Z/sigma0 (no dev-frozen threshold rule)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "divide sigma0",
+    "threshold": "fixed zero (no dev-frozen rule)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9748074305065647,
+   "auc_ci95": [
+    0.9725455975961178,
+    0.9898740842475214
+   ],
+   "eer": 0.07765878485844556,
+   "pd_far01": 0.4803944438553706,
+   "pd_far05": 0.8621991305269855,
+   "dprime": 0.8308528376814376,
+   "dev_far": 0.00023327324779980914,
+   "dev_far_ci95": [
+    0.00013026537395979161,
+    0.00041770098868418895
+   ],
+   "dev_far_k": 11,
+   "dev_pd": 0.0266991835436327,
+   "tau": 2.3263478740408408,
+   "native_tau": 0.0,
+   "native_far": 0.006489237620612873,
+   "native_far_ci95": [
+    0.005803638163332176,
+    0.007255237749861104
+   ],
+   "native_pd": 0.3895239105078995
+  },
+  {
+   "snr_db": 10.0,
+   "config": "C5",
+   "config_label": "Full deployment: order + bias + dev-null Gaussian threshold",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "divide sigma0",
+    "threshold": "dev-null Gaussian tau=z_{1-beta} sigma0"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9748074305065647,
+   "auc_ci95": [
+    0.9725455975961178,
+    0.9898740842475214
+   ],
+   "eer": 0.07765878485844556,
+   "pd_far01": 0.4803944438553706,
+   "pd_far05": 0.8621991305269855,
+   "dprime": 0.8308528376814376,
+   "dev_far": 0.00023327324779980914,
+   "dev_far_ci95": [
+    0.00013026537395979161,
+    0.00041770098868418895
+   ],
+   "dev_far_k": 11,
+   "dev_pd": 0.0266991835436327,
+   "tau": 2.3263478740408408,
+   "native_tau": 2.3263478740408408,
+   "native_far": 0.00023327324779980914,
+   "native_far_ci95": [
+    0.00013026537395979161,
+    0.00041770098868418895
+   ],
+   "native_pd": 0.0266991835436327
+  },
+  {
+   "snr_db": 15.0,
+   "config": "C1",
+   "config_label": "Classical fixed TEO (alpha=1, no bias correction, offline fixed threshold)",
+   "steps": {
+    "order": "fixed alpha=1.0",
+    "bias": "none",
+    "scale": "none",
+    "threshold": "offline fixed (dev-null Gaussian)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9611676695344601,
+   "auc_ci95": [
+    0.952893409575202,
+    0.9799452821617324
+   ],
+   "eer": 0.1047184816032234,
+   "pd_far01": 0.3861944650620295,
+   "pd_far05": 0.740833421694412,
+   "dprime": 0.4638103901422802,
+   "dev_far": 2.120665889089174e-05,
+   "dev_far_ci95": [
+    3.7435058309694538e-06,
+    0.0001201242279808315
+   ],
+   "dev_far_k": 1,
+   "dev_pd": 0.01291485526455307,
+   "tau": 11988548.895278472,
+   "native_tau": 11988548.895278472,
+   "native_far": 2.120665889089174e-05,
+   "native_far_ci95": [
+    3.7435058309694538e-06,
+    0.0001201242279808315
+   ],
+   "native_pd": 0.01291485526455307
+  },
+  {
+   "snr_db": 15.0,
+   "config": "C2",
+   "config_label": "Adaptive order, raw psi (no bias subtraction)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "none",
+    "scale": "none",
+    "threshold": "fixed zero (no calibration)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9925389374978195,
+   "auc_ci95": [
+    0.9926449607624038,
+    0.9988482002497124
+   ],
+   "eer": 0.03687837981126074,
+   "pd_far01": 0.8088007634397201,
+   "pd_far05": 0.9785600678613084,
+   "dprime": 0.8497591988912657,
+   "dev_far": 0.0,
+   "dev_far_ci95": [
+    0.0,
+    8.145787092858301e-05
+   ],
+   "dev_far_k": 0,
+   "dev_pd": 0.025999363800233273,
+   "tau": 78.99279066825179,
+   "native_tau": 0.0,
+   "native_far": 0.9797264341003075,
+   "native_far_ci95": [
+    0.9784147655658098,
+    0.9809599476469053
+   ],
+   "native_pd": 0.9999151733644365
+  },
+  {
+   "snr_db": 15.0,
+   "config": "C3",
+   "config_label": "Adaptive order, bias-subtracted Z=psi-Bhat (no sigma0 scaling)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "none",
+    "threshold": "fixed zero (no calibration)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9925389374978195,
+   "auc_ci95": [
+    0.9926449607624038,
+    0.9988482002497124
+   ],
+   "eer": 0.03687837981126074,
+   "pd_far01": 0.8088007634397201,
+   "pd_far05": 0.9785600678613084,
+   "dprime": 0.8497591988912658,
+   "dev_far": 0.0,
+   "dev_far_ci95": [
+    0.0,
+    8.145787092858301e-05
+   ],
+   "dev_far_k": 0,
+   "dev_pd": 0.025999363800233273,
+   "tau": 67.13630283933821,
+   "native_tau": 0.0,
+   "native_far": 0.001229986215671721,
+   "native_far_ci95": [
+    0.0009516799839806294,
+    0.0015895499341745953
+   ],
+   "native_pd": 0.37620612872441944
+  },
+  {
+   "snr_db": 15.0,
+   "config": "C4",
+   "config_label": "Adaptive order, z-score Z/sigma0 (no dev-frozen threshold rule)",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "divide sigma0",
+    "threshold": "fixed zero (no dev-frozen rule)"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9925389374978195,
+   "auc_ci95": [
+    0.9926449607624038,
+    0.9988482002497124
+   ],
+   "eer": 0.03687837981126074,
+   "pd_far01": 0.8088007634397201,
+   "pd_far05": 0.9785600678613084,
+   "dprime": 0.8497591988912658,
+   "dev_far": 0.0,
+   "dev_far_ci95": [
+    0.0,
+    8.145787092858301e-05
+   ],
+   "dev_far_k": 0,
+   "dev_pd": 0.025999363800233273,
+   "tau": 2.3263478740408408,
+   "native_tau": 0.0,
+   "native_far": 0.001229986215671721,
+   "native_far_ci95": [
+    0.0009516799839806294,
+    0.0015895499341745953
+   ],
+   "native_pd": 0.37620612872441944
+  },
+  {
+   "snr_db": 15.0,
+   "config": "C5",
+   "config_label": "Full deployment: order + bias + dev-null Gaussian threshold",
+   "steps": {
+    "order": "adaptive alpha=0.45",
+    "bias": "subtract Bhat",
+    "scale": "divide sigma0",
+    "threshold": "dev-null Gaussian tau=z_{1-beta} sigma0"
+   },
+   "n_frames": 94310,
+   "n_h1": 47155,
+   "n_h0": 47155,
+   "auc": 0.9925389374978195,
+   "auc_ci95": [
+    0.9926449607624038,
+    0.9988482002497124
+   ],
+   "eer": 0.03687837981126074,
+   "pd_far01": 0.8088007634397201,
+   "pd_far05": 0.9785600678613084,
+   "dprime": 0.8497591988912658,
+   "dev_far": 0.0,
+   "dev_far_ci95": [
+    0.0,
+    8.145787092858301e-05
+   ],
+   "dev_far_k": 0,
+   "dev_pd": 0.025999363800233273,
+   "tau": 2.3263478740408408,
+   "native_tau": 2.3263478740408408,
+   "native_far": 0.0,
+   "native_far_ci95": [
+    0.0,
+    8.145787092858301e-05
+   ],
+   "native_pd": 0.025999363800233273
+  }
+ ]
+}

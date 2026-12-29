@@ -1,0 +1,410 @@
+{
+  "work_package": "W8",
+  "generated_utc": "2026-12-28T07:46:46Z",
+  "protocol": {
+    "fs": 16000,
+    "win": 400,
+    "hop": 160,
+    "alpha": 0.45,
+    "beta": 0.01,
+    "delta": 0.05,
+    "n_dev_null": 510,
+    "seed": 20261228
+  },
+  "r24_persisted_replay": {
+    "setting": "E3-D replay alpha=0.20, 17 DEMAND env, 2 SNR, 340 cells x 30",
+    "arms": [
+      {
+        "arm": "transfer_uncal",
+        "label": "transferred (source dev threshold reused)",
+        "far": 0.02823529411764706,
+        "ci95": [
+          0.0251940182151635,
+          0.03163178226575334
+        ],
+        "n_h0": 10200,
+        "n_cells": 340,
+        "frames_per_cell": 30,
+        "abs_diff_to_nominal": 0.018235294117647058,
+        "abs_diff_pp": 1.8235294117647058,
+        "dkw_radius_at_n": 0.01354524800492099,
+        "drift_exceeds_radius": true,
+        "text_vs_json_far_pp": 0.0035,
+        "evidence": "audit/revA/rev_g1_summary_a020.json#arm_pooled[transfer_uncal]"
+      },
+      {
+        "arm": "noise_recal",
+        "label": "recalibrated (target noise-only dev)",
+        "far": 0.035490196078431374,
+        "ci95": [
+          0.032070984998100904,
+          0.03925915687192902
+        ],
+        "n_h0": 10200,
+        "n_cells": 340,
+        "frames_per_cell": 30,
+        "abs_diff_to_nominal": 0.025490196078431372,
+        "abs_diff_pp": 2.549019607843137,
+        "dkw_radius_at_n": 0.01354524800492099,
+        "drift_exceeds_radius": true,
+        "text_vs_json_far_pp": 0.001,
+        "evidence": "audit/revA/rev_g1_summary_a020.json#arm_pooled[noise_recal]"
+      },
+      {
+        "arm": "same_family",
+        "label": "same-family (target-family dev)",
+        "far": 0.027941176470588237,
+        "ci95": [
+          0.024916279687770587,
+          0.03132150695304708
+        ],
+        "n_h0": 10200,
+        "n_cells": 340,
+        "frames_per_cell": 30,
+        "abs_diff_to_nominal": 0.017941176470588238,
+        "abs_diff_pp": 1.7941176470588238,
+        "dkw_radius_at_n": 0.01354524800492099,
+        "drift_exceeds_radius": true,
+        "text_vs_json_far_pp": 0.0041,
+        "evidence": "audit/revA/rev_g1_summary_a020.json#arm_pooled[same_family]"
+      }
+    ],
+    "dkw": {
+      "nominal_beta": 0.01,
+      "delta": 0.05,
+      "radius_formula": "eps(n) = sqrt(ln(2/delta)/(2n)) + 1/n",
+      "inversion_tight": "n = ceil(ln(2/delta)/(2 eps^2))",
+      "corollary": "n >= max{2 ln(2/delta)/eps^2, 2/eps}",
+      "ln_2_over_delta": 3.6888794541139363,
+      "n_required_tight_eps005": 73778,
+      "n_required_corollary_eps01": 73778,
+      "n_required_tight_eps01": 18445,
+      "radius_at_n30": 0.28128761185103157,
+      "radius_at_n10200": 0.01354524800492099,
+      "radius_at_n28800": 0.00803741214988823,
+      "radius_at_n32400": 0.007575872618312084,
+      "radius_at_n73778": 0.005013540251894418,
+      "radius_at_n20000": 0.009653227913199208,
+      "check_n_equals_73778": {
+        "tight_eps005": true,
+        "corollary_eps01": true,
+        "abs_diff_vs_73778": 0
+      },
+      "design_interpretation": "73,778 is the DKW design sample size on the dev sample, inverted from eps=0.005 (tight) / eps=0.01 (corollary); it is not a realized evaluation-pool count."
+    }
+  },
+  "supplementary_replay": {
+    "replay_kind": "independent_supplementary",
+    "not_in_e3d_table": true,
+    "setting": {
+      "alpha": 0.45,
+      "beta": 0.01,
+      "delta": 0.05,
+      "n_test": 20000,
+      "n_dev": 510,
+      "seed": 20261228,
+      "source_classes": [
+        "air_conditioner",
+        "announcements",
+        "appliance_washer_dryer",
+        "car_noise",
+        "copy_machine",
+        "door_shutting",
+        "eating_munching"
+      ],
+      "target_classes": [
+        "multi_talker_babble",
+        "neighbor_speaking",
+        "squeaky_chair",
+        "traffic",
+        "road_transport",
+        "typing",
+        "vacuum_cleaner"
+      ],
+      "frame_protocol": "16 kHz, 25 ms / 10 ms (400/160), edge_frac 0.20, shared psi_alpha"
+    },
+    "differences_vs_e3d": [
+      "Environment set: shared 14-class inventory split into two disjoint 7-class halves (source 66 rows / target 76 rows); E3-D uses 17 real DEMAND environments.",
+      "Held-out count: 20,000 null frames; E3-D replay: 10,200 (340 cells x 30).",
+      "Operating order: alpha=0.45 deployed op; E3-D replay: alpha=0.20.",
+      "same_family rule: empirical 1-beta quantile; E3-D same-family arm uses Gaussian rule.",
+      "Frame protocol and psi_alpha statistic are identical to the E3 harness (shared layer)."
+    ],
+    "persisted_e3d_comparison": {
+      "persisted_transferred_ci": [
+        0.025194,
+        0.031632
+      ],
+      "supplementary_transferred_ci": [
+        0.064642,
+        0.071624
+      ],
+      "ci_disjoint": true,
+      "attribution": "The 6.805% supplementary transferred FAR vs the 2.82% E3-D reading is attributed to protocol: disjoint 7/7 class halves give a broader cross-pool shift than the 17 DEMAND environments, alpha=0.45 vs 0.20, and a mixed target null (babble/neighbor/typing/vacuum/traffic/road/squeaky). Implementation is the shared E3 frame/psi path, not a re-implementation."
+    },
+    "arms": [
+      {
+        "arm": "transferred",
+        "far": 0.06805,
+        "ci95": [
+          0.064642,
+          0.071624
+        ],
+        "n_h0": 20000,
+        "k_false_alarm": 1361,
+        "abs_diff_to_nominal": 0.05805,
+        "dkw_radius_at_n": 0.009653227913199208,
+        "within_nominal_eps": false,
+        "rule": "gaussian",
+        "dev": "source-class independent dev draw",
+        "evidence": "W8_replay/audit_probe/replay_raw.json#arms.transferred"
+      },
+      {
+        "arm": "recalibrated",
+        "far": 0.0216,
+        "ci95": [
+          0.019675,
+          0.023708999999999997
+        ],
+        "n_h0": 20000,
+        "k_false_alarm": 432,
+        "abs_diff_to_nominal": 0.011600000000000001,
+        "dkw_radius_at_n": 0.009653227913199208,
+        "within_nominal_eps": false,
+        "rule": "gaussian",
+        "dev": "target-class dev draw A",
+        "evidence": "W8_replay/audit_probe/replay_raw.json#arms.recalibrated"
+      },
+      {
+        "arm": "same_family",
+        "far": 0.0062,
+        "ci95": [
+          0.005203,
+          0.007387
+        ],
+        "n_h0": 20000,
+        "k_false_alarm": 124,
+        "abs_diff_to_nominal": 0.0038000000000000004,
+        "dkw_radius_at_n": 0.009653227913199208,
+        "within_nominal_eps": true,
+        "rule": "empirical-quantile",
+        "dev": "target-class dev draw B",
+        "evidence": "W8_replay/audit_probe/replay_raw.json#arms.same_family"
+      }
+    ]
+  },
+  "r812_frame_account": {
+    "e3t_persisted": {
+      "arms": [
+        "estimated_test (same family)",
+        "oracle_test",
+        "transferred"
+      ],
+      "cells_per_arm": 1080,
+      "frames_per_cell": 30,
+      "null_frames_per_arm": 32400,
+      "distinct_null_frames": 32400,
+      "per_arm_eval_slots": 97200,
+      "four_layer_n_h0": {
+        "diagonal": 10800,
+        "broadband_offdiag": 10800,
+        "two_band_target": 5400,
+        "two_band_source": 5400
+      },
+      "layer_sum": 32400,
+      "layers": {
+        "estimated_test": {
+          "pooled": {
+            "cells": 1080,
+            "n_h0": 32400,
+            "pd01_mean": 0.8549691358024691,
+            "pd05_mean": 0.8924382716049383,
+            "far01": 0.010462962962962962,
+            "far05": 0.05148148148148148
+          },
+          "layers": {
+            "diagonal": {
+              "cells": 360,
+              "n_h0": 10800,
+              "pd01_mean": 0.8546296296296296,
+              "pd05_mean": 0.8912037037037037,
+              "far01": 0.010555555555555556,
+              "far05": 0.04861111111111111
+            },
+            "broadband_offdiag": {
+              "cells": 360,
+              "n_h0": 10800,
+              "pd01_mean": 0.8725925925925926,
+              "pd05_mean": 0.91,
+              "far01": 0.013333333333333332,
+              "far05": 0.05666666666666667
+            },
+            "two_band_target": {
+              "cells": 180,
+              "n_h0": 5400,
+              "pd01_mean": 0.8027777777777778,
+              "pd05_mean": 0.8422222222222222,
+              "far01": 0.0016666666666666666,
+              "far05": 0.041666666666666664
+            },
+            "two_band_source": {
+              "cells": 180,
+              "n_h0": 5400,
+              "pd01_mean": 0.8725925925925926,
+              "pd05_mean": 0.91,
+              "far01": 0.013333333333333332,
+              "far05": 0.05666666666666667
+            }
+          },
+          "layer_sum_check": 32400
+        },
+        "oracle_test": {
+          "pooled": {
+            "cells": 1080,
+            "n_h0": 32400,
+            "pd01_mean": 0.8588888888888889,
+            "pd05_mean": 0.8944135802469135,
+            "far01": 0.015185185185185185,
+            "far05": 0.08046296296296296
+          },
+          "layers": {
+            "diagonal": {
+              "cells": 360,
+              "n_h0": 10800,
+              "pd01_mean": 0.8572222222222222,
+              "pd05_mean": 0.8921296296296296,
+              "far01": 0.015555555555555555,
+              "far05": 0.07555555555555556
+            },
+            "broadband_offdiag": {
+              "cells": 360,
+              "n_h0": 10800,
+              "pd01_mean": 0.8757407407407407,
+              "pd05_mean": 0.9118518518518518,
+              "far01": 0.02,
+              "far05": 0.09555555555555556
+            },
+            "two_band_target": {
+              "cells": 180,
+              "n_h0": 5400,
+              "pd01_mean": 0.8116666666666666,
+              "pd05_mean": 0.8466666666666667,
+              "far01": 0.0,
+              "far05": 0.045
+            },
+            "two_band_source": {
+              "cells": 180,
+              "n_h0": 5400,
+              "pd01_mean": 0.8757407407407407,
+              "pd05_mean": 0.9118518518518518,
+              "far01": 0.02,
+              "far05": 0.09555555555555556
+            }
+          },
+          "layer_sum_check": 32400
+        },
+        "transferred": {
+          "pooled": {
+            "cells": 1080,
+            "n_h0": 32400,
+            "pd01_mean": 0.7635802469135803,
+            "pd05_mean": 0.8025,
+            "far01": 0.10222222222222223,
+            "far05": 0.15935185185185186
+          },
+          "layers": {
+            "diagonal": {
+              "cells": 360,
+              "n_h0": 10800,
+              "pd01_mean": 0.8572222222222222,
+              "pd05_mean": 0.8921296296296296,
+              "far01": 0.01361111111111111,
+              "far05": 0.0636111111111111
+            },
+            "broadband_offdiag": {
+              "cells": 360,
+              "n_h0": 10800,
+              "pd01_mean": 0.8766666666666667,
+              "pd05_mean": 0.9123148148148148,
+              "far01": 0.034166666666666665,
+              "far05": 0.09666666666666666
+            },
+            "two_band_target": {
+              "cells": 180,
+              "n_h0": 5400,
+              "pd01_mean": 0.7837037037037037,
+              "pd05_mean": 0.8314814814814815,
+              "far01": 0.22333333333333333,
+              "far05": 0.33555555555555555
+            },
+            "two_band_source": {
+              "cells": 180,
+              "n_h0": 5400,
+              "pd01_mean": 0.33,
+              "pd05_mean": 0.37462962962962965,
+              "far01": 0.29444444444444445,
+              "far05": 0.3
+            }
+          },
+          "layer_sum_check": 32400
+        }
+      },
+      "evidence": "12_SMFTEO_Proof/experiments/E3/results.csv (control_tag=main)"
+    },
+    "gap_identification": {
+      "old_pd_table_subset_sum": 27000,
+      "pooled_n_h0": 32400,
+      "missing_n_h0": 5400,
+      "missing_layer": "two_band_source: two_band train -> broadband test off-diagonal, 180 cells x 30",
+      "note": "The old Pd table listed only one two-band direction per arm; the complementary two_band->broadband direction (5,400 frames/arm) was omitted."
+    },
+    "caliber_28800_vs_32400": {
+      "stated_in_body_sm": 28800,
+      "persisted": 32400,
+      "unique_caliber": 32400,
+      "note": "28,800 is the earlier 960-cell / 3-SNR cut; the persisted four-bucket run has 1,080 cells / 32,400 null frames. Body and SM should quote 32,400."
+    },
+    "e3d_replay": {
+      "cells_per_arm": 340,
+      "frames_per_cell": 30,
+      "null_frames_per_arm": 10200
+    },
+    "e4": {
+      "null_frames_pooled": 246525,
+      "null_frames_per_bucket": 49305,
+      "dev_segments": 120
+    },
+    "design_bound": {
+      "n_required": 73778,
+      "caliber": "DKW design sample size on the dev calibration set",
+      "relation_to_arm_counts": "Two different populations: 73,778 solves the DKW design equation n in the dev sample; arm counts are held-out evaluation/replay counts. Proof: n_design = ceil(ln(2/delta)/(2 eps^2)) = 73,778, whereas n_arm = cells x frames_per_cell = 32,400 (E3-T) / 10,200 (E3-D) / 246,525 (E4); no arm count enters the design inversion, so Sigma_arm is not expected to equal 73,778.",
+      "ratio_persisted_per_arm": 0.4392,
+      "ratio_sm_stated_per_arm": 0.3904
+    },
+    "sum_arms_equals_73778": false,
+    "sum_arms_note": "Distinct E3-T null frames = 32,400; three-arm slots = 97,200; neither equals 73,778 by construction."
+  },
+  "gates": {
+    "G3_R24": {
+      "three_readings_located": true,
+      "n_recompute_matches_73778": true,
+      "persisted_arms_within_nominal_eps": false,
+      "verdict": "partially_resolved",
+      "reframing": "The three persisted readings exceed the n=10,200 DKW radius (1.355 pp); this is a measured systematic cross-environment drift of 1.79-2.55 pp above the 1% design point, not a sampling-noise fluctuation. The drift exceeds the radius at the recorded n, which is the quantitative basis for recalibration. The 20k replay is reported separately as an independent supplementary experiment."
+    },
+    "G7_R812": {
+      "frame_account_balanced": true,
+      "layer_sum_matches_pooled": true,
+      "sum_arms_equals_73778": false,
+      "verdict": "partially_resolved",
+      "reframing": "The internal E3-T account balances: 32,400 = 10,800 + 10,800 + 5,400 + 5,400. 73,778 is explicitly the DKW dev-sample design quantity, not an arm count; the strict equality Sigma_arm=73,778 is not applicable by caliber."
+    }
+  },
+  "artifacts": [
+    "audit_probe/replay_raw.json",
+    "run_replay.py",
+    "build_outputs.py",
+    "audit_probe/e3t_layer_agg.json"
+  ],
+  "not_done": []
+}

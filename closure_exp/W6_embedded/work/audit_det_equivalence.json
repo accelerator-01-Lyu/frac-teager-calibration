@@ -1,0 +1,27 @@
+{
+ "n_frames": 240,
+ "shipped_exe": "host_audit.exe",
+ "audit_exe": "audit_host.exe",
+ "psi_mismatch": 0,
+ "z_mismatch": 0,
+ "fire_mismatch": 0,
+ "audit_summary": {
+  "n_frames": 240,
+  "fft_clamp_events": 33133,
+  "mult_clamp_events": 4,
+  "out_clamp_events": 0,
+  "fft_clamp_frames": 110,
+  "mult_clamp_frames": 2,
+  "out_clamp_frames": 0,
+  "fft_max_ratio": 2.414136,
+  "mult_max_ratio": 2.138737,
+  "out_max_ratio": 0.0,
+  "psi_min": -319,
+  "psi_max": 14397,
+  "decision_disagree_sat_vs_nosat": 0,
+  "b_hat_slot_q15": 0,
+  "tau_slot_q15": 0
+ },
+ "diffs_sample": [],
+ "bit_exact": true
+}

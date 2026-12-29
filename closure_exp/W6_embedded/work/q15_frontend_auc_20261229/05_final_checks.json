@@ -1,0 +1,9 @@
+{
+ "n_equal_count_cells": 3610,
+ "n_rows": 86430,
+ "corr": 0.9999859971778775,
+ "slope": 1.0012385065374663,
+ "intercept": -0.03366915279354808,
+ "mae_around_fit": 5.401809401277742e-05,
+ "note": "recorded score_d_star = psi_float - B_hat; slope~1 and corr~1 show the recomputed float psi reproduces the paper scoring function frame-by-frame (residual from K=2 input quantization)."
+}

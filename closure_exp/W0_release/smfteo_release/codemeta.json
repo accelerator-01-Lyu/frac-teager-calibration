@@ -1,0 +1,30 @@
+{
+ "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+ "@type": "SoftwareSourceCode",
+ "name": "SMFTEO reference implementation",
+ "version": "1.1.0",
+ "datePublished": "2026-12-28",
+ "license": "https://spdx.org/licenses/MIT",
+ "programmingLanguage": [
+  "Python",
+  "C"
+ ],
+ "runtimePlatform": [
+  "Python 3.10",
+  "Cortex-M (arm-none-eabi-gcc)"
+ ],
+ "author": [
+  {
+   "@type": "Person",
+   "givenName": "Jinze",
+   "familyName": "Fu"
+  },
+  {
+   "@type": "Person",
+   "givenName": "Haolin",
+   "familyName": "Liu"
+  }
+ ],
+ "description": "Fractional-order Teager (psi_alpha) detector with an analytic null bias law, order-resolved null scaling, dev-only Gaussian thresholding, a Q15 fixed-point path with bit-exact comparison, and the full experiment harness (E1-E9 plus the closure round).",
+ "referencePublication": "see CITATION.cff preferred-citation"
+}

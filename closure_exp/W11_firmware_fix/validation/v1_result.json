@@ -1,0 +1,48 @@
+{
+ "frames_total": 240,
+ "frames_124": {
+  "n": 124,
+  "corr_mirror_vs_transcription": 1.0,
+  "max_abs_mirror_minus_transcription_lsb": 0.0,
+  "corr_mirror_vs_golden": 0.9999997527556389,
+  "delta_std_over_golden_std": 0.001187582823858885,
+  "delta_rms": 0.001169250263752476,
+  "delta_max_abs": 0.007668034962240888,
+  "per_frame_abs_delta_over_sigma": {
+   "median": 0.0005375394319140452,
+   "p95": 0.0026947419015274357,
+   "max": 0.00904472538456565
+  },
+  "golden_psi_std": 0.8477907991906518,
+  "gate_corr": true,
+  "gate_noise": false
+ },
+ "frames_240": {
+  "n": 240,
+  "corr_mirror_vs_transcription": 1.0,
+  "max_abs_mirror_minus_transcription_lsb": 0.0,
+  "corr_mirror_vs_golden": 0.9999997538261408,
+  "delta_std_over_golden_std": 0.0012290213052945599,
+  "delta_rms": 0.0008431618170950901,
+  "delta_max_abs": 0.007668034962240888,
+  "per_frame_abs_delta_over_sigma": {
+   "median": 0.00026507598114164127,
+   "p95": 0.0019410843591898665,
+   "max": 0.012030164877509223
+  },
+  "golden_psi_std": 0.637400654132058,
+  "gate_corr": true,
+  "gate_noise": false
+ },
+ "saturation_events": {},
+ "saturation_frames": {},
+ "pass": false,
+ "mirror_psi_range": [
+  -5957.0,
+  8391.0
+ ],
+ "golden_psi_range": [
+  -2.909752182764232,
+  4.104836003712241
+ ]
+}

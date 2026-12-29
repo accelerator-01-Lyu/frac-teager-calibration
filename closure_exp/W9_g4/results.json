@@ -1,0 +1,344 @@
+{
+  "work_package": "W9",
+  "generated_utc": "2026-12-28T08:08:52Z",
+  "protocol": {
+    "fs": 16000,
+    "win": 400,
+    "hop": 160,
+    "alpha": 0.45,
+    "beta": 0.01,
+    "tau01": 67.13630283933821,
+    "tau05": 47.46899311906574,
+    "sigma0": 28.85909867070878,
+    "n_dev_null": 510,
+    "seed": 20261121,
+    "snr_definition": "power ratio SNR_dB=10 log10(P_s/P_n); voice amplitude g_s=10^{SNR/20} sqrt(P_n); noise held at reference second moment, not rescaled by mixer"
+  },
+  "g4_contam": {
+    "review_id": "R4.19",
+    "op": {
+      "alpha": 0.45,
+      "B_hat": 11.856487828913568,
+      "sigma0": 28.85909867070878,
+      "tau01": 67.13630283933821,
+      "tau05": 47.46899311906574
+    },
+    "in_world_ref": {
+      "B_ref": 2.2958130222507194,
+      "s_ref": 37.15240317724642,
+      "tau01_ref": 88.72522716914611,
+      "tau05_ref": 63.40607813830789,
+      "n_ref": 20000
+    },
+    "snr_db": -20.0,
+    "realized_snr_db_mean": -20.0,
+    "levels": [
+      {
+        "contamination": "0",
+        "contam_frac": 0.0,
+        "n_null": 20000,
+        "n_contam": 0,
+        "seeds": {
+          "null": 2026122801,
+          "target": 2026122811,
+          "contam": 2026122821
+        },
+        "far01": {
+          "value": 0.0443,
+          "ci95": [
+            0.041534795178762345,
+            0.04724022648277141
+          ],
+          "alarms": 886
+        },
+        "far05": {
+          "value": 0.0649,
+          "ci95": [
+            0.061568695641742326,
+            0.06839841413427993
+          ],
+          "alarms": 1298
+        },
+        "pd01": {
+          "value": 0.05195843325339728,
+          "ci95": [
+            0.046145501909758364,
+            0.05845873988348214
+          ],
+          "alarms": 260,
+          "n_h1": 5004
+        },
+        "pd05": {
+          "value": 0.07773780975219824,
+          "ci95": [
+            0.07063871263636667,
+            0.0854847320153359
+          ],
+          "alarms": 389,
+          "n_h1": 5004
+        },
+        "null_stats": {
+          "z_mean": 2.2958130222507194,
+          "z_sd": 37.15240317724642,
+          "z_var": 1380.3010618446697,
+          "sd_ratio_to_sigma0": 1.2873722634641782,
+          "mean_minus_B": -9.560674806662849
+        },
+        "drift": {
+          "tau01_emp": 171.01645503266408,
+          "tau05_emp": 60.448091928921386,
+          "tau01_ref_q": 171.01645503266408,
+          "tau05_ref_q": 60.448091928921386,
+          "drift01_sigma0": 0.0,
+          "drift05_sigma0": 0.0
+        }
+      },
+      {
+        "contamination": "0.1%",
+        "contam_frac": 0.001,
+        "n_null": 20000,
+        "n_contam": 20,
+        "seeds": {
+          "null": 2026122801,
+          "target": 2026122811,
+          "contam": 2026122822
+        },
+        "far01": {
+          "value": 0.0443,
+          "ci95": [
+            0.041534795178762345,
+            0.04724022648277141
+          ],
+          "alarms": 886
+        },
+        "far05": {
+          "value": 0.0649,
+          "ci95": [
+            0.061568695641742326,
+            0.06839841413427993
+          ],
+          "alarms": 1298
+        },
+        "pd01": {
+          "value": 0.05195843325339728,
+          "ci95": [
+            0.046145501909758364,
+            0.05845873988348214
+          ],
+          "alarms": 260,
+          "n_h1": 5004
+        },
+        "pd05": {
+          "value": 0.07773780975219824,
+          "ci95": [
+            0.07063871263636667,
+            0.0854847320153359
+          ],
+          "alarms": 389,
+          "n_h1": 5004
+        },
+        "null_stats": {
+          "z_mean": 2.2948061881710067,
+          "z_sd": 37.15148759667422,
+          "z_var": 1380.2330306458384,
+          "sd_ratio_to_sigma0": 1.2873405375747926,
+          "mean_minus_B": -9.561681640742561
+        },
+        "drift": {
+          "tau01_emp": 171.01645503266408,
+          "tau05_emp": 60.448091928921386,
+          "tau01_ref_q": 171.01645503266408,
+          "tau05_ref_q": 60.448091928921386,
+          "drift01_sigma0": 0.0,
+          "drift05_sigma0": 0.0
+        }
+      },
+      {
+        "contamination": "1%",
+        "contam_frac": 0.01,
+        "n_null": 20000,
+        "n_contam": 200,
+        "seeds": {
+          "null": 2026122801,
+          "target": 2026122811,
+          "contam": 2026122823
+        },
+        "far01": {
+          "value": 0.04465,
+          "ci95": [
+            0.041874017542767476,
+            0.04760086969352701
+          ],
+          "alarms": 893
+        },
+        "far05": {
+          "value": 0.06535,
+          "ci95": [
+            0.06200762408678999,
+            0.06885931285678178
+          ],
+          "alarms": 1307
+        },
+        "pd01": {
+          "value": 0.05195843325339728,
+          "ci95": [
+            0.046145501909758364,
+            0.05845873988348214
+          ],
+          "alarms": 260,
+          "n_h1": 5004
+        },
+        "pd05": {
+          "value": 0.07773780975219824,
+          "ci95": [
+            0.07063871263636667,
+            0.0854847320153359
+          ],
+          "alarms": 389,
+          "n_h1": 5004
+        },
+        "null_stats": {
+          "z_mean": 2.3391763395880094,
+          "z_sd": 37.16678262807405,
+          "z_var": 1381.3697309225072,
+          "sd_ratio_to_sigma0": 1.2878705274949336,
+          "mean_minus_B": -9.517311489325559
+        },
+        "drift": {
+          "tau01_emp": 171.14827200427177,
+          "tau05_emp": 60.77107084879006,
+          "tau01_ref_q": 171.01645503266408,
+          "tau05_ref_q": 60.448091928921386,
+          "drift01_sigma0": 0.004567605284966215,
+          "drift05_sigma0": 0.011191580289944731
+        }
+      }
+    ],
+    "monotone": {
+      "far01": true,
+      "pd05": true,
+      "far01_sequence": [
+        0.0443,
+        0.0443,
+        0.04465
+      ],
+      "pd05_sequence": [
+        0.07773780975219824,
+        0.07773780975219824,
+        0.07773780975219824
+      ]
+    },
+    "scale_check": {
+      "max_sd_ratio_to_sigma0": 1.2878705274949336,
+      "no_scale_blowup": true,
+      "max_pd05": 0.07773780975219824,
+      "pd_not_saturated": true
+    }
+  },
+  "items": [
+    {
+      "review_id": "R4.19",
+      "reviewer_ask": "Weak-target contamination of the noise-only calibration null; noise variance=1, voice scaled by 10^{-SNR/20}.",
+      "what_was_done": "G4 contamination sweep, 0 / 0.1% / 1% contaminated null frames, -20 dB weak target, frozen dev-calibrated operating point.",
+      "metric": "FAR@1% @ 0 contamination",
+      "value": 0.0443,
+      "ci95": [
+        0.041534795178762345,
+        0.04724022648277141
+      ],
+      "n_frames": 20000,
+      "evidence_file": "g4_contam.levels[0.000].far01",
+      "verdict": "resolved"
+    },
+    {
+      "review_id": "R4.19",
+      "reviewer_ask": "Weak-target contamination of the noise-only calibration null; noise variance=1, voice scaled by 10^{-SNR/20}.",
+      "what_was_done": "G4 contamination sweep, 0 / 0.1% / 1% contaminated null frames, -20 dB weak target, frozen dev-calibrated operating point.",
+      "metric": "Pd@5% @ 0 contamination",
+      "value": 0.07773780975219824,
+      "ci95": [
+        0.07063871263636667,
+        0.0854847320153359
+      ],
+      "n_frames": 5004,
+      "evidence_file": "g4_contam.levels[0.000].pd05",
+      "verdict": "resolved"
+    },
+    {
+      "review_id": "R4.19",
+      "reviewer_ask": "Weak-target contamination of the noise-only calibration null; noise variance=1, voice scaled by 10^{-SNR/20}.",
+      "what_was_done": "G4 contamination sweep, 0 / 0.1% / 1% contaminated null frames, -20 dB weak target, frozen dev-calibrated operating point.",
+      "metric": "FAR@1% @ 0.1% contamination",
+      "value": 0.0443,
+      "ci95": [
+        0.041534795178762345,
+        0.04724022648277141
+      ],
+      "n_frames": 20000,
+      "evidence_file": "g4_contam.levels[0.001].far01",
+      "verdict": "resolved"
+    },
+    {
+      "review_id": "R4.19",
+      "reviewer_ask": "Weak-target contamination of the noise-only calibration null; noise variance=1, voice scaled by 10^{-SNR/20}.",
+      "what_was_done": "G4 contamination sweep, 0 / 0.1% / 1% contaminated null frames, -20 dB weak target, frozen dev-calibrated operating point.",
+      "metric": "Pd@5% @ 0.1% contamination",
+      "value": 0.07773780975219824,
+      "ci95": [
+        0.07063871263636667,
+        0.0854847320153359
+      ],
+      "n_frames": 5004,
+      "evidence_file": "g4_contam.levels[0.001].pd05",
+      "verdict": "resolved"
+    },
+    {
+      "review_id": "R4.19",
+      "reviewer_ask": "Weak-target contamination of the noise-only calibration null; noise variance=1, voice scaled by 10^{-SNR/20}.",
+      "what_was_done": "G4 contamination sweep, 0 / 0.1% / 1% contaminated null frames, -20 dB weak target, frozen dev-calibrated operating point.",
+      "metric": "FAR@1% @ 1% contamination",
+      "value": 0.04465,
+      "ci95": [
+        0.041874017542767476,
+        0.04760086969352701
+      ],
+      "n_frames": 20000,
+      "evidence_file": "g4_contam.levels[0.010].far01",
+      "verdict": "resolved"
+    },
+    {
+      "review_id": "R4.19",
+      "reviewer_ask": "Weak-target contamination of the noise-only calibration null; noise variance=1, voice scaled by 10^{-SNR/20}.",
+      "what_was_done": "G4 contamination sweep, 0 / 0.1% / 1% contaminated null frames, -20 dB weak target, frozen dev-calibrated operating point.",
+      "metric": "Pd@5% @ 1% contamination",
+      "value": 0.07773780975219824,
+      "ci95": [
+        0.07063871263636667,
+        0.0854847320153359
+      ],
+      "n_frames": 5004,
+      "evidence_file": "g4_contam.levels[0.010].pd05",
+      "verdict": "resolved"
+    }
+  ],
+  "artifacts": [
+    "results.csv"
+  ],
+  "superseded": {
+    "note": "Old v1 run: noise scaled to meet SNR, FAR=0.0 / Pd=1.0 / 294.182 sigma0 drift, a scale-mismatch artifact; old v3 fixed2 readings (0.0665/0.0666/0.0669 sigma0, FAR 1.1%/6.6%, Pd 1.4%/5.5%) have no resolution and are superseded.",
+    "old_values": [
+      "294.182312602593 sigma0",
+      "Pd=1.0",
+      "FAR=0.0",
+      "0.0665222532 sigma0",
+      "0.0666203765 sigma0",
+      "0.0668704866 sigma0",
+      "1.1%",
+      "6.6%",
+      "1.4%",
+      "5.5%",
+      "dev-quantile FAR 1.0%/6.8%"
+    ]
+  },
+  "not_done": []
+}

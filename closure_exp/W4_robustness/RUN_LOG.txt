@@ -1,0 +1,51 @@
+W4 ROBUSTNESS RUN LOG — 2026-12-28
+====================================
+
+Machine      : LAPTOP-1O4KUTOC (Windows, 20 logical cores, 16 GB)
+Interpreter  : D:\新建文件夹 (3)\python.exe
+               numpy 2.2.6 / scipy 1.15.3 / pandas 2.3.3 / soundfile 0.14.0
+Seed         : 20261228 (condition pairing, draws, recalibration);
+               shared frozen calibration seed 20261121 (510 dev null segments, read-only)
+Protocol     : fs=16000, win=25 ms, hop=10 ms, alpha=0.45, beta=0.01,
+               tau=67.1363028, B_hat=11.8564878, sigma0=28.8590987
+Parallelism  : 3 top-level hidden background jobs (Start-Process -WindowStyle Hidden),
+               each mp.Pool(2) workers; OMP/OPENBLAS/MKL threads pinned to 1
+               (shared module w4_common sets the env defaults).
+Memory guard : launcher waits until FreePhysicalMemory >= 1.5 GB; observed free 3.2-3.5 GB.
+
+Commands (working dir: D:\SCI_Agent_Workspace\15_Closure_Exp\W4_robustness\scripts)
+-----------------------------------------------------------------------------
+  & "D:\新建文件夹 (3)\python.exe" run_impulsive.py
+  & "D:\新建文件夹 (3)\python.exe" run_device.py
+  & "D:\新建文件夹 (3)\python.exe" run_frame_len.py
+  & "D:\新建文件夹 (3)\python.exe" reduce.py
+
+Wall-clock
+----------
+  run_impulsive.py : start 15:27:09, finish 15:32:13, elapsed 291.0 s, 30 conditions
+  run_device.py    : start 15:27:10, finish 15:35:53, elapsed 511.7 s, 42 conditions
+  run_frame_len.py : start 15:36:59, finish 15:38:18, elapsed  67.6 s,  7 settings
+                     (first frame_len run 99.4 s was superseded after the
+                      envelope-bandwidth estimator was restricted to the
+                      0-200 Hz modulation band; its raw json was deleted.)
+  reduce.py        : assembles results.json / results.csv, self-check PASS.
+
+Inputs (read-only)
+------------------
+  Speech : E:\SCI_Datasets\SMFTEO\LibriSpeech\LibriSpeech\test-clean (dev-clean for recal)
+  Noise  : MS-SNSD train + DEMAND, 14 canonical classes (shared inventory.json)
+  Shared : D:\SCI_Agent_Workspace\15_Closure_Exp\shared\smfteo_shared.py
+           (calibration.json, dev_pool.npz, inventory.json)
+
+Outputs
+-------
+  results\impulsive_raw.json   30 impulsive conditions (deployed + recalibrated)
+  results\device_raw.json      42 device-axis conditions (deployed + recalibrated)
+  results\frame_len_raw.json   7 frame-length settings + Eq.(9) envelope sides
+  results.json                 merged authoritative numbers
+  results.csv                  158 rows = 79 conditions x 2 stages
+  REPORT.md / PATCH.md / manifest.json
+
+Error logs
+----------
+  results\logs\*.err.log : all empty (no traceback).

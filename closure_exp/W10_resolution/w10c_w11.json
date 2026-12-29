@@ -1,0 +1,131 @@
+{
+ "input": "D:\\SCI_Agent_Workspace\\13_SMFTEO_Manuscript\\audit\\revA\\rev_g1_recal_a020.csv",
+ "n_rows": 1020,
+ "arms": {
+  "noise_recal": {
+   "k": 362,
+   "n": 10200,
+   "far": 0.035490196078431374,
+   "cells": 340,
+   "rules": [
+    "quantile"
+   ],
+   "n_dev_null": [
+    30
+   ],
+   "far_cell_mean": 0.035490196078431374,
+   "far_cell_sd": 0.047781886948727495,
+   "tau_mean": 7.1280448938676155,
+   "tau_sd": 7.559576532220518,
+   "tau_cv": 1.0605399720088964,
+   "B_mean": 1.7430774376601657,
+   "B_sd": 2.557913742518018,
+   "sigma_mean": 3.8931344617070964,
+   "sigma_sd": 3.435748404807639,
+   "cluster_ci": [
+    0.030294117647058822,
+    0.04059068627450981
+   ],
+   "cluster_halfwidth": 0.005148284313725495,
+   "wilson_iid": [
+    0.03207098502374928,
+    0.03925915684076517
+   ],
+   "wilson_halfwidth": 0.0035940859085079463,
+   "cells_at_zero": 0.48823529411764705,
+   "cells_at_full": 0.0
+  },
+  "same_family": {
+   "k": 285,
+   "n": 10200,
+   "far": 0.027941176470588237,
+   "cells": 340,
+   "rules": [
+    "gaussian"
+   ],
+   "n_dev_null": [
+    30
+   ],
+   "far_cell_mean": 0.027941176470588237,
+   "far_cell_sd": 0.09586848683926903,
+   "tau_mean": 9.056785078347437,
+   "tau_sd": 7.9927459972634605,
+   "tau_cv": 0.8825147034097305,
+   "B_mean": 4.9162211045611475,
+   "B_sd": 4.6175958660101974,
+   "sigma_mean": 3.8931344617070964,
+   "sigma_sd": 3.435748404807639,
+   "cluster_ci": [
+    0.01842892156862745,
+    0.038237745098039226
+   ],
+   "cluster_halfwidth": 0.009904411764705887,
+   "wilson_iid": [
+    0.024916279710298084,
+    0.03132150692491446
+   ],
+   "wilson_halfwidth": 0.00320261360730819,
+   "cells_at_zero": 0.7441176470588236,
+   "cells_at_full": 0.0
+  },
+  "transfer_uncal": {
+   "k": 288,
+   "n": 10200,
+   "far": 0.02823529411764706,
+   "cells": 340,
+   "rules": [
+    "gaussian"
+   ],
+   "n_dev_null": [
+    30
+   ],
+   "far_cell_mean": 0.028235294117647056,
+   "far_cell_sd": 0.042072149280477214,
+   "tau_mean": 1.837028024816788,
+   "tau_sd": 0.9694190044624934,
+   "tau_cv": 0.527710514682636,
+   "B_mean": 6.176552224669826,
+   "B_sd": 3.214812486656159,
+   "sigma_mean": 0.7896617893289926,
+   "sigma_sd": 0.41671282927201386,
+   "cluster_ci": [
+    0.023823529411764705,
+    0.03284313725490196
+   ],
+   "cluster_halfwidth": 0.004509803921568628,
+   "wilson_iid": [
+    0.02519401823782053,
+    0.03163178223749469
+   ],
+   "wilson_halfwidth": 0.0032188819998370793,
+   "cells_at_zero": 0.5647058823529412,
+   "cells_at_full": 0.0
+  }
+ },
+ "notes": [],
+ "dkw": {
+  "radius_persisted_0p01355": 0.01355,
+  "radius_recomputed_n10200_delta005": 0.013447208789234716,
+  "radius_n54400_delta005": 0.005822812210735323,
+  "n_total_frames": 10200
+ },
+ "W11": {
+  "resolution_floor_1_over_31": 0.03225806451612903,
+  "transfer_far": 0.02823529411764706,
+  "recal_far": 0.035490196078431374,
+  "same_family_far": 0.027941176470588237,
+  "transfer_minus_floor_pp": -0.4022770398481972,
+  "recal_minus_floor_pp": 0.3232131562302343,
+  "recal_minus_transfer_pp": 0.7254901960784315,
+  "tau_sd_ratio_recal_over_transfer": 7.798048622341606,
+  "n_dev_null_per_cell": [
+   30
+  ],
+  "rule_transfer": [
+   "gaussian"
+  ],
+  "rule_recal": [
+   "quantile"
+  ]
+ }
+}

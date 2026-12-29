@@ -1,0 +1,24 @@
+{
+ "psd_estimate": {
+  "stage": "O1 Welch PSD + moments M(q) on dev null",
+  "wall_sec": 0.017316,
+  "n_null_frames": 510,
+  "psd_bins": 129,
+  "note": "one-time deployment; dev-only, not repeated per frame"
+ },
+ "alpha_sweep": {
+  "stage": "O2 151-point alpha grid sweep",
+  "grid_points": 151,
+  "wall_sec": 5.800964,
+  "per_point_us_median": 38259.30000311928,
+  "per_point_us_p95": 46925.750000809785,
+  "per_point_us_mean": 38412.87947001764,
+  "mults_per_point": 24745,
+  "mults_sweep_total": 3736495,
+  "note": "one-time deployment; online path runs one fixed alpha"
+ },
+ "online": {
+  "per_frame_mults": 24745,
+  "note": "see cost.json for host \u00b5s/frame and peak memory"
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "n_frames": 628580,
+  "fft_clamp_events": 7329202,
+  "mult_clamp_events": 108,
+  "out_clamp_events": 0,
+  "fft_clamp_frames": 158435,
+  "mult_clamp_frames": 26,
+  "out_clamp_frames": 0,
+  "fft_max_ratio": 2.414258,
+  "mult_max_ratio": 2.015687,
+  "out_max_ratio": 0.000000,
+  "psi_min": -615,
+  "psi_max": 12488,
+  "decision_disagree_sat_vs_nosat": 0,
+  "b_hat_slot_q15": 0,
+  "tau_slot_q15": 0
+}

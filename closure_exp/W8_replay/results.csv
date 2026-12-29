@@ -1,0 +1,7 @@
+source,arm,far,ci95_lo,ci95_hi,n_h0,abs_diff_nominal,dkw_radius,within_nominal_eps,evidence
+persisted_a020_replay,transfer_uncal,0.028235,0.025194,0.031632,10200,0.018235,0.013545,False,audit/revA/rev_g1_summary_a020.json#arm_pooled[transfer_uncal]
+persisted_a020_replay,noise_recal,0.035490,0.032071,0.039259,10200,0.025490,0.013545,False,audit/revA/rev_g1_summary_a020.json#arm_pooled[noise_recal]
+persisted_a020_replay,same_family,0.027941,0.024916,0.031322,10200,0.017941,0.013545,False,audit/revA/rev_g1_summary_a020.json#arm_pooled[same_family]
+supplementary_20k,transferred,0.068050,0.064642,0.071624,20000,0.058050,0.009653,False,W8_replay/audit_probe/replay_raw.json#arms.transferred
+supplementary_20k,recalibrated,0.021600,0.019675,0.023709,20000,0.011600,0.009653,False,W8_replay/audit_probe/replay_raw.json#arms.recalibrated
+supplementary_20k,same_family,0.006200,0.005203,0.007387,20000,0.003800,0.009653,True,W8_replay/audit_probe/replay_raw.json#arms.same_family

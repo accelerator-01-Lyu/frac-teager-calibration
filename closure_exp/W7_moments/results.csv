@@ -1,0 +1,13 @@
+﻿key,family,metric,arm,n_samples,value_new,value_new_text,value_old,value_old_text,delta,tol,match,landing,evidence
+r47.moment.gaussian,gaussian,moment_mu4_over_sigma4,moment_batch,10000,2.995319,2.9953,2.9953,2.9953,1.9e-05,0.0005,True,sections/sec6_experiments.tex:L1089;sections/sec7_envelope.tex:L200,W7_moments/work/recap_gaussian.json
+r47.moment.laplace,laplace,moment_mu4_over_sigma4,moment_batch,10000,5.953895,5.9539,5.9539,5.9539,5e-06,0.0005,True,sections/sec6_experiments.tex:L1093;sections/sec7_envelope.tex:L201,W7_moments/work/recap_laplace.json
+r47.moment.compound_gauss,compound_gauss,moment_mu4_over_sigma4,moment_batch,10000,12.563005,12.5630,12.563,12.5630,5e-06,0.0005,True,sections/sec6_experiments.tex:L1097;sections/sec7_envelope.tex:L202,W7_moments/work/recap_compound_gauss.json
+r47.bias.gaussian,gaussian,bias_residual_alpha06,big_pool,20000,0.000372,+0.04%,-0.0032,-0.32%,0.003572,0.0005,False,sections/sec6_experiments.tex:L1105-L1107,W7_moments/work/recap_gaussian.json
+r47.bias.laplace,laplace,bias_residual_alpha06,big_pool,20000,-0.000971,-0.10%,-0.0033,-0.33%,0.002329,0.0005,False,sections/sec6_experiments.tex:L1105-L1107,W7_moments/work/recap_laplace.json
+r47.bias.compound_gauss,compound_gauss,bias_residual_alpha06,big_pool,20000,-0.000602,-0.06%,0.0059,+0.59%,0.006502,0.0005,False,sections/sec6_experiments.tex:L1105-L1107,W7_moments/work/recap_compound_gauss.json
+r47.auc.gaussian,gaussian,auc,main,2000,0.807543,0.8075,0.8077,0.8077,0.000157,0.0005,True,sections/sec6_experiments.tex:L1089;sections/sec5_theory.tex:L144;sections/sec7_envelope.tex:L197,W7_moments/work/recap_gaussian.json
+r47.auc.laplace,laplace,auc,main,2000,0.726726,0.7267,0.727,0.7270,0.000274,0.0005,True,sections/sec6_experiments.tex:L1093;sections/sec5_theory.tex:L144;sections/sec7_envelope.tex:L198,W7_moments/work/recap_laplace.json
+r47.auc.compound_gauss,compound_gauss,auc,main,2000,0.815822,0.8158,0.8163,0.8163,0.000478,0.0005,True,sections/sec6_experiments.tex:L1097;sections/sec5_theory.tex:L144;sections/sec7_envelope.tex:L199,W7_moments/work/recap_compound_gauss.json
+r47.far01_big.gaussian,gaussian,far01,big,10000,0.0125,+1.25%,0.0128,1.28%,0.0003,0.0005,True,sections/sec6_experiments.tex:L1102,W7_moments/work/recap_gaussian.json
+r47.far01_big.laplace,laplace,far01,big,10000,0.0089,+0.89%,0.0089,0.89%,0.0,0.0005,True,sections/sec6_experiments.tex:L1102,W7_moments/work/recap_laplace.json
+r47.far01_big.compound_gauss,compound_gauss,far01,big,10000,0.0082,+0.82%,0.008,0.80%,0.0002,0.0005,True,sections/sec6_experiments.tex:L1102,W7_moments/work/recap_compound_gauss.json

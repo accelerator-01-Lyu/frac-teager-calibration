@@ -1,0 +1,21 @@
+{
+ "n_frames": 1000,
+ "ins": {
+  "median": 1056912.0,
+  "min": 1056912,
+  "max": 1056913,
+  "p95": 1056913.0,
+  "mean": 1056912.066
+ },
+ "hist": {
+  "ALU": 580379000,
+  "LDR_STR": 303777066,
+  "MUL": 90880000,
+  "BRANCH": 66674000,
+  "BITOP": 3201000,
+  "DIVIDE": 12001000,
+  "OTHER": 0
+ },
+ "mismatch_frames": 0,
+ "elf": "D:\\SCI_Agent_Workspace\\15_Closure_Exp\\W11_firmware_fix\\work\\build\\firmware_v7_Os.elf"
+}

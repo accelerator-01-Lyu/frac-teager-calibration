@@ -1,0 +1,19 @@
+{
+ "n_frames": 240,
+ "fwd_vs_numpy_max_abs": 6.206335383118183e-17,
+ "roundtrip_max_abs": 1.1957467920563633e-15,
+ "v0a_true_tables": {
+  "max_abs_diff": 4.235367702989548e-15,
+  "max_abs_over_psi_std": 6.644749539450671e-15,
+  "rms": 4.218912626261937e-16,
+  "pass_1e-6_rel": true
+ },
+ "v0b_quant_tables": {
+  "max_abs_diff": 0.0006164800979795437,
+  "max_abs_over_psi_std": 0.0009671783265095616,
+  "rms": 0.0001220466093182367
+ },
+ "psi_std": 0.6374006541320579,
+ "exp_ma": 4,
+ "exp_m2a": 6
+}

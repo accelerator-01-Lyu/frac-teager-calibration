@@ -1,0 +1,482 @@
+{
+ "work_package": "W7",
+ "issue": "R4.7",
+ "title": "Fourth-moment (kurtosis) consistency, n=10,000",
+ "protocol": {
+  "interpreter": "D:\\新建文件夹 (3)\\python.exe",
+  "python": "3.10.11",
+  "platform": "Windows-10-10.0.22621-SP0",
+  "fs_hz": 512.0,
+  "n_record": 2048,
+  "edge_frac": 0.1,
+  "alpha_provenance_body": 0.6,
+  "alpha_deploy": 0.45,
+  "deployed_op_point": {
+   "alpha": 0.45,
+   "B_hat": 11.856487828913568,
+   "sigma0": 28.85909867070878,
+   "tau": 67.13630283933821,
+   "beta": 0.01
+  },
+  "seeds": {
+   "score": 20261120,
+   "kurtosis": 20261121
+  },
+  "arms": {
+   "main": {
+    "n_dev": 2000,
+    "n_test": 2000
+   },
+   "big": {
+    "n_dev": 10000,
+    "n_test": 10000
+   }
+  },
+  "n_moment_batch": 10000,
+  "n_bias_pool": 20000,
+  "tone": {
+   "f0_hz": 20.0,
+   "amplitude": 1.0
+  },
+  "families": [
+   "gaussian",
+   "laplace",
+   "compound_gauss"
+  ],
+  "threshold_rule": "own-family dev empirical 99%/95% quantile",
+  "bias_law": "B(a)=2 sin^2(pi a/2) M(a), white discrete one-sided moment"
+ },
+ "r47": {
+  "readings": [
+   {
+    "key": "r47.moment.gaussian",
+    "family": "gaussian",
+    "family_label": "Gaussian",
+    "metric": "moment_mu4_over_sigma4",
+    "arm": "moment_batch",
+    "n_samples": 10000,
+    "value_new": 2.9953190970353187,
+    "value_new_text": "2.9953",
+    "value_old": 2.9953,
+    "value_old_text": "2.9953",
+    "delta": 1.9e-05,
+    "tol": 0.0005,
+    "match": true,
+    "body_decimal_places": 4,
+    "scale": "ratio",
+    "landing": [
+     "sections/sec6_experiments.tex:L1089",
+     "sections/sec7_envelope.tex:L200"
+    ],
+    "evidence": "W7_moments/work/recap_gaussian.json",
+    "aux": {
+     "ci95": [
+      2.993297809312969,
+      2.997676547359576
+     ],
+     "n": 10000
+    }
+   },
+   {
+    "key": "r47.moment.laplace",
+    "family": "laplace",
+    "family_label": "Laplace",
+    "metric": "moment_mu4_over_sigma4",
+    "arm": "moment_batch",
+    "n_samples": 10000,
+    "value_new": 5.95389472683812,
+    "value_new_text": "5.9539",
+    "value_old": 5.9539,
+    "value_old_text": "5.9539",
+    "delta": 5e-06,
+    "tol": 0.0005,
+    "match": true,
+    "body_decimal_places": 4,
+    "scale": "ratio",
+    "landing": [
+     "sections/sec6_experiments.tex:L1093",
+     "sections/sec7_envelope.tex:L201"
+    ],
+    "evidence": "W7_moments/work/recap_laplace.json",
+    "aux": {
+     "ci95": [
+      5.939826131956241,
+      5.967876525171773
+     ],
+     "n": 10000
+    }
+   },
+   {
+    "key": "r47.moment.compound_gauss",
+    "family": "compound_gauss",
+    "family_label": "compound-Gaussian",
+    "metric": "moment_mu4_over_sigma4",
+    "arm": "moment_batch",
+    "n_samples": 10000,
+    "value_new": 12.563004657568182,
+    "value_new_text": "12.5630",
+    "value_old": 12.563,
+    "value_old_text": "12.5630",
+    "delta": 5e-06,
+    "tol": 0.0005,
+    "match": true,
+    "body_decimal_places": 4,
+    "scale": "ratio",
+    "landing": [
+     "sections/sec6_experiments.tex:L1097",
+     "sections/sec7_envelope.tex:L202"
+    ],
+    "evidence": "W7_moments/work/recap_compound_gauss.json",
+    "aux": {
+     "ci95": [
+      12.528632683042497,
+      12.591287545702405
+     ],
+     "n": 10000
+    }
+   },
+   {
+    "key": "r47.bias.gaussian",
+    "family": "gaussian",
+    "family_label": "Gaussian",
+    "metric": "bias_residual_alpha06",
+    "arm": "big_pool",
+    "n_samples": 20000,
+    "value_new": 0.00037201047242289425,
+    "value_new_text": "+0.04%",
+    "value_old": -0.0032,
+    "value_old_text": "-0.32%",
+    "delta": 0.003572,
+    "tol": 0.0005,
+    "match": false,
+    "body_decimal_places": 2,
+    "scale": "percent",
+    "landing": [
+     "sections/sec6_experiments.tex:L1105-L1107"
+    ],
+    "evidence": "W7_moments/work/recap_gaussian.json",
+    "aux": {
+     "E_psi_pooled": 4191.678224178717,
+     "B_analytic": 4190.119455860434,
+     "n": 20000,
+     "bias_test_only": 0.0005020432045839794
+    }
+   },
+   {
+    "key": "r47.bias.laplace",
+    "family": "laplace",
+    "family_label": "Laplace",
+    "metric": "bias_residual_alpha06",
+    "arm": "big_pool",
+    "n_samples": 20000,
+    "value_new": -0.0009708876685781399,
+    "value_new_text": "-0.10%",
+    "value_old": -0.0033,
+    "value_old_text": "-0.33%",
+    "delta": 0.002329,
+    "tol": 0.0005,
+    "match": false,
+    "body_decimal_places": 2,
+    "scale": "percent",
+    "landing": [
+     "sections/sec6_experiments.tex:L1105-L1107"
+    ],
+    "evidence": "W7_moments/work/recap_laplace.json",
+    "aux": {
+     "E_psi_pooled": 4186.05132055087,
+     "B_analytic": 4190.119455860434,
+     "n": 20000,
+     "bias_test_only": -0.0016316714728392945
+    }
+   },
+   {
+    "key": "r47.bias.compound_gauss",
+    "family": "compound_gauss",
+    "family_label": "compound-Gaussian",
+    "metric": "bias_residual_alpha06",
+    "arm": "big_pool",
+    "n_samples": 20000,
+    "value_new": -0.0006024164188062925,
+    "value_new_text": "-0.06%",
+    "value_old": 0.0059,
+    "value_old_text": "+0.59%",
+    "delta": 0.006502,
+    "tol": 0.0005,
+    "match": false,
+    "body_decimal_places": 2,
+    "scale": "percent",
+    "landing": [
+     "sections/sec6_experiments.tex:L1105-L1107"
+    ],
+    "evidence": "W7_moments/work/recap_compound_gauss.json",
+    "aux": {
+     "E_psi_pooled": 4187.595259103464,
+     "B_analytic": 4190.119455860434,
+     "n": 20000,
+     "bias_test_only": -0.0004145798716608748
+    }
+   },
+   {
+    "key": "r47.auc.gaussian",
+    "family": "gaussian",
+    "family_label": "Gaussian",
+    "metric": "auc",
+    "arm": "main",
+    "n_samples": 2000,
+    "value_new": 0.80754275,
+    "value_new_text": "0.8075",
+    "value_old": 0.8077,
+    "value_old_text": "0.8077",
+    "delta": 0.000157,
+    "tol": 0.0005,
+    "match": true,
+    "body_decimal_places": 4,
+    "scale": "ratio",
+    "landing": [
+     "sections/sec6_experiments.tex:L1089",
+     "sections/sec5_theory.tex:L144",
+     "sections/sec7_envelope.tex:L197"
+    ],
+    "evidence": "W7_moments/work/recap_gaussian.json",
+    "aux": {
+     "n_dev": 2000,
+     "n_test": 2000,
+     "auc": 0.80754275,
+     "far01": 0.0175,
+     "far01_lo": 0.012609752959581211,
+     "far01_hi": 0.024240197666827872
+    }
+   },
+   {
+    "key": "r47.auc.laplace",
+    "family": "laplace",
+    "family_label": "Laplace",
+    "metric": "auc",
+    "arm": "main",
+    "n_samples": 2000,
+    "value_new": 0.7267255,
+    "value_new_text": "0.7267",
+    "value_old": 0.727,
+    "value_old_text": "0.7270",
+    "delta": 0.000274,
+    "tol": 0.0005,
+    "match": true,
+    "body_decimal_places": 4,
+    "scale": "ratio",
+    "landing": [
+     "sections/sec6_experiments.tex:L1093",
+     "sections/sec5_theory.tex:L144",
+     "sections/sec7_envelope.tex:L198"
+    ],
+    "evidence": "W7_moments/work/recap_laplace.json",
+    "aux": {
+     "n_dev": 2000,
+     "n_test": 2000,
+     "auc": 0.7267255,
+     "far01": 0.0145,
+     "far01_lo": 0.010114677346790278,
+     "far01_hi": 0.02074677556330632
+    }
+   },
+   {
+    "key": "r47.auc.compound_gauss",
+    "family": "compound_gauss",
+    "family_label": "compound-Gaussian",
+    "metric": "auc",
+    "arm": "main",
+    "n_samples": 2000,
+    "value_new": 0.81582225,
+    "value_new_text": "0.8158",
+    "value_old": 0.8163,
+    "value_old_text": "0.8163",
+    "delta": 0.000478,
+    "tol": 0.0005,
+    "match": true,
+    "body_decimal_places": 4,
+    "scale": "ratio",
+    "landing": [
+     "sections/sec6_experiments.tex:L1097",
+     "sections/sec5_theory.tex:L144",
+     "sections/sec7_envelope.tex:L199"
+    ],
+    "evidence": "W7_moments/work/recap_compound_gauss.json",
+    "aux": {
+     "n_dev": 2000,
+     "n_test": 2000,
+     "auc": 0.81582225,
+     "far01": 0.0105,
+     "far01_lo": 0.006877887380873444,
+     "far01_hi": 0.015998901907473176
+    }
+   },
+   {
+    "key": "r47.far01_big.gaussian",
+    "family": "gaussian",
+    "family_label": "Gaussian",
+    "metric": "far01",
+    "arm": "big",
+    "n_samples": 10000,
+    "value_new": 0.0125,
+    "value_new_text": "+1.25%",
+    "value_old": 0.0128,
+    "value_old_text": "1.28%",
+    "delta": 0.0003,
+    "tol": 0.0005,
+    "match": true,
+    "body_decimal_places": 2,
+    "scale": "percent",
+    "landing": [
+     "sections/sec6_experiments.tex:L1102"
+    ],
+    "evidence": "W7_moments/work/recap_gaussian.json",
+    "aux": {
+     "n_dev": 10000,
+     "n_test": 10000,
+     "auc": 0.80621784,
+     "far01": 0.0125,
+     "far01_lo": 0.010502016506099209,
+     "far01_hi": 0.014872381905310471
+    }
+   },
+   {
+    "key": "r47.far01_big.laplace",
+    "family": "laplace",
+    "family_label": "Laplace",
+    "metric": "far01",
+    "arm": "big",
+    "n_samples": 10000,
+    "value_new": 0.0089,
+    "value_new_text": "+0.89%",
+    "value_old": 0.0089,
+    "value_old_text": "0.89%",
+    "delta": 0.0,
+    "tol": 0.0005,
+    "match": true,
+    "body_decimal_places": 2,
+    "scale": "percent",
+    "landing": [
+     "sections/sec6_experiments.tex:L1102"
+    ],
+    "evidence": "W7_moments/work/recap_laplace.json",
+    "aux": {
+     "n_dev": 10000,
+     "n_test": 10000,
+     "auc": 0.73658077,
+     "far01": 0.0089,
+     "far01_lo": 0.007238518896069928,
+     "far01_hi": 0.010938644303608623
+    }
+   },
+   {
+    "key": "r47.far01_big.compound_gauss",
+    "family": "compound_gauss",
+    "family_label": "compound-Gaussian",
+    "metric": "far01",
+    "arm": "big",
+    "n_samples": 10000,
+    "value_new": 0.0082,
+    "value_new_text": "+0.82%",
+    "value_old": 0.008,
+    "value_old_text": "0.80%",
+    "delta": 0.0002,
+    "tol": 0.0005,
+    "match": true,
+    "body_decimal_places": 2,
+    "scale": "percent",
+    "landing": [
+     "sections/sec6_experiments.tex:L1102"
+    ],
+    "evidence": "W7_moments/work/recap_compound_gauss.json",
+    "aux": {
+     "n_dev": 10000,
+     "n_test": 10000,
+     "auc": 0.79794415,
+     "far01": 0.0082,
+     "far01_lo": 0.006611596600786796,
+     "far01_hi": 0.010166104196610706
+    }
+   }
+  ]
+ },
+ "aux_main_set_rows": [
+  {
+   "family": "gaussian",
+   "arm": "main",
+   "n_dev": 2000,
+   "n_test": 2000,
+   "far01": 0.0175,
+   "far05": 0.049,
+   "pd01": 0.157,
+   "pd05": 0.327,
+   "auc": 0.80754275,
+   "auc_alpha045": 0.95257
+  },
+  {
+   "family": "gaussian",
+   "arm": "big",
+   "n_dev": 10000,
+   "n_test": 10000,
+   "far01": 0.0125,
+   "far05": 0.0541,
+   "pd01": 0.1343,
+   "pd05": 0.3346,
+   "auc": 0.80621784,
+   "auc_alpha045": 0.95388596
+  },
+  {
+   "family": "laplace",
+   "arm": "main",
+   "n_dev": 2000,
+   "n_test": 2000,
+   "far01": 0.0145,
+   "far05": 0.0505,
+   "pd01": 0.074,
+   "pd05": 0.202,
+   "auc": 0.7267255,
+   "auc_alpha045": 0.874159
+  },
+  {
+   "family": "laplace",
+   "arm": "big",
+   "n_dev": 10000,
+   "n_test": 10000,
+   "far01": 0.0089,
+   "far05": 0.048,
+   "pd01": 0.0539,
+   "pd05": 0.1963,
+   "auc": 0.73658077,
+   "auc_alpha045": 0.8807648
+  },
+  {
+   "family": "compound_gauss",
+   "arm": "main",
+   "n_dev": 2000,
+   "n_test": 2000,
+   "far01": 0.0105,
+   "far05": 0.057,
+   "pd01": 0.143,
+   "pd05": 0.38,
+   "auc": 0.81582225,
+   "auc_alpha045": 0.9533015
+  },
+  {
+   "family": "compound_gauss",
+   "arm": "big",
+   "n_dev": 10000,
+   "n_test": 10000,
+   "far01": 0.0082,
+   "far05": 0.0491,
+   "pd01": 0.1481,
+   "pd05": 0.3375,
+   "auc": 0.79794415,
+   "auc_alpha045": 0.94714571
+  }
+ ],
+ "summary": {
+  "readings_total": 12,
+  "readings_match": 9,
+  "readings_mismatch": 3,
+  "tol": 0.0005,
+  "verdict_raw": "REWORK"
+ }
+}

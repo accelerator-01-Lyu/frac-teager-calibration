@@ -1,0 +1,61 @@
+{
+ "q15": {
+  "lsb_normalized": 3.0517578125e-05,
+  "q": 3.0517578125e-05
+ },
+ "bound_rounding": {
+  "analytic_worst_case_lsb": 0.5,
+  "analytic_worst_case_normalized": 1.52587890625e-05,
+  "mc_n": 1000000,
+  "mc_max_abs_lsb": 0.5,
+  "mc_mean_abs_lsb": 0.2500777545166016,
+  "mc_p999_abs_lsb": 0.49957275390625,
+  "mc_max_abs_normalized": 1.52587890625e-05
+ },
+ "bound_accumulated_quantization": {
+  "analytic_worst_case_lsb": 0.5,
+  "analytic_worst_case_normalized": 1.52587890625e-05,
+  "analytic_rms_lsb": 0.03227486121839514,
+  "analytic_rms_normalized": 9.849505987059063e-07,
+  "mc_n": 1000000,
+  "mc_N_interior": 240,
+  "mc_max_abs_lsb": 0.09115379563502843,
+  "mc_mean_abs_lsb": 0.014897561447562758,
+  "mc_std_lsb": 0.018669306286519485,
+  "mc_p999_abs_lsb": 0.06122788545011215
+ },
+ "bound_saturation": {
+  "pool_frames_measured": 628580,
+  "target_frames": 493050,
+  "coverage": 1.2748808437278167,
+  "output": {
+   "clamp_events": 0,
+   "clamp_frames": 0,
+   "max_pre_clamp_ratio": 0.0,
+   "measured_max_abs_psi_over_32767": 0.38111514633625293,
+   "analytic_loose_bound": "|psi| <= 2 normalized (term <= 2, mean over N=240)",
+   "clamp_frame_fraction": 0.0
+  },
+  "fft_internal": {
+   "clamp_events": 7329202,
+   "clamp_frames": 158435,
+   "clamp_frame_fraction": 0.2520522447421171,
+   "max_pre_clamp_ratio": 2.414258
+  },
+  "mult_internal": {
+   "clamp_events": 108,
+   "clamp_frames": 26,
+   "clamp_frame_fraction": 4.136307232174107e-05,
+   "max_pre_clamp_ratio": 2.015687
+  },
+  "decision_disagree_sat_vs_nosat": 0
+ },
+ "existing_cor10": {
+  "abs_delta_far": 2.7055e-06,
+  "z": 2.32635,
+  "phi_z": 0.0266521,
+  "cv": 1.0,
+  "p": 0.01,
+  "note": "Existing Cor.10 folds PSD bias + fixed-point rounding into two relative channels each set to q; the three bounds above split out rounding, accumulation, saturation explicitly."
+ }
+}

@@ -1,0 +1,48 @@
+W7 · R4.7 四阶矩样本集 · 运行日志
+====================================
+
+环境
+----
+- 机器/系统: Windows-10-10.0.22621-SP0 (本机 LAPTOP-1O4KUTOC)
+- 解释器: D:\新建文件夹 (3)\python.exe  (Python 3.10.11)
+- 依赖: numpy 2.2.6, scipy 1.15.3, pandas 2.3.3
+- 协议层: D:\SCI_Agent_Workspace\15_Closure_Exp\shared\smfteo_shared.py
+  部署操作点 alpha=0.45, B_hat=11.8565, sigma0=28.8591, tau=67.1363, beta=0.01
+- 只读引用: 12_SMFTEO_Proof\numerics\adversarial_common.py (FS/N/seed/解析锚点)
+
+步骤
+----
+1. 提取正文读数: sections\sec6_experiments.tex L1086-1107 (R4.7/P7 行),
+   交叉落点 sec5_theory.tex:L144, sec7_envelope.tex:L197-202.
+2. 三族并发回放 (scripts\launcher.py -> scripts\run_w7_worker.py --family <fam>):
+   - 隐藏窗口进程 3 个 (CREATE_NO_WINDOW), 各自写 work\worker_<fam>.log
+   - 进程: gaussian pid 1948, laplace pid 11144, compound_gauss pid 8376
+   - 启动 15:36:52; 结束 15:37:33; 全部 rc=0; 无残留 worker 进程
+   - 单进程耗时: gaussian 36.70s, laplace 38.56s, compound_gauss 41.45s
+   - 单进程峰值内存约 0.5 GB (原始记录批 3x10000x2048 float64 + ψ 数组), 未超 1.2 GB 上限
+3. 聚合: scripts\build_results.py -> results.json / results.csv / manifest.json
+
+协议参数
+--------
+- FS=512.0 Hz, N=2048 记录, 端部截边 0.10; P7 行正文顺序 alpha=0.6
+- 种子: 打分流 20261120, 矩批量流 20261121; 测试音 f0=20 Hz, 幅度 1.0
+- 主臂 n_dev=n_test=2000 (正文 AUC 口径复放); 大臂 n_dev=n_test=10000 (闭环整组)
+- 矩批量 10000 记录, 200 次重采样 bootstrap 95% CI
+- 偏差残差: 大臂 dev+test 空集合并池 20000 记录; B_ana(0.6)=4190.1195
+- 阈值: 各族自有 dev 经验 99%/95% 分位
+
+输出
+----
+- W7_moments\results.json            (r47.readings[0..11] + aux_main_set_rows)
+- W7_moments\results.csv             (12 行, 新旧值/差值/判定/落点)
+- W7_moments\manifest.json           (协议/样本量/证据清单/闸门自检)
+- W7_moments\REPORT.md               (12 读数定义与新旧对照)
+- W7_moments\PATCH.md                (三项偏差残差替换句/表行)
+- W7_moments\gates_result.md         (G2 自判)
+- W7_moments\work\recap_<fam>.json   (三族原始复算明细)
+- W7_moments\work\worker_<fam>.log   (三进程各自运行日志)
+
+复核结论
+--------
+- 12 读数: 9 PASS / 3 REWORK (三项偏差残差, 旧 n=200 MC 口径; 见 REPORT §4 与 PATCH.md)
+- 未触碰 submission\source.zip, submission\*.pdf, SM\build_sm3.ps1; 未改任何 tex 源文件。

@@ -1,0 +1,144 @@
+{
+  "files": [
+    {
+      "file": "configs/protocol.json",
+      "size_bytes": 291,
+      "sha256": "e729a129b84290dc92c6fd24841c85325a16aaf575d1bf6d0a569c421efd7c0a"
+    },
+    {
+      "file": "DATA_LICENSE.md",
+      "size_bytes": 1001,
+      "sha256": "c55f833578264974a77e8aaa924071410073ebfdc6c5cc72babc6b083deef8aa"
+    },
+    {
+      "file": "LICENSE",
+      "size_bytes": 1097,
+      "sha256": "fb49a3668eadc29c9f4e557badc8f4b8de5dc5cdd0da389a1af5e4fcb7477030"
+    },
+    {
+      "file": "README.md",
+      "size_bytes": 2324,
+      "sha256": "525098365024367930c65b1817e5c4115b83a476258f4d7892e726444b8d506f"
+    },
+    {
+      "file": "requirements.txt",
+      "size_bytes": 56,
+      "sha256": "3de4a82c0402a006dac0e6943a130566e658135ac8c3f0aa15bc4d0d537a7f90"
+    },
+    {
+      "file": "scripts/e0_e0_harness.py",
+      "size_bytes": 14494,
+      "sha256": "bed92773cdb60f531794a6c0700d8a81634754967e1b3357a8eaa32296cb55ac"
+    },
+    {
+      "file": "scripts/e0_run_e0_v2.py",
+      "size_bytes": 22189,
+      "sha256": "60e896c20e3ddd5ac33ad3dce564a2d52ef033a8949574bf53280094f5f7978e"
+    },
+    {
+      "file": "scripts/e1_run_e1_v2.py",
+      "size_bytes": 33390,
+      "sha256": "fae7ee616f0c78c37543b888dd55d411121d4e25d9397518d1c2636dfcc1c39d"
+    },
+    {
+      "file": "scripts/e2_run_e2_v2.py",
+      "size_bytes": 25848,
+      "sha256": "587ee9c1078ab0632423f445e5c1195ff7cbcae26814969402c78bee400863d2"
+    },
+    {
+      "file": "scripts/e6_dfrft.py",
+      "size_bytes": 7851,
+      "sha256": "0b674320bf82986d81d7c88f0c8da74546d125b4b7804ad476e6c9ccb3a69ac9"
+    },
+    {
+      "file": "scripts/e6_run_e6_v2.py",
+      "size_bytes": 18536,
+      "sha256": "d3ff9efba5bb1aff6955897cb02a395b39a8da7fb579069f96f8cc41f077a899"
+    },
+    {
+      "file": "scripts/e9_fixed_point.py",
+      "size_bytes": 21070,
+      "sha256": "2a51fc2066cee444461bfa9b377e165da4c7db5d2d550b5ab3099c2063b2f79f"
+    },
+    {
+      "file": "scripts/e9_run_e9.py",
+      "size_bytes": 38006,
+      "sha256": "226afa40783fa684f26616dd98bc7b487d9df70d11a71bc66208c59763e37d87"
+    },
+    {
+      "file": "scripts/make_firmware_tables.py",
+      "size_bytes": 4483,
+      "sha256": "c0cc8fb006539713a2ae575f5799a0d19e5417eeb2111e39c53c768cb42c2888"
+    },
+    {
+      "file": "src/core/__init__.py",
+      "size_bytes": 405,
+      "sha256": "48bd5d619ac9d626bcd67cbf9ce34db0fd35eb5d8cc7933dd62ed44f1313ba5a"
+    },
+    {
+      "file": "src/core/baselines.py",
+      "size_bytes": 15289,
+      "sha256": "7fd7cadf4f42533654504bb4d3187ef193f002ab40c4fa924da4412a708cc382"
+    },
+    {
+      "file": "src/core/io_utils.py",
+      "size_bytes": 3591,
+      "sha256": "94aba00fe86b67fb6961130561df54dd0b31d28e90229224389baf56c39f6fd6"
+    },
+    {
+      "file": "src/core/metrics.py",
+      "size_bytes": 5842,
+      "sha256": "5516bc01ccd5c95f67ea9dd191bce0f1b4abef23cd6e5c33e2562bf287d2a986"
+    },
+    {
+      "file": "src/core/smfteo_core.py",
+      "size_bytes": 14153,
+      "sha256": "e2a3a113a440031a3c20fdd4d811cb30f50623de7e2414d4425d60a05c793a7b"
+    },
+    {
+      "file": "src/core/synth.py",
+      "size_bytes": 4864,
+      "sha256": "911de5f5d4dee38db05b5c185ab343f9551904ea8fdb7552f4aa0e02d436d171"
+    },
+    {
+      "file": "src/core/theory_v2.py",
+      "size_bytes": 19706,
+      "sha256": "2adbdcf82cc3b9824383cb65dbfbc2261549922d647019c091b41422f3b5b27a"
+    },
+    {
+      "file": "src/firmware/build.ps1",
+      "size_bytes": 6969,
+      "sha256": "4560087e709a1220283af3f138c73b846dc39f4e941e1b3ec9faba260b942094"
+    },
+    {
+      "file": "src/firmware/ftq_detector.c",
+      "size_bytes": 7120,
+      "sha256": "4ee5515e3cded2f7e53c95095cf37225317817ddff08437a894af89dbcc601dc"
+    },
+    {
+      "file": "src/firmware/ftq_fixed.h",
+      "size_bytes": 3314,
+      "sha256": "06133c125466717ce228eab70f4e2354e11c1ac48e1839b2f4e106a71db3c356"
+    },
+    {
+      "file": "src/firmware/ftq_tables.c",
+      "size_bytes": 23480,
+      "sha256": "90f372761e36e7b85ed90393bcdb4eee9a2e9f8c40bdba9e2446cc6333376bfc"
+    },
+    {
+      "file": "src/firmware/fw.ld",
+      "size_bytes": 634,
+      "sha256": "89ef435a874b43d884157231469afb9431229bc4c1a1acfeb95f59e9f825a708"
+    },
+    {
+      "file": "src/firmware/Makefile",
+      "size_bytes": 998,
+      "sha256": "b577f92da3b7b96397c035880d2c25e59890c36315d413bd1fa1dcd9f103e195"
+    },
+    {
+      "file": "src/firmware/README.md",
+      "size_bytes": 2997,
+      "sha256": "8c82ca4925cc5e54e3acef05a8bc4ee5e51e6f5f33abef498131a9cf1c8a6bb8"
+    }
+  ]
+}

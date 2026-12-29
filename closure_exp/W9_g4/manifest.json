@@ -1,0 +1,148 @@
+{
+  "work_package": "W9",
+  "review_id": "R4.19",
+  "generated_utc": "2026-12-28T08:11:53Z",
+  "machine": "LAPTOP-1O4KUTOC, Windows 11 64-bit",
+  "interpreter": "W9_g4/py310/python.exe (CPython 3.10.11)",
+  "seeds": {
+    "null_pool": 2026122801,
+    "target_pool": 2026122811,
+    "contam": {
+      "0": 2026122821,
+      "0.001": 2026122822,
+      "0.01": 2026122823
+    },
+    "calibration": 20261121
+  },
+  "protocol": {
+    "fs": 16000,
+    "win": 400,
+    "hop": 160,
+    "alpha": 0.45,
+    "n_null_per_level": 20000,
+    "n_h1": 5004,
+    "snr_db": -20.0
+  },
+  "files": [
+    {
+      "path": "results.json",
+      "bytes": 10629,
+      "sha256": "afd6c20137efa6d3c82449e2217d70032d7e662fda314ef9543ae70206901cf5"
+    },
+    {
+      "path": "results.csv",
+      "bytes": 525,
+      "sha256": "d9f4591af03213d5a32ec28c8d9e2e9cf72b4ab4065e4a850afbb3ca69e8e26f"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 9994,
+      "sha256": "99043212314e88838e6911ab23555d689ba807f13702dee694c3e3bd61c3c6be"
+    },
+    {
+      "path": "PATCH.md",
+      "bytes": 10945,
+      "sha256": "137566ad80e2d8964ccc5df3e6a1104d1ee1fdfdeede105410a2e9025709e79a"
+    },
+    {
+      "path": "RUN_LOG.txt",
+      "bytes": 2816,
+      "sha256": "a39e3b172f4dd5e28f29e8048e56b552018bb338b6e3d3d69998f0c125f6997f"
+    },
+    {
+      "path": "gates_result.md",
+      "bytes": 2571,
+      "sha256": "c950bb795c8c3d0eed1f5c8e45178b4d8c97716a8388c91fc152a3b1e086067b"
+    },
+    {
+      "path": "scripts/setup_pools.py",
+      "bytes": 1403,
+      "sha256": "06492da4926a71401d3d4e14f43c869454f4a2dbd3bcf4cf86ba22009783b5c5"
+    },
+    {
+      "path": "scripts/run_level.py",
+      "bytes": 4542,
+      "sha256": "0e33e10cd82d4c7fff26e69d45ebb95de5660a3a47d7b345b4356cf8729517b5"
+    },
+    {
+      "path": "scripts/w9_common.py",
+      "bytes": 3055,
+      "sha256": "88bba6dd3e27a9efef690b566436bd1855b18b8e7fdf1db7b3044f274485f5d1"
+    },
+    {
+      "path": "scripts/merge.py",
+      "bytes": 7265,
+      "sha256": "120034ccbd27909e99aa71a9b5b5273f99129364c14fc36e59f9140f1a028238"
+    },
+    {
+      "path": "scripts/scan_old.py",
+      "bytes": 1157,
+      "sha256": "fb8e4355a91ed414a7d38ec802c14634fd5c38be94a29999d4e354f0cebc3692"
+    },
+    {
+      "path": "scripts/build_manifest.py",
+      "bytes": 1931,
+      "sha256": "4dc9da413e023783a43d8c3b63c76bd1b77b176f9e79d24a3c2e9973a570b73f"
+    },
+    {
+      "path": "scripts/validate.py",
+      "bytes": 932,
+      "sha256": "4048dcac08854c9d3dab5167e04060e4ded0a2fb9d8061435c3a78b60f33e8e1"
+    },
+    {
+      "path": "scripts/check_manifest.py",
+      "bytes": 557,
+      "sha256": "9666894260e41a4e96cca2ec3e48870b9edf1668905053fe7438fc92354c11d3"
+    },
+    {
+      "path": "scripts/copy_py310.py",
+      "bytes": 672,
+      "sha256": "0a78ee0dd3e5cb8ab23a2e77d20fb64958a13395e78889c45ee335ea8153f93a"
+    },
+    {
+      "path": "scripts/probe_mixer.py",
+      "bytes": 2179,
+      "sha256": "b67c03bc44c9e6d96ca3628740189e7d6f813d3c608a2718894ce3192789d476"
+    },
+    {
+      "path": "scripts/probe_clean.py",
+      "bytes": 1424,
+      "sha256": "b67725f6cbd641c504343368ef9b1851a65852c57476ffa89fe99474ebd86200"
+    },
+    {
+      "path": "results/logs/part_c000.json",
+      "bytes": 2007,
+      "sha256": "f55ecbd18cec558a5fd0b4719f25e271447a082da9b358dda455385a9efbe198"
+    },
+    {
+      "path": "results/logs/part_c001.json",
+      "bytes": 2010,
+      "sha256": "1aa11321fef7d53c38f84fa620d7fec66243c436376d592e51e8a82fbce70226"
+    },
+    {
+      "path": "results/logs/part_c010.json",
+      "bytes": 2044,
+      "sha256": "b64d60d861f3c17c02bd5770349be11d7fed4b895bc5596da9879ea97ec244c2"
+    },
+    {
+      "path": "results/logs/pools_meta.json",
+      "bytes": 152,
+      "sha256": "7fcb55920f6dd00e40acb5267874cc1470ef7085234b626a9aa3d6d7d9791f31"
+    },
+    {
+      "path": "results/logs/launcher.log",
+      "bytes": 645,
+      "sha256": "c160b47320538e008be89700e7ce1af5498ba8ca64f69cc795c1149012cad406"
+    },
+    {
+      "path": "results/logs/probe_mixer.json",
+      "bytes": 462,
+      "sha256": "057aada3f225acc73341cd92bc937608dcb2ef637e120f87652590c2f7c8b435"
+    },
+    {
+      "path": "results/logs/probe_clean.json",
+      "bytes": 241,
+      "sha256": "73735481a5827583772ffc650155ec888c980a66b658d04a8e3005984e7040fc"
+    }
+  ]
+}

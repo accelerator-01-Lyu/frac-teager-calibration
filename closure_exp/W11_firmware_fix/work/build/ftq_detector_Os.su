@@ -1,0 +1,5 @@
+D:\SCI_Agent_Workspace\15_Closure_Exp\W11_firmware_fix\c_impl\ftq_detector.c:25:13:r4_16	232	static
+D:\SCI_Agent_Workspace\15_Closure_Exp\W11_firmware_fix\c_impl\ftq_detector.c:76:13:r5_25	304	static
+D:\SCI_Agent_Workspace\15_Closure_Exp\W11_firmware_fix\c_impl\ftq_detector.c:151:13:frac	56	static
+D:\SCI_Agent_Workspace\15_Closure_Exp\W11_firmware_fix\c_impl\ftq_detector.c:169:13:inv_mixed	3440	static
+D:\SCI_Agent_Workspace\15_Closure_Exp\W11_firmware_fix\c_impl\ftq_detector.c:195:5:ftq_detect_frame	12864	static

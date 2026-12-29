@@ -1,0 +1,22 @@
+{
+ "n_frames": 628580,
+ "alpha": 0.2,
+ "dt": 6.25e-05,
+ "edge_frac": 0.2,
+ "qscale": 8192.0,
+ "win": 400,
+ "dequant_note": "fr = q_int16 / 8192.0 (same input the firmware sees)",
+ "score_stats": {
+  "min": -1.1714905903632806,
+  "max": 13.31076207852429,
+  "mean": 0.037830668996133944,
+  "std": 0.10340029736023136,
+  "n_finite": 628580
+ },
+ "validation": {
+  "n_check": 24,
+  "batch_vs_core_psi_alpha_max_abs_diff": 5.551115123125783e-17,
+  "saved_vs_core_psi_alpha_max_abs_diff": 5.551115123125783e-17
+ },
+ "elapsed_sec": 25.7
+}

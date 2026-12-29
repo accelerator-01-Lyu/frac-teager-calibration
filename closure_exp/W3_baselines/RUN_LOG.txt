@@ -1,0 +1,70 @@
+W3_baselines · RUN LOG
+======================
+Date: 2026-12-28 (UTC+8)
+Machine: LAPTOP-1O4KUTOC (Windows)
+Interpreter: D:\新建文件夹 (3)\python.exe  (CPython 3.10.11, NumPy 2.2.6, SciPy)
+Env: OMP_NUM_THREADS=1; OPENBLAS/MKL/NUMEXPR/BLIS threads=1; single process ≤ ~1.2 GB.
+
+Protocol
+--------
+Shared layer: D:\SCI_Agent_Workspace\15_Closure_Exp\shared\smfteo_shared.py
+Op point (frozen): alpha=0.45, B_hat=11.8564878, sigma0=28.8590987, tau=67.1363028
+Frame: 400 samples, hop 160, fs 16000; SNR grid -5/0/5/10/15 dB.
+Frame pool: E4 test-clean 2,620 utterance cells; 471,550 frames; pooled 235,775 per arm.
+
+Commands executed (in order)
+----------------------------
+1. python probe.py                                   # shared-layer smoke check
+2. python run_w3.py --out scores_smoke.npz           # 20-utterance smoke
+3. python compute_metrics.py --scores scores_smoke.npz
+4. python run_w3.py --out scores.npz                 # full pool, background PID 9192
+   -> done utt=2620 frames=471550, exit 0, elapsed 901.9s
+5. python bench_cost.py   (hidden Start-Process PID 7072)  # 24,000-frame timing/mem/storage
+6. python bench_offline.py (hidden Start-Process PID 20140) # offline PSD + 151-point sweep
+7. python assemble.py                                # results.json/csv/manifest.json
+
+Timing / resource notes
+-----------------------
+- Scoring full pool: 901.9 s wall, single process, WS ~187 MB.
+- Cost bench pool: 24,000 real frames; batch 32; warm-up 320 frames.
+- Offline PSD: 17.32 ms (129 Welch bands, 510 dev-null frames).
+- Offline alpha sweep: 5.801 s, 151 points, median 38.26 ms/pt, p95 46.93 ms/pt,
+  total sweep multiplies 3,736,495.
+- Peak memory: tracemalloc peak increment (kB); psutil RSS unavailable on host -> null.
+
+Retries / fixes
+---------------
+- R1: npz object-array load needed allow_pickle=True (fixed in compute_metrics).
+- R2: n_frames counted 2-D frame array .size instead of .shape[0] (fixed in run_w3).
+- R3: DETECTORS/GLRT_FS duplicated; centralized in w3_core (fixed).
+- R4: offline psd_bins mistakenly read alpha-grid size (151); corrected to Welch band
+  count (129); bench_offline re-run.
+- R5: CA-CFAR local mean vectorized via cumsum; OS-CFAR keeps reference-window sort.
+- R6: teo/dstar FFT path aligned to batch_psi (1 forward + 2 inverse FFT, two multiplier
+  sets); integer multiply count corrected from 17,830 to 24,745; cost and offline benches
+  re-run in a second parallel pass (timing re-measured on the same 24,000-frame pool).
+
+Gate self-check (G8)
+--------------------
+- Rival rows populated: energy, teo_a1, glrt_220/500/1000, ca_cfar, os_cfar, hf;
+  plus proposed dstar. All required columns non-empty (results.json#cost_table).
+- per-frame multiplies: integer in every row; zero "O(" strings in results.json/grep.
+- Timing N=24,000 >= 20,000; median + p95 reported.
+- CFAR: CA + OS both implemented on ordered temporal streams, dev-null calibrated,
+  scored on same test pool; AUC/FAR/Pd recorded.
+- PSD estimate column populated per detector; 151-point sweep separated as staged
+  deployment cost (offline.json), not amortized per frame.
+- Verdict: PASS for the W3 measurement scope; body-table insertion is handled in PATCH.md.
+
+Artifacts
+---------
+results.json, results.csv, cost.json, offline.json, scores.npz,
+w3_core.py, run_w3.py, compute_metrics.py, bench_cost.py, bench_offline.py,
+assemble.py, manifest.json, REPORT.md, PATCH.md, RUN_LOG.txt.
+Intermediate: scores_smoke.npz (smoke only, not used in final results).
+
+Read-only / untouched
+---------------------
+D:\SCI_Agent_Workspace\13_SMFTEO_Manuscript\** (read-only)
+D:\SCI_Agent_Workspace\12_SMFTEO_Proof\** (read-only)
+submission\source.zip, submission\*.pdf, SM\build_sm3.ps1: not touched.

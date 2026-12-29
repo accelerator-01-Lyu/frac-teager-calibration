@@ -1,0 +1,62 @@
+W9 R4.19 G4 污染实验重做 · 运行日志
+=====================================
+
+机器: LAPTOP-1O4KUTOC, Windows 11 Home China 64-bit, 20 逻辑核 / 16 GB
+解释器: D:\SCI_Agent_Workspace\15_Closure_Exp\W9_g4\py310\python.exe
+        (Python 3.10.11, numpy 2.2.6 / scipy 1.15.3 / pandas 2.3.3 / soundfile 0.14.0;
+         原始解释器 D:\新建文件夹 (3)\python.exe 因非 ASCII 路径无法被 Start-Process 启动,
+         经 Python shutil 复制到 ASCII 路径, 依赖版本不变)
+工作目录: D:\SCI_Agent_Workspace\15_Closure_Exp\W9_g4
+时间基准: Asia/Shanghai (UTC+8)
+
+固定种子
+--------
+共享干净 null 池 seed: 2026122801 (n_null=20000)
+共享 H1 弱目标池 seed: 2026122811 (n_h1=5004)
+污染替换 seed: 0 档 2026122821 / 0.1% 档 2026122822 / 1% 档 2026122823
+部署操作点标定种子: 20261121 (shared/calibration.json, dev null 510 段)
+
+命令行
+------
+1) 建共享池 (隐藏后台进程, 串行):
+   py310\python.exe scripts\setup_pools.py --n-null 20000 --n-h1 5000 \
+       --null-seed 2026122801 --target-seed 2026122811 --out results\logs\pools.npz
+
+2) 三档并行 (三个隐藏后台进程, 同一共享池, 配对设计):
+   py310\python.exe scripts\run_level.py --pools results\logs\pools.npz \
+       --contam 0.0    --contam-seed 2026122821 --out results\logs\part_c000.json
+   py310\python.exe scripts\run_level.py --pools results\logs\pools.npz \
+       --contam 0.001  --contam-seed 2026122822 --out results\logs\part_c001.json
+   py310\python.exe scripts\run_level.py --pools results\logs\pools.npz \
+       --contam 0.01   --contam-seed 2026122823 --out results\logs\part_c010.json
+
+3) 合并落盘:
+   py310\python.exe scripts\merge.py
+
+调度 (run_all.ps1)
+------------------
+16:02:49  free physical memory 6635 MB; 启动 setup pid=14776
+16:03:23  setup 退出; 启动 part_c000 pid=9176 / part_c001 pid=8372 / part_c010 pid=13344
+16:03:38  三档全部退出; alive=0, 工作集 0 MB
+握手探活: 每 15 s 一次; 并发进程峰值 3 (建池 1); 单进程工作集约 90-95 MB; 无可见窗口.
+线程数: OMP/OPENBLAS/MKL/NUMEXPR/BLIS 均由 shared 层钉 1.
+
+单档墙钟 (part JSON wall_s)
+---------------------------
+part_c000  : 2.61 s
+part_c001  : 2.47 s
+part_c010  : 2.53 s
+setup_pools: 约 34 s (含音频读取与帧构造)
+
+产物
+----
+results\logs\pools.npz, pools_meta.json
+results\logs\part_c000.json, part_c001.json, part_c010.json
+results.json, results.csv
+scripts\setup_pools.py, run_level.py, w9_common.py, merge.py, scan_old.py,
+build_manifest.py, validate.py, check_manifest.py, copy_py310.py
+
+探针 (非交付物, 定位用)
+----------------------
+scripts\probe_mixer.py  -> results\logs\probe_mixer.json  (两种 mixer 朝向对照)
+scripts\probe_clean.py  -> results\logs\probe_clean.json  (纯语音帧告警率对照)

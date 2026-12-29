@@ -1,0 +1,113 @@
+{
+ "n_frames": 1000,
+ "instruction_stats": {
+  "n": 1000,
+  "median": 516164.0,
+  "mean": 516184.519,
+  "p25": 516164.0,
+  "p75": 516165.0,
+  "iqr": 1.0,
+  "p95": 516301.1,
+  "p99": 516500.39,
+  "min": 516164,
+  "max": 516909
+ },
+ "instruction_by_tag": {
+  "frozen": {
+   "n": 240,
+   "median": 516164.0,
+   "mean": 516233.5833333333,
+   "p25": 516164.0,
+   "p75": 516265.5,
+   "iqr": 101.5,
+   "p95": 516462.55,
+   "p99": 516717.59,
+   "min": 516164,
+   "max": 516909
+  },
+  "real": {
+   "n": 760,
+   "median": 516164.0,
+   "mean": 516169.025,
+   "p25": 516164.0,
+   "p75": 516164.0,
+   "iqr": 0.0,
+   "p95": 516190.0,
+   "p99": 516271.23,
+   "min": 516164,
+   "max": 516449
+  }
+ },
+ "opcode_histogram_total": {
+  "ALU": 231380248,
+  "LDR_STR": 173502000,
+  "MUL": 25232000,
+  "BRANCH": 67865271,
+  "BITOP": 18177000,
+  "DIVIDE": 28000,
+  "OTHER": 0
+ },
+ "opcode_histogram_share": {
+  "ALU": 0.448251041019694,
+  "LDR_STR": 0.3361239898014067,
+  "MUL": 0.048881744940514185,
+  "BRANCH": 0.1314748282871304,
+  "BITOP": 0.035214151782804626,
+  "DIVIDE": 5.424416845015842e-05,
+  "OTHER": 0.0
+ },
+ "opcode_histogram_per_frame": {
+  "ALU": 231380.248,
+  "LDR_STR": 173502.0,
+  "MUL": 25232.0,
+  "BRANCH": 67865.271,
+  "BITOP": 18177.0,
+  "DIVIDE": 28.0,
+  "OTHER": 0.0
+ },
+ "cycle_model": {
+  "tag": "MODELED",
+  "issue_table_lo": {
+   "ALU": 1,
+   "LDR_STR": 1,
+   "MUL": 1,
+   "BRANCH": 1,
+   "BITOP": 1,
+   "DIVIDE": 1,
+   "OTHER": 1
+  },
+  "issue_table_hi": {
+   "ALU": 1,
+   "LDR_STR": 1,
+   "MUL": 2,
+   "BRANCH": 3,
+   "BITOP": 1,
+   "DIVIDE": 2,
+   "OTHER": 1
+  },
+  "load_use_pairs_per_frame": 32790,
+  "cycles_per_frame_lo_model": 516184.51900000003,
+  "cycles_per_frame_hi_model": 709965.061,
+  "note": "Cortex-M4 ARMv7E-M Thumb-2 issue model; no FPU in binary. Cycles are a modelled envelope, not an on-device reading."
+ },
+ "equivalence": {
+  "tag": "EXECUTED vs Python Q15 mirror",
+  "mirror_match_frames": 1000,
+  "psi_mismatch_frames": 0,
+  "abs_err_lsb": 0,
+  "n": 1000
+ },
+ "comparison_to_old_model": {
+  "old_analytical_instr_per_frame": 402325,
+  "measured_median_instr_per_frame": 516164.0,
+  "ratio_median_to_old": 1.282952836637047,
+  "old_cycle_envelope": [
+   402329,
+   600487
+  ],
+  "new_model_cycle_envelope": [
+   516184.5,
+   709965.1
+  ]
+ }
+}

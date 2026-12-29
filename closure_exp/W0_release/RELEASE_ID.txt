@@ -1,0 +1,4 @@
+release_id=sha256:a1420fd3366290ecdafb85daf545874a69322d189b3e80198649faa6c834678f
+archive=smfteo_release.zip
+bytes=427938
+files=76

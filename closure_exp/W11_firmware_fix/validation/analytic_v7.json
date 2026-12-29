@@ -1,0 +1,81 @@
+{
+ "a_rom_ram": {
+  "rom_table_bits": 39712,
+  "rom_table_bytes": 4964,
+  "rom_total_bits": 39728,
+  "ram_frame_bits": 6400,
+  "ram_fft_bits": 25600,
+  "ram_deriv_bits": 25600,
+  "ram_psi_acc_bits": 25600,
+  "ram_kahan_bits": 192,
+  "ram_total_bits": 83392,
+  "ram_total_bytes": 10424,
+  "rom_vs_measured_relation": "analytic table bits (2,482 entries x 16 bit = 39,712 bit = 4,964 B) equal the measured .rodata at -Os exactly (0 B excluded); -O2 .rodata 4,968 B = 4,964 + 4 B constant-pool/alignment pad."
+ },
+ "b_sm_decomposition": {
+  "rom": {
+   "total_entries": 2482,
+   "FTQ_W16_entries": 32,
+   "FTQ_W16_bits": 512,
+   "FTQ_W25_entries": 50,
+   "FTQ_W25_bits": 800,
+   "FTQ_W400_entries": 800,
+   "FTQ_W400_bits": 12800,
+   "FTQ_MA_entries": 800,
+   "FTQ_MA_bits": 12800,
+   "FTQ_M2A_entries": 800,
+   "FTQ_M2A_bits": 12800,
+   "block_exponent_bits": 16,
+   "window_table_bits": 0,
+   "total_bits": 39728,
+   "total_bytes": 4964,
+   "measured_rodata_Os_B": 4964,
+   "measured_rodata_O2_B": 4968,
+   "relation": "analytic table bits (2,482 entries x 16 bit = 39,712 bit = 4,964 B) equal the measured .rodata at -Os exactly (0 B excluded); -O2 .rodata 4,968 B = 4,964 + 4 B constant-pool/alignment pad."
+  },
+  "mult": {
+   "forward_r5_25pt": 16000,
+   "forward_r4_16pt": 6400,
+   "forward_interstage": 1600,
+   "inverse_r4_16pt": 12800,
+   "inverse_r5_25pt": 32000,
+   "inverse_interstage": 3200,
+   "frac_table_mult": 3200,
+   "psi_terms": 480,
+   "spectrum_normalization": 800,
+   "core_total": 76480,
+   "modulo_magic_mults": 14400,
+   "executed_MUL_total": 90880,
+   "note": "each complex product = 4 real multiplies (2 per component); the 12,001 %25 modulo sites compile to multiply-by-reciprocal sequences (~14,400 MUL opcodes), closing the gap to the measured 90,880."
+  },
+  "ram": {
+   "frame_input_B": 800,
+   "spectrum_X_Q30_B": 3200,
+   "frac_workspace_B": 3200,
+   "inverse_output_deriv_B": 3200,
+   "da_B": 1600,
+   "d2a_B": 1600,
+   "forward_transient_y_B": 3200,
+   "inverse_transient_g_B": 3200,
+   "radix_scratch_B": 328,
+   "measured_chain_peak_B": 16304,
+   "fp_convention_ram_B": 10424,
+   "note": "measured chain peak 16.3 KB = persistent buffers (12.8 KB in detect) + transient mixed-radix workspaces (y/g/scratch ~6.6 KB transient); fp-convention analytic RAM 10.4 KB counts only persistent buffers."
+  }
+ },
+ "c_cycles": {
+  "instructions_per_frame": 1056912,
+  "multiplies_per_frame": 90880,
+  "cortex_m7": {
+   "assumption": "1 DSP multiply per cycle, 1 IPC otherwise",
+   "cycles_per_frame": "1.06M - 1.15M (modelled)",
+   "at_216MHz_ms": "4.9 - 5.3 ms",
+   "real_time": "within the 25 ms frame / 10 ms hop budget"
+  },
+  "cortex_a53": {
+   "assumption": "0.5 IPC SIMD issue",
+   "cycles_per_frame": "~2.1M (modelled)",
+   "at_1.2GHz_ms": "~1.7 - 1.8 ms"
+  }
+ }
+}

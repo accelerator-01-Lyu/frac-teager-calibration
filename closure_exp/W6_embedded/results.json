@@ -1,0 +1,256 @@
+{
+ "work_package": "W6_embedded",
+ "generated": "2026-12-28T16:18:12.310383+08:00",
+ "platform": {
+  "python": "3.10.11",
+  "machine": "AMD64"
+ },
+ "frame_pool": {
+  "n_frames_emitted": 628580,
+  "n_target": 26200,
+  "n_key_hit": 628580,
+  "n_missing_in_replay": 0,
+  "n_extra_in_replay": 0,
+  "missing_sample": [],
+  "extra_sample": [],
+  "n_utterances": 2620,
+  "headroom_K": 2,
+  "qscale": 8192.0,
+  "snr_grid": [
+   -5.0,
+   0.0,
+   10.0,
+   5.0,
+   15.0
+  ],
+  "elapsed_sec": 100.68,
+  "note": "H1/H0 even_pick RNG sequence replicated from run_e4_v2 score_utterance_cell; frames.csv is the recorded target."
+ },
+ "iss": {
+  "n_frames": 1000,
+  "frame_pool": "240 frozen v4 frames + 760 stratified regenerated real frames",
+  "instruction_stats": {
+   "n": 1000,
+   "median": 516164.0,
+   "mean": 516184.519,
+   "p25": 516164.0,
+   "p75": 516165.0,
+   "iqr": 1.0,
+   "p95": 516301.1,
+   "p99": 516500.39,
+   "min": 516164,
+   "max": 516909
+  },
+  "instruction_by_tag": {
+   "frozen": {
+    "n": 240,
+    "median": 516164.0,
+    "mean": 516233.5833333333,
+    "p25": 516164.0,
+    "p75": 516265.5,
+    "iqr": 101.5,
+    "p95": 516462.55,
+    "p99": 516717.59,
+    "min": 516164,
+    "max": 516909
+   },
+   "real": {
+    "n": 760,
+    "median": 516164.0,
+    "mean": 516169.025,
+    "p25": 516164.0,
+    "p75": 516164.0,
+    "iqr": 0.0,
+    "p95": 516190.0,
+    "p99": 516271.23,
+    "min": 516164,
+    "max": 516449
+   }
+  },
+  "opcode_histogram_per_frame": {
+   "ALU": 231380.248,
+   "LDR_STR": 173502.0,
+   "MUL": 25232.0,
+   "BRANCH": 67865.271,
+   "BITOP": 18177.0,
+   "DIVIDE": 28.0,
+   "OTHER": 0.0
+  },
+  "opcode_histogram_share": {
+   "ALU": 0.448251041019694,
+   "LDR_STR": 0.3361239898014067,
+   "MUL": 0.048881744940514185,
+   "BRANCH": 0.1314748282871304,
+   "BITOP": 0.035214151782804626,
+   "DIVIDE": 5.424416845015842e-05,
+   "OTHER": 0.0
+  },
+  "cycle_model": {
+   "tag": "MODELED",
+   "issue_table_lo": {
+    "ALU": 1,
+    "LDR_STR": 1,
+    "MUL": 1,
+    "BRANCH": 1,
+    "BITOP": 1,
+    "DIVIDE": 1,
+    "OTHER": 1
+   },
+   "issue_table_hi": {
+    "ALU": 1,
+    "LDR_STR": 1,
+    "MUL": 2,
+    "BRANCH": 3,
+    "BITOP": 1,
+    "DIVIDE": 2,
+    "OTHER": 1
+   },
+   "load_use_pairs_per_frame": 32790,
+   "cycles_per_frame_lo_model": 516184.51900000003,
+   "cycles_per_frame_hi_model": 709965.061,
+   "note": "Cortex-M4 ARMv7E-M Thumb-2 issue model; no FPU in binary. Cycles are a modelled envelope, not an on-device reading."
+  },
+  "equivalence": {
+   "tag": "EXECUTED vs Python Q15 mirror",
+   "mirror_match_frames": 1000,
+   "psi_mismatch_frames": 0,
+   "abs_err_lsb": 0,
+   "n": 1000
+  },
+  "footprint": {
+   "toolchain": "arm-none-eabi-gcc.exe (xPack GNU Arm Embedded GCC x86_64) 15.2.1 20251203",
+   "flash_os_bytes": 6764,
+   "flash_o2_bytes": 6912,
+   "text_os_bytes": 844,
+   "text_o2_bytes": 992,
+   "rodata_bytes": 5920,
+   "static_ram_bytes": 0,
+   "stack_per_function_os": {
+    "ftq_fft.constprop": 80,
+    "ftq_frac_deriv": 2088,
+    "ftq_detect_frame": 4136
+   },
+   "chain_stack_upper_bound_os_bytes": 6304,
+   "stack_max_func_os_bytes": 4136,
+   "evidence": "executed (arm-none-eabi-size -A + -fstack-usage on cross-compiled ELF)"
+  },
+  "comparison_to_old_model": {
+   "old_analytical_instr_per_frame": 402325,
+   "measured_median_instr_per_frame": 516164.0,
+   "ratio_median_to_old": 1.282952836637047,
+   "old_cycle_envelope": [
+    402329,
+    600487
+   ],
+   "new_model_cycle_envelope": [
+    516184.5,
+    709965.1
+   ]
+  },
+  "evidence_tags": {
+   "instruction_count": "executed (Unicorn emulation of firmware_Os.elf)",
+   "opcode_histogram": "executed (address->mnemonic from objdump of same ELF)",
+   "cycles": "modelled (C1-C3 Cortex-M4 issue table; not an on-device meter)",
+   "psi_z_fire": "executed vs Python Q15 mirror (line-for-line)",
+   "footprint": "executed (cross-compiled size/stack)"
+  }
+ },
+ "bounds": {
+  "rounding": {
+   "analytic_worst_case_lsb": 0.5,
+   "analytic_worst_case_normalized": 1.52587890625e-05,
+   "mc_n": 1000000,
+   "mc_max_abs_lsb": 0.5,
+   "mc_mean_abs_lsb": 0.2500777545166016,
+   "mc_p999_abs_lsb": 0.49957275390625,
+   "mc_max_abs_normalized": 1.52587890625e-05
+  },
+  "accumulated_quantization": {
+   "analytic_worst_case_lsb": 0.5,
+   "analytic_worst_case_normalized": 1.52587890625e-05,
+   "analytic_rms_lsb": 0.03227486121839514,
+   "analytic_rms_normalized": 9.849505987059063e-07,
+   "mc_n": 1000000,
+   "mc_N_interior": 240,
+   "mc_max_abs_lsb": 0.09115379563502843,
+   "mc_mean_abs_lsb": 0.014897561447562758,
+   "mc_std_lsb": 0.018669306286519485,
+   "mc_p999_abs_lsb": 0.06122788545011215
+  },
+  "saturation": {
+   "pool_frames_measured": 628580,
+   "target_frames": 493050,
+   "coverage": 1.2748808437278167,
+   "output": {
+    "clamp_events": 0,
+    "clamp_frames": 0,
+    "max_pre_clamp_ratio": 0.0,
+    "measured_max_abs_psi_over_32767": 0.38111514633625293,
+    "analytic_loose_bound": "|psi| <= 2 normalized (term <= 2, mean over N=240)",
+    "clamp_frame_fraction": 0.0
+   },
+   "fft_internal": {
+    "clamp_events": 7329202,
+    "clamp_frames": 158435,
+    "clamp_frame_fraction": 0.2520522447421171,
+    "max_pre_clamp_ratio": 2.414258
+   },
+   "mult_internal": {
+    "clamp_events": 108,
+    "clamp_frames": 26,
+    "clamp_frame_fraction": 4.136307232174107e-05,
+    "max_pre_clamp_ratio": 2.015687
+   },
+   "decision_disagree_sat_vs_nosat": 0
+  },
+  "existing_cor10": {
+   "abs_delta_far": 2.7055e-06,
+   "z": 2.32635,
+   "phi_z": 0.0266521,
+   "cv": 1.0,
+   "p": 0.01,
+   "note": "Existing Cor.10 folds PSD bias + fixed-point rounding into two relative channels each set to q; the three bounds above split out rounding, accumulation, saturation explicitly."
+  },
+  "q15": {
+   "lsb_normalized": 3.0517578125e-05,
+   "q": 3.0517578125e-05
+  }
+ },
+ "energy": {
+  "claimed": false,
+  "scope": "Per-frame cost is reported in instructions and modelled cycles only; no per-frame energy (mJ), current (uA), or voltage (V) figure is derived.",
+  "reason": "No device-class, supply voltage, or current-per-MHz datum for the build target is on file; a mJ/frame number would be an unsupported claim.",
+  "evidence": "claimed=false (mirrors audit/rev/rev_cycle_model.json#energy)"
+ },
+ "source_sha256": {
+  "ftq_detector.c": "43c0cdf652e9158c3b766a0cacadbdc34e71ce94f60712b5984138adcd594bd4",
+  "ftq_tables.c": "1568602d1b9d82c8bac138218fadd94360e9989be0b2bd50965e7ef08f49c2e2",
+  "ftq_fixed.h": "cddfe5d2ace9a404c984ece13ddf336004c5244cc7592e2184b92de010e60294"
+ },
+ "equivalence_anchor": {
+  "n_frames": 240,
+  "host_exe": "host_audit.exe",
+  "host_vs_replica": {
+   "psi_mismatch": 0,
+   "z_mismatch": 0,
+   "fire_mismatch": 0
+  },
+  "counters_replica": {
+   "fft_inv": 33133,
+   "mult_m2a": 4
+  },
+  "max_ratio_replica": {
+   "fft_fwd": 0.999969481490524,
+   "mult_ma": 0.6938688314462722,
+   "fft_inv": 2.414136173589282,
+   "mult_m2a": 2.1387371440778833,
+   "output": 0.4393749809259316
+  },
+  "clamp_frames": {
+   "fft_inv": true,
+   "mult_m2a": true
+  },
+  "host_stderr": "frames=240",
+  "diffs_sample": []
+ }
+}
